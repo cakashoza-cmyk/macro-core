@@ -35,7 +35,7 @@ const T = {
   method_h: "Method, sources and limits",
   disclaimer: "Educational information only. Not investment, trading or business advice, and not a recommendation to buy or sell anything. Ranges describe how much prices have usually moved; they are not targets. Data can be delayed or wrong; check official sources before acting.",
   gu_note: "Gujarati text is a draft awaiting proofreading.",
-  foot_small: "Built only from free public data (FRED / US Federal Reserve, US EIA, BLS, CBOE, OECD, IMF, ECB, RBI, MoSPI/Office of the Economic Adviser WPI, GJEPC, exchange quotes). No logins, no paid feeds, no AI-generated numbers. Gaps are shown as Unknown.",
+  foot_small: "Built only from free public data (FRED / US Federal Reserve, US EIA, BLS, CBOE, OECD, IMF, ECB, RBI, MoSPI/Office of the Economic Adviser WPI, GJEPC, World Bank Pink Sheet, exchange quotes). No logins, no paid feeds, no AI-generated numbers. Gaps are shown as Unknown.",
   unknown_v: "Unknown",
   lean_up: "forces lean upward", lean_down: "forces lean downward", lean_mixed: "mixed push", lean_none: "no strong push",
   lean_up_inr: "forces lean upward (weaker rupee)", lean_down_inr: "forces lean downward (stronger rupee)",
@@ -81,7 +81,7 @@ const T = {
   method_h: "રીત, સ્ત્રોત અને મર્યાદાઓ",
   disclaimer: "માત્ર શૈક્ષણિક માહિતી. રોકાણ, ટ્રેડિંગ કે ધંધાની સલાહ નથી, અને કંઈ ખરીદવા કે વેચવાની ભલામણ નથી. રેન્જ બતાવે છે કે ભાવ સામાન્ય રીતે કેટલા હલ્યા છે; તે ટાર્ગેટ નથી. ડેટા મોડો કે ખોટો હોઈ શકે; નિર્ણય પહેલાં સત્તાવાર સ્ત્રોત તપાસો.",
   gu_note: "ગુજરાતી લખાણ ડ્રાફ્ટ છે, પ્રૂફરીડિંગ બાકી છે.",
-  foot_small: "માત્ર મફત જાહેર ડેટા પરથી બનાવેલ (FRED / US Federal Reserve, US EIA, BLS, CBOE, OECD, IMF, ECB, RBI, MoSPI WPI, GJEPC, એક્સચેન્જ ભાવ). કોઈ લોગિન નહીં, પેઇડ ફીડ નહીં, AI-બનાવેલા આંકડા નહીં. ખૂટતો ડેટા 'અજ્ઞાત' તરીકે બતાવ્યો છે.",
+  foot_small: "માત્ર મફત જાહેર ડેટા પરથી બનાવેલ (FRED / US Federal Reserve, US EIA, BLS, CBOE, OECD, IMF, ECB, RBI, MoSPI WPI, GJEPC, World Bank Pink Sheet, એક્સચેન્જ ભાવ). કોઈ લોગિન નહીં, પેઇડ ફીડ નહીં, AI-બનાવેલા આંકડા નહીં. ખૂટતો ડેટા 'અજ્ઞાત' તરીકે બતાવ્યો છે.",
   unknown_v: "અજ્ઞાત",
   lean_up: "પરિબળો ઉપર તરફ", lean_down: "પરિબળો નીચે તરફ", lean_mixed: "મિશ્ર ધક્કો", lean_none: "મજબૂત ધક્કો નથી",
   lean_up_inr: "પરિબળો ઉપર તરફ (રૂપિયો નબળો)", lean_down_inr: "પરિબળો નીચે તરફ (રૂપિયો મજબૂત)",
@@ -312,7 +312,7 @@ function renderStatic() {
   document.querySelectorAll(".seg button").forEach(b => b.classList.toggle("on", b.dataset.lang === LANG));
   if (DATA) $("#updated").textContent = t("updated", {t: DATA.generated_ist});
 }
-function renderAll() { renderStatic(); if (window.renderSectorsView) window.renderSectorsView(); if (!DATA) return; renderShape(); renderForces(); renderProducts(); renderMethod(); }
+function renderAll() { renderStatic(); if (window.renderSectorsView) window.renderSectorsView(); if (window.renderParityView) window.renderParityView(); if (!DATA) return; renderShape(); renderForces(); renderProducts(); renderMethod(); }
 
 document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
   LANG = b.dataset.lang; document.documentElement.lang = LANG; try { localStorage.setItem("mc-lang", LANG); } catch (e) {} renderAll();

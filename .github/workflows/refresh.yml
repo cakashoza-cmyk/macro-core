@@ -20,7 +20,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get install -y -qq poppler-utils >/dev/null || true
-          pip install --quiet pandas numpy
+          pip install --quiet pandas numpy openpyxl
       - name: Fetch public data and build core.json
         run: python3 scripts/fetch.py
       - name: Commit data

@@ -272,6 +272,13 @@ def main():
     except Exception as e:
         import traceback; traceback.print_exc()
         log(f"FAIL sectors build: {type(e).__name__}: {e}")
+    # Parity screen (separate file; a failure here never touches core.json or sectors.json)
+    try:
+        import parity
+        parity.build(sys.modules[__name__], NOW)
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        log(f"FAIL parity build: {type(e).__name__}: {e}")
 
 
 H = 21  # trading days ~ 1 month

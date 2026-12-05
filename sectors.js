@@ -246,13 +246,16 @@ let LAST_VIEW = null;
 function route() {
   const h = location.hash || "";
   const isS = h === "#sectors" || h.startsWith("#sector-");
-  $("#view-global").hidden = isS; $("#view-sectors").hidden = !isS;
-  $("#tab-global").classList.toggle("on", !isS); $("#tab-sectors").classList.toggle("on", isS);
-  $("#tab-global").setAttribute("aria-selected", String(!isS)); $("#tab-sectors").setAttribute("aria-selected", String(isS));
+  const isP = h === "#parity" || h.startsWith("#par-");
+  const isG = !isS && !isP;
+  $("#view-global").hidden = !isG; $("#view-sectors").hidden = !isS;
+  const vp = $("#view-parity"); if (vp) vp.hidden = !isP;
+  [["#tab-global", isG], ["#tab-sectors", isS], ["#tab-parity", isP]].forEach(([id, on]) => { const el = $(id); if (el) { el.classList.toggle("on", on); el.setAttribute("aria-selected", String(on)); } });
   window.renderSectorsView();
-  const view = isS ? h : "global";
+  if (window.renderParityView) window.renderParityView();
+  const view = isG ? "global" : isP ? "parity" : h;
   if (view !== LAST_VIEW) {
-    if (!isS && h.startsWith("#p-") && document.getElementById(h.slice(1))) document.getElementById(h.slice(1)).scrollIntoView();
+    if (isG && h.startsWith("#p-") && document.getElementById(h.slice(1))) document.getElementById(h.slice(1)).scrollIntoView();
     else if (LAST_VIEW !== null) window.scrollTo(0, 0);
     LAST_VIEW = view;
   }
