@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-05 09:05",
+ "generated_ist": "2026-12-05 09:12",
  "sectors": [
   {
    "id": "textiles",
@@ -20156,6 +20156,8 @@
    "why": "Gujarat Maritime Board publishes traffic as PDFs with a lag; not wired in yet."
   }
  ],
- "errors": {},
+ "errors": {
+  "gjepc_site": "HTTPError: HTTP Error 403: Forbidden (GJEPC often blocks cloud servers; cached reports used)"
+ },
  "method_version": 1
 }
