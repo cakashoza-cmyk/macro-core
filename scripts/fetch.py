@@ -264,6 +264,14 @@ def main():
                method_version=1)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1, allow_nan=False))
     log(f"wrote {OUT} ({len(errs)} source errors)")
+    # South Gujarat sectors (separate file; a failure here never touches core.json)
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import sectors
+        sectors.build(sys.modules[__name__], raw, products, NOW)
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        log(f"FAIL sectors build: {type(e).__name__}: {e}")
 
 
 H = 21  # trading days ~ 1 month

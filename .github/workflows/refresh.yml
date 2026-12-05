@@ -18,7 +18,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install
-        run: pip install --quiet pandas numpy
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null || true
+          pip install --quiet pandas numpy
       - name: Fetch public data and build core.json
         run: python3 scripts/fetch.py
       - name: Commit data

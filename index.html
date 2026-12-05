@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Macro Core · The forces behind gold, the dollar and yarn costs</title>
+<title>Macro Core · The forces behind gold, the dollar, yarn costs and South Gujarat's industries</title>
 <meta name="description" content="A simple, visual view of the few global forces that move gold, USD/INR, crude and polyester yarn costs, with honest likely ranges. Educational only.">
 <meta name="theme-color" content="#0f172a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,7 +31,12 @@
   </div>
 </header>
 
+<nav class="tabs-bar" aria-label="Sections"><div class="wrap tabs" role="tablist">
+  <a href="#" class="tab" id="tab-global" role="tab" data-i="tab_global"></a>
+  <a href="#sectors" class="tab" id="tab-sectors" role="tab" data-i="tab_sectors"></a>
+</div></nav>
 <main class="wrap">
+<div id="view-global">
   <section class="hero">
     <p class="eyebrow" data-i="eyebrow"></p>
     <h1 data-i="title"></h1>
@@ -59,6 +64,8 @@
     </details>
   </section>
 
+</div>
+<div id="view-sectors" hidden></div>
   <footer class="foot">
     <p class="disc" data-i="disclaimer"></p>
     <p id="gu-note" class="gu-note" data-i="gu_note"></p>
@@ -67,5 +74,6 @@
 </main>
 <noscript><p class="wrap">This page needs JavaScript to draw the charts.</p></noscript>
 <script src="app.js"></script>
+<script src="sectors.js"></script>
 </body>
 </html>

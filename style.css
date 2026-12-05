@@ -149,3 +149,51 @@ html:lang(gu) .gu-note{display:block}
   .fhead{flex-direction:column;gap:6px}
 }
 @media(max-width:350px){.forces{grid-template-columns:1fr}}
+/* ---- tabs + South Gujarat sectors ---- */
+.tabs-bar{border-bottom:1px solid var(--line);background:var(--bg)}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{padding:12px 4px;margin-right:18px;color:var(--ink2);font-weight:600;font-size:14.5px;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab:hover{text-decoration:none;color:var(--ink)}
+.tab.on{color:var(--ink);border-bottom-color:var(--accent)}
+.notice{padding:12px 16px;margin:4px 0 28px;font-size:13.5px;color:var(--ink2);border-left:4px solid var(--rise)}
+.notice b{color:var(--ink)}
+.sectors{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.sectors{grid-template-columns:1fr}}
+.scard{padding:18px;display:flex;flex-direction:column;gap:12px}
+.shead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;color:var(--ink)}
+.shead:hover{text-decoration:none}.shead:hover .pname{color:var(--accent)}
+.bal{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:650;white-space:nowrap;background:var(--steady-bg);color:var(--steady)}
+.bal.bad{background:var(--rise-bg);color:var(--rise)}
+.bal.good{background:color-mix(in srgb,var(--up) 14%,transparent);color:var(--up)}
+.sline{font-size:14px;line-height:1.5;color:var(--ink)}
+.sline span{color:var(--ink2)}
+.cs{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--ink3);font-weight:600;align-items:center}
+.cs span{display:inline-flex;gap:6px;align-items:center}
+.cs.big{margin-top:12px}
+.drows{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.drow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(52px,.8fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.drow .dn{font-size:13px;line-height:1.3;font-weight:550}
+.drow .dn small{display:block;font-size:11px;color:var(--ink3);font-weight:500;margin-top:2px}
+.drow .dsp .spark{height:28px}
+.drow .dv{text-align:right;font-weight:650;font-size:13.5px;white-space:nowrap;line-height:1.2}
+.drow .dv small{display:block;font-size:10.5px;color:var(--ink3);font-weight:500}
+.role{font-weight:650;letter-spacing:.02em}
+.role.cost{color:var(--rise)}.role.sell{color:var(--ease)}.role.context{color:var(--ink3)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;font-size:11px}
+.tags .role,.otag{padding:2px 8px;border-radius:999px;background:var(--surface2);border:1px solid var(--line)}
+.otag{color:var(--ink3)}.otag.unoff{color:var(--rise)}
+.open{font-weight:600;font-size:13.5px;align-self:flex-start}
+.guj{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:900px){.guj{grid-template-columns:1fr}}
+.gitem{padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.fexp.sm{font-size:12px;color:var(--ink3)}
+.shape p.sum2{margin:8px 0 0;color:var(--ink2);font-size:15px}
+.rtbl td{vertical-align:middle}
+@media(max-width:600px){
+  .tab{font-size:14px;margin-right:14px}
+  .scard{padding:14px}
+  .drow{grid-template-columns:minmax(0,1.4fr) auto auto;gap:8px}
+  .drow .dsp{display:none}
+  .drow .dc .chip{font-size:10.5px}
+}
