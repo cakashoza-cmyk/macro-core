@@ -279,6 +279,13 @@ def main():
     except Exception as e:
         import traceback; traceback.print_exc()
         log(f"FAIL parity build: {type(e).__name__}: {e}")
+    # Credit risk tab (separate file; a failure here never touches core, sectors or parity)
+    try:
+        import credit_risk
+        credit_risk.build(sys.modules[__name__], NOW)
+    except Exception as e:
+        import traceback; traceback.print_exc()
+        log(f"FAIL credit risk build: {type(e).__name__}: {e}")
 
 
 H = 21  # trading days ~ 1 month

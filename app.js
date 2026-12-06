@@ -312,7 +312,7 @@ function renderStatic() {
   document.querySelectorAll(".seg button").forEach(b => b.classList.toggle("on", b.dataset.lang === LANG));
   if (DATA) $("#updated").textContent = t("updated", {t: DATA.generated_ist});
 }
-function renderAll() { renderStatic(); if (window.renderSectorsView) window.renderSectorsView(); if (window.renderParityView) window.renderParityView(); if (!DATA) return; renderShape(); renderForces(); renderProducts(); renderMethod(); }
+function renderAll() { renderStatic(); try { if (window.renderSectorsView) window.renderSectorsView(); } catch (e) { console.error(e); } try { if (window.renderParityView) window.renderParityView(); } catch (e) { console.error(e); } try { if (window.renderCreditView) window.renderCreditView(); } catch (e) { console.error(e); } if (!DATA) return; renderShape(); renderForces(); renderProducts(); renderMethod(); }
 
 document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => {
   LANG = b.dataset.lang; document.documentElement.lang = LANG; try { localStorage.setItem("mc-lang", LANG); } catch (e) {} renderAll();

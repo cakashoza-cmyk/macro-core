@@ -247,13 +247,16 @@ function route() {
   const h = location.hash || "";
   const isS = h === "#sectors" || h.startsWith("#sector-");
   const isP = h === "#parity" || h.startsWith("#par-");
-  const isG = !isS && !isP;
+  const isC = h === "#credit" || h.startsWith("#cr-");
+  const isG = !isS && !isP && !isC;
   $("#view-global").hidden = !isG; $("#view-sectors").hidden = !isS;
   const vp = $("#view-parity"); if (vp) vp.hidden = !isP;
-  [["#tab-global", isG], ["#tab-sectors", isS], ["#tab-parity", isP]].forEach(([id, on]) => { const el = $(id); if (el) { el.classList.toggle("on", on); el.setAttribute("aria-selected", String(on)); } });
-  window.renderSectorsView();
-  if (window.renderParityView) window.renderParityView();
-  const view = isG ? "global" : isP ? "parity" : h;
+  const vc = $("#view-credit"); if (vc) vc.hidden = !isC;
+  [["#tab-global", isG], ["#tab-sectors", isS], ["#tab-parity", isP], ["#tab-credit", isC]].forEach(([id, on]) => { const el = $(id); if (el) { el.classList.toggle("on", on); el.setAttribute("aria-selected", String(on)); } });
+  try { window.renderSectorsView(); } catch (e) { console.error(e); }
+  try { if (window.renderParityView) window.renderParityView(); } catch (e) { console.error(e); }
+  try { if (window.renderCreditView) window.renderCreditView(); } catch (e) { console.error(e); }
+  const view = isG ? "global" : isP ? "parity" : isC ? "credit" : h;
   if (view !== LAST_VIEW) {
     if (isG && h.startsWith("#p-") && document.getElementById(h.slice(1))) document.getElementById(h.slice(1)).scrollIntoView();
     else if (LAST_VIEW !== null) window.scrollTo(0, 0);

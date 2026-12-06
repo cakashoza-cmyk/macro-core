@@ -1,0 +1,625 @@
+{
+ "std_ews": "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+ "cards": {
+  "cotton_spinning": {
+   "name": "Textiles: cotton spinning",
+   "fsr": "Textiles",
+   "val": "No relationship post-2020 (r −0.06); 2015-18 no clear signal",
+   "buffer": "Thin (typical EBITDA single digit to low teens; inference). Yarn prices follow cotton with a lag; pass-through weak when China/Bangladesh demand is soft.",
+   "fail": "Cotton jumps sharply in a season while yarn lags; mill has bought cotton high for 3–4 months of stock, then yarn falls and inventory loses value. Working capital balloons as cotton is bought cash-down in Oct–Mar.",
+   "q": [
+    "How many months of cotton do you hold, and at what average cost vs today?",
+    "What share of yarn is sold to exporters vs domestic weavers, and on what credit terms?",
+    "Do you hedge on MCX cotton or fix prices with buyers? Show last season.",
+    "Power cost per kg of yarn and share of captive/solar power?",
+    "Which counts do you spin, and how did their realisation move in the last 6 months?"
+   ],
+   "ews": [
+    "Drawing-power shortfall in Oct–Mar cotton season",
+    "Stock statement shows rising cotton days with falling yarn sales",
+    "Delayed receivables from weaving clusters (Surat, Bhiwandi, Tiruppur)",
+    "Rising creditor days to ginners"
+   ]
+  },
+  "mmf_weaving": {
+   "name": "Textiles: MMF weaving / processing",
+   "fsr": "Textiles",
+   "val": "No relationship post-2020 (r −0.06); 2015-18 no clear signal",
+   "buffer": "Thin conversion margin on grey fabric; weavers are price-takers on yarn (Reliance and other PTA-POY producers set prices) and weak on fabric pricing.",
+   "fail": "Polyester yarn price rises faster than grey fabric price; job-work weavers' conversion income collapses; traders stretch payment to 120–180 days and small units default.",
+   "q": [
+    "What is your conversion rate per metre today vs 6 months ago?",
+    "Who are your top 5 buyers/traders, and their average payment days?",
+    "Is yarn bought on credit from the spinner/producer, and for how many days?",
+    "Share of capacity on own account vs job-work?",
+    "How many looms are idle now, and why?"
+   ],
+   "ews": [
+    "Receivable days from Surat traders rising",
+    "Frequent cheque returns from trader buyers",
+    "Fall in credit turnover in the account",
+    "Request for ad-hoc limits or to increase PCFC/stock limits"
+   ]
+  },
+  "gems_jewellery": {
+   "name": "Gems and jewellery",
+   "fsr": "Gems and jewellery",
+   "val": "No relationship post-2020 (r −0.05)",
+   "buffer": "Very thin (low single digit margin on polished diamonds; inference). High inventory and receivable intensity; depends on US/Hong Kong/China demand and lab-grown competition.",
+   "fail": "Polished price falls (LGD substitution, weak US demand) while rough stock was bought high; inventory and receivables from overseas group entities become illiquid. Sharp gold swings change collateral value and inventory losses for jewellers.",
+   "q": [
+    "What share of sales go to related or overseas group entities?",
+    "Inventory days and how much is older than 180 days?",
+    "Lab-grown vs natural share of sales, and price trend in both?",
+    "Do you hedge gold/USD? Show positions.",
+    "Who audits stock, and when was the last physical verification?"
+   ],
+   "ews": [
+    "Export realisation delays (EDPMS overdue)",
+    "Packing credit overdue or rolled",
+    "Round-tripping signs: sales and purchases with the same parties",
+    "Rising inventory in stock statements while sales fall"
+   ]
+  },
+  "chemicals_dyes": {
+   "name": "Chemicals and dyes",
+   "fsr": "Chemicals",
+   "val": "Weak/inconclusive post-2020 (r 0.35)",
+   "buffer": "Moderate; specialty players pass on with a quarter lag, commodity players (dyes, intermediates) are price-takers vs China.",
+   "fail": "Crude/gas-linked feedstock rises while China dumps product at lower prices; at the same time pollution-control orders (GPCB/NGT closures) halt output. Unhedged imports of raw material hit by a weak rupee.",
+   "q": [
+    "Share of raw material imported from China, and is it hedged?",
+    "Price gap vs Chinese landed product for your top 3 products?",
+    "Any GPCB/CPCB notices, ZLD status and effluent capacity?",
+    "Contract terms: monthly price reset or fixed?",
+    "Customer concentration in the top 5?"
+   ],
+   "ews": [
+    "Pollution board closure news for the cluster (Vapi, Ankleshwar, Dahej)",
+    "Import LC devolvement",
+    "Falling export bills",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "pharma": {
+   "name": "Pharma (APIs and formulations)",
+   "fsr": "Inside chemicals (no separate RBI series)",
+   "val": "Unvalidated: no sub-sector GNPA series",
+   "buffer": "Generally healthy margins; API makers are exposed to China KSM prices; exporters gain from a weak rupee.",
+   "fail": "US FDA warning letter or import alert stops exports; or China key starting material price spike with fixed-price tenders domestically (NPPA price control).",
+   "q": [
+    "Any USFDA 483s or warning letters in the last 3 years?",
+    "Dependence on China for KSMs, and inventory cover?",
+    "Share of NLEM/price-controlled products?",
+    "Top-5 customer share and regulated-market share?",
+    "R&D and capex plans funded by debt?"
+   ],
+   "ews": [
+    "Regulatory news on plant inspections",
+    "Export realisation delays",
+    "Sudden rise in inventory",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "steel_integrated": {
+   "name": "Basic iron and steel (integrated)",
+   "fsr": "Basic metals",
+   "val": "2015-18: rise +10.1 pp not caught by proxies; post-2020 weak (r 0.53)",
+   "buffer": "Cyclical; large players have scale but debt-heavy capex. Domestic price follows import parity (China exports).",
+   "fail": "Steel prices fall to import parity (China surplus) while coking coal stays high; capacity expansions funded by debt meet a down-cycle. That was the 2015–16 mechanism (RBI: basic metals stressed ratio 34.4% Mar-16 to 44.5% Sep-17).",
+   "q": [
+    "Debt per tonne of capacity and the repayment profile?",
+    "Coking coal sourcing: contracts or spot, hedging?",
+    "Share of exports and current import parity price?",
+    "Utilisation rate in the last 3 quarters?",
+    "Any safeguard duty dependence?"
+   ],
+   "ews": [
+    "Price falls in HRC with flat inventory",
+    "Capex delays",
+    "Covenant breaches on leverage",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "steel_rerollers": {
+   "name": "Steel re-rollers and secondary steel",
+   "fsr": "Basic metals",
+   "val": "As basic metals; unvalidated at re-roller level",
+   "buffer": "Very thin conversion margin (billet to rebar); MSME units with little bargaining power.",
+   "fail": "Billet and coal rise faster than rebar realisations (construction demand weak or monsoon lull); units with 1–2 months stock and cash-down purchase run out of liquidity.",
+   "q": [
+    "Conversion spread per tonne today vs a year ago?",
+    "Billet sourcing: own induction furnace or purchased?",
+    "Power cost per tonne and the DISCOM tariff?",
+    "Who buys your rebar (dealers, contractors) and on what terms?",
+    "Monthly production and inventory in tonnes?"
+   ],
+   "ews": [
+    "Fall in monthly credit turnover",
+    "Rising dealer receivables",
+    "Power bill arrears",
+    "Limit fully drawn before the monsoon"
+   ]
+  },
+  "non_ferrous": {
+   "name": "Non-ferrous metals (copper, aluminium, zinc)",
+   "fsr": "Basic metals",
+   "val": "As basic metals",
+   "buffer": "Processors earn a conversion premium over LME; smelters exposed to power and LME price.",
+   "fail": "LME falls sharply while inventory is priced on old LME (unhedged); for aluminium, power cost spikes (coal) while LME falls.",
+   "q": [
+    "Do you hedge LME exposure fully? Show the hedge book.",
+    "Premium over LME per tonne and its trend?",
+    "Power source and cost per tonne?",
+    "Scrap vs primary input share?",
+    "Customer mix (cables, auto, construction)?"
+   ],
+   "ews": [
+    "Margin calls on hedges",
+    "Inventory valued above market",
+    "Sudden rise in drawing-power usage",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "engineering_auto": {
+   "name": "Engineering and auto components",
+   "fsr": "Engineering; Vehicles",
+   "val": "Engineering CONTRADICTS post-2020 (r −0.72); vehicles weak (0.38); 2015-18 rise not explained",
+   "buffer": "Moderate; OEM contracts often pass on steel/aluminium with a quarterly lag; small tier-2/3 suppliers absorb it.",
+   "fail": "Steel/aluminium/rubber rise but OEM price reset lags 1–2 quarters; OEM volumes fall (EV transition, export slowdown); payments stretched by anchor OEM.",
+   "q": [
+    "Raw material pass-through clause with OEMs and its lag?",
+    "Share of revenue from top OEM and EV-proof products?",
+    "Receivable days from OEMs vs contract?",
+    "Export share and currency invoicing?",
+    "Capacity utilisation and capex funding?"
+   ],
+   "ews": [
+    "Anchor OEM production cuts",
+    "Rising receivables from one OEM",
+    "TReDS/discounting usage spike",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "cement": {
+   "name": "Cement",
+   "fsr": "Cement",
+   "val": "Weak/inconclusive post-2020 (r 0.49); 2015-18 no clear signal",
+   "buffer": "Healthy for large players; regional price discipline; energy (pet coke/coal) and freight are the big costs.",
+   "fail": "Coal/pet coke and diesel rise while regional oversupply prevents price hikes; new capacity on debt meets weak monsoon/construction season.",
+   "q": [
+    "Fuel mix (pet coke, coal, alternative fuel) and cost per tonne?",
+    "Regional capacity additions in your market?",
+    "Lead distance and freight per tonne?",
+    "Utilisation and dealer credit terms?",
+    "Captive power/WHRS share?"
+   ],
+   "ews": [
+    "Dealer receivables rising",
+    "Price cuts in the region",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Delays in capex commissioning"
+   ]
+  },
+  "construction_infra": {
+   "name": "Construction and infrastructure contractors",
+   "fsr": "Construction; Infrastructure",
+   "val": "No relationship post-2020; 2015-18 no clear signal",
+   "buffer": "Thin on fixed-price contracts; price variation clauses help only on government jobs with indices.",
+   "fail": "Steel/cement/bitumen rise on fixed-price contracts while government payments (or arbitration awards) are delayed; working capital and BG limits get exhausted.",
+   "q": [
+    "Order book split: fixed price vs with price variation clause?",
+    "Receivables from government and how old?",
+    "Unbilled revenue and retention money?",
+    "BG utilisation and how much is invoked or disputed?",
+    "Top 3 projects' completion status?"
+   ],
+   "ews": [
+    "BG invocation",
+    "Unbilled revenue rising faster than sales",
+    "Mobilisation advance not recovered",
+    "Rising creditor days to suppliers"
+   ]
+  },
+  "real_estate": {
+   "name": "Real estate developers",
+   "fsr": "None (services sector)",
+   "val": "Unvalidated: no sub-sector GNPA in FSR chart",
+   "buffer": "Project-level; depends on pre-sales and collections.",
+   "fail": "Rising rates slow home-buyer demand while construction costs rise; collections fall below construction spend and the project escrow runs short.",
+   "q": [
+    "Sales velocity (units/month) vs plan?",
+    "Collections vs construction spend in the last 2 quarters?",
+    "RERA escrow balance and approvals status?",
+    "Unsold inventory months?",
+    "Land debt vs project debt?"
+   ],
+   "ews": [
+    "Collections dropping in escrow",
+    "RERA complaints",
+    "Discounting/price cuts",
+    "Diversion to other projects"
+   ]
+  },
+  "power_thermal": {
+   "name": "Power: thermal",
+   "fsr": "Electricity (from Mar-20)",
+   "val": "Short series; not tested",
+   "buffer": "Regulated return if PPA is tied up; merchant plants exposed fully.",
+   "fail": "Coal cost rises while tariff cannot be passed on (no PPA, or DISCOM delays); DISCOM dues pile up; refinancing at higher rates.",
+   "q": [
+    "PPA coverage and tariff structure (fuel pass-through?)",
+    "Coal linkage vs imported coal share?",
+    "DISCOM receivables and LPS rule compliance?",
+    "PLF for the last 4 quarters?",
+    "Refinancing schedule?"
+   ],
+   "ews": [
+    "DISCOM payment delays",
+    "Coal stock days low",
+    "Rising short-term borrowing",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "power_renewable": {
+   "name": "Power: renewable",
+   "fsr": "Electricity (from Mar-20)",
+   "val": "Unvalidated",
+   "buffer": "Long PPAs; risk is in rates, curtailment and DISCOM credit.",
+   "fail": "Interest rates rise on floating-rate long debt; DISCOM delays or curtailment cut cash flow; module prices fall below bid assumptions for under-construction rivals (tariff pressure).",
+   "q": [
+    "Fixed vs floating debt and reset dates?",
+    "Counterparty: SECI/NTPC or state DISCOM?",
+    "Curtailment and CUF vs P90?",
+    "DSRA funded?",
+    "Module and inverter supplier warranties?"
+   ],
+   "ews": [
+    "DSCR below covenant",
+    "DISCOM delays",
+    "Curtailment news",
+    "Rising receivable days"
+   ]
+  },
+  "fertilisers": {
+   "name": "Fertilisers",
+   "fsr": "Inside chemicals",
+   "val": "Unvalidated",
+   "buffer": "Government subsidy covers cost for urea; NPK partially; risk in subsidy delays.",
+   "fail": "Gas/ammonia cost spikes and subsidy payments are delayed; working capital funded by short-term debt balloons.",
+   "q": [
+    "Subsidy receivable and age?",
+    "Gas source and pooled price?",
+    "Import share of raw materials (rock phosphate, ammonia)?",
+    "Seasonal inventory build?",
+    "Debt maturity profile?"
+   ],
+   "ews": [
+    "Subsidy budget shortfall news",
+    "Commercial paper rollovers",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Sharp LNG moves"
+   ]
+  },
+  "sugar": {
+   "name": "Sugar",
+   "fsr": "Inside food processing",
+   "val": "Unvalidated",
+   "buffer": "FRP for cane is fixed by government; sugar MSP and export quotas set the selling side; ethanol helps.",
+   "fail": "FRP rises while ex-mill sugar price stays near MSP; cane arrears build; export quota cut. (Official check: at FRP ₹365/qtl and 10.25% recovery, cane alone costs about ₹3,561/qtl of sugar vs MSP ₹3,100.)",
+   "q": [
+    "Cane arrears and payment timing?",
+    "Recovery % and crushing days?",
+    "Ethanol and power revenue share?",
+    "Inventory and pledge value vs market?",
+    "Export quota allotment?"
+   ],
+   "ews": [
+    "Cane arrears news",
+    "Pledged stock value shortfall",
+    "Delayed stock audits",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "edible_oil": {
+   "name": "Edible oil (refining and crushing)",
+   "fsr": "Inside food processing",
+   "val": "Unvalidated",
+   "buffer": "Very thin; import duty changes swing margins overnight.",
+   "fail": "Global palm/soy oil prices fall after the unit imported at high prices (unhedged) or duty is cut; inventory losses wipe out a year's margin.",
+   "q": [
+    "Hedging policy on imported oil?",
+    "Inventory days and in-transit cargo?",
+    "Duty change impact on last cargo?",
+    "Brand vs bulk share?",
+    "LC limits and usance period?"
+   ],
+   "ews": [
+    "LC devolvement",
+    "Sudden inventory rise",
+    "Duty change notifications",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising"
+   ]
+  },
+  "food_processing": {
+   "name": "Food processing",
+   "fsr": "Food processing",
+   "val": "Weak/inconclusive post-2020 (r 0.36)",
+   "buffer": "Moderate for brands; thin for commodity processors.",
+   "fail": "Grain/sugar/oil input prices rise while brands delay hikes or retail demand slows; trade receivables stretch.",
+   "q": [
+    "Input procurement: forward contracts or spot?",
+    "Price increases taken in the last year?",
+    "Channel inventory and distributor credit?",
+    "Export share and SPS compliance?",
+    "Seasonal working capital peaks?"
+   ],
+   "ews": [
+    "Distributor receivables rising",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Stock statement delays",
+    "Discounting spikes"
+   ]
+  },
+  "rice_agri": {
+   "name": "Rice and agri processing",
+   "fsr": "Inside food processing",
+   "val": "Unvalidated",
+   "buffer": "Thin; export policy (bans, MEP) swings margins.",
+   "fail": "Export ban or MEP imposed after paddy bought at high MSP-linked prices; stocks become illiquid.",
+   "q": [
+    "Export vs domestic share?",
+    "Paddy stock and average cost?",
+    "Warehouse receipts and pledge?",
+    "Buyers and their credit?",
+    "Government procurement (CMR) dues?"
+   ],
+   "ews": [
+    "Export policy changes",
+    "Pledged stock shortfall",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Delays in CMR payments"
+   ]
+  },
+  "paper": {
+   "name": "Paper",
+   "fsr": "Paper",
+   "val": "No relationship post-2020; 2015-18 rise not explained by proxies",
+   "buffer": "Moderate; imports from ASEAN/China cap prices.",
+   "fail": "Pulp/wood and coal rise while imports cap paper prices; small mills with old machines lose money first.",
+   "q": [
+    "Fibre mix (wood, recycled, agro)?",
+    "Import competition in your grade?",
+    "Coal/power cost per tonne?",
+    "Capacity utilisation?",
+    "Pollution compliance?"
+   ],
+   "ews": [
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Rising inventory of finished paper",
+    "Power arrears",
+    "Delayed stock statements"
+   ]
+  },
+  "plastics": {
+   "name": "Plastics processing",
+   "fsr": "Rubber and plastics",
+   "val": "Weak/inconclusive post-2020 (r −0.31)",
+   "buffer": "Thin for converters; polymer price changes pass through with a lag.",
+   "fail": "Polymer (PP/PE/PVC) prices rise quickly; converters on fixed-price orders can't pass on; or polymer price crashes and inventory loses value.",
+   "q": [
+    "Polymer inventory days?",
+    "Price reset terms with customers?",
+    "Customer concentration?",
+    "Recycled content and EPR compliance?",
+    "Power cost?"
+   ],
+   "ews": [
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Inventory spikes",
+    "Receivable stretch",
+    "Single-use ban news"
+   ]
+  },
+  "ceramics_tiles": {
+   "name": "Ceramics and tiles",
+   "fsr": "None (non-metallic minerals not in FSR chart)",
+   "val": "Unvalidated",
+   "buffer": "Thin in Morbi cluster; gas is 30-40% of cost (inference, unit-specific).",
+   "fail": "Gas price rises (GGL/LNG) while oversupplied domestic market and anti-dumping abroad stop price hikes; units shut kilns for weeks.",
+   "q": [
+    "Gas cost per sq m and supplier contract?",
+    "Export share and destination duties?",
+    "Kiln shutdown days last 6 months?",
+    "Dealer credit?",
+    "Capacity additions in the cluster?"
+   ],
+   "ews": [
+    "Cluster shutdown news",
+    "Gas bill arrears",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Export bill delays"
+   ]
+  },
+  "poultry_feed": {
+   "name": "Poultry and feed",
+   "fsr": "None",
+   "val": "Unvalidated",
+   "buffer": "Thin; integrators carry farmer risk; feed is 60-70% of cost (inference).",
+   "fail": "Maize/soymeal rise while chicken prices fall (seasonal, festival, bird flu); integrators' cash flow turns negative.",
+   "q": [
+    "Feed cost per kg live weight?",
+    "Integration model and farmer payments?",
+    "Bird flu insurance and biosecurity?",
+    "Maize/soy procurement strategy?",
+    "Seasonal losses last 3 years?"
+   ],
+   "ews": [
+    "Chicken price collapse",
+    "Feed supplier dues",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Bird flu alerts"
+   ]
+  },
+  "hotels": {
+   "name": "Hotels and tourism",
+   "fsr": "None (services)",
+   "val": "Unvalidated",
+   "buffer": "High operating leverage; occupancy drives everything.",
+   "fail": "Occupancy falls (event, travel shock) while debt service on capex stays; rising rates on floating loans.",
+   "q": [
+    "Occupancy and ADR for 12 months?",
+    "Fixed costs and break-even occupancy?",
+    "Debt per key and repayment?",
+    "Brand/management contract terms?",
+    "Capex pipeline?"
+   ],
+   "ews": [
+    "Occupancy dips",
+    "GST/salary arrears",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Utility arrears"
+   ]
+  },
+  "nbfc": {
+   "name": "NBFCs",
+   "fsr": "None (financial sector)",
+   "val": "Unvalidated",
+   "buffer": "Spread business; ALM mismatch is the risk.",
+   "fail": "Funding costs rise and wholesale markets close (risk-off) while asset quality of borrowers worsens; ALM gaps in 1-year buckets.",
+   "q": [
+    "ALM: cumulative gap in 1-year buckets?",
+    "Funding mix (banks, CP, NCD)?",
+    "GNPA/stage 3 trend and write-offs?",
+    "Concentration by sector/geography?",
+    "Co-lending and off-book exposures?"
+   ],
+   "ews": [
+    "CP rollovers failing",
+    "Rating watch",
+    "Rising stage 2",
+    "Liquidity buffer below 1 month"
+   ]
+  },
+  "trading": {
+   "name": "Trading and wholesale",
+   "fsr": "None (services)",
+   "val": "Unvalidated",
+   "buffer": "Very thin margins; high turnover; risk is fraud/diversion.",
+   "fail": "Price fall in the traded commodity with inventory unhedged; or a large debtor fails; circular trading hides weakness.",
+   "q": [
+    "Top 10 suppliers and buyers, related parties?",
+    "Inventory hedging?",
+    "GST returns vs bank turnover?",
+    "Receivable ageing?",
+    "Margin per transaction?"
+   ],
+   "ews": [
+    "GST mismatch vs bank credits",
+    "Round-tripping",
+    "Sudden turnover jumps",
+    "Cheque returns"
+   ]
+  },
+  "logistics": {
+   "name": "Logistics and road transport",
+   "fsr": "None (services)",
+   "val": "Unvalidated",
+   "buffer": "Thin; diesel ~35-40% of fleet operating cost (inference).",
+   "fail": "Diesel rises while freight rates lag (oversupply of trucks); vehicle loan EMIs strain cash flows.",
+   "q": [
+    "Fuel cost share and pass-through clauses?",
+    "Fleet age and utilisation?",
+    "Customer concentration?",
+    "Receivable days?",
+    "EMI burden vs revenue?"
+   ],
+   "ews": [
+    "EMI bounces",
+    "Diesel spikes",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Fleet idle"
+   ]
+  },
+  "telecom": {
+   "name": "Telecom and towers",
+   "fsr": "Infrastructure (in some FSRs)",
+   "val": "Unvalidated",
+   "buffer": "Large players stable; small vendors depend on telcos' payments.",
+   "fail": "Spectrum/AGR dues and capex on borrowed money; weaker telco delays vendor payments.",
+   "q": [
+    "Revenue from each telco?",
+    "Receivables from the weakest telco?",
+    "Debt maturity and FX exposure?",
+    "Tower tenancy ratio?",
+    "Capex plans?"
+   ],
+   "ews": [
+    "Telco payment delays",
+    "Rating actions",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Equipment import LC delays"
+   ]
+  },
+  "it_exporters": {
+   "name": "IT services exporters",
+   "fsr": "None",
+   "val": "Unvalidated",
+   "buffer": "Healthy; a weak rupee helps; US demand is key.",
+   "fail": "US client spending cut; visa/tariff changes; pricing pressure from AI-led delivery for small vendors.",
+   "q": [
+    "Top 5 clients share?",
+    "US/Europe share?",
+    "Utilisation and bench?",
+    "Hedging of USD receivables?",
+    "Fixed-price vs T&M?"
+   ],
+   "ews": [
+    "Client loss",
+    "Receivable days rising",
+    "Payroll delays",
+    "Hedge MTM losses"
+   ]
+  },
+  "consumer_durables": {
+   "name": "Consumer durables",
+   "fsr": "Engineering (partly)",
+   "val": "Unvalidated",
+   "buffer": "Moderate for brands; EMS/assemblers thin.",
+   "fail": "Copper/aluminium/steel rise and import components cost more (weak rupee) while demand is weak; channel inventory stuffing hides it.",
+   "q": [
+    "Commodity pass-through and price hikes taken?",
+    "Import content and hedging?",
+    "Channel inventory weeks?",
+    "PLI dependence?",
+    "Warranty claims?"
+   ],
+   "ews": [
+    "Channel inventory build",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Import LC devolvement",
+    "Receivable stretch"
+   ]
+  },
+  "solar_epc": {
+   "name": "Solar EPC",
+   "fsr": "None",
+   "val": "Unvalidated",
+   "buffer": "Thin on fixed-price EPC; module price swings and duties (ALMM/BCD) matter.",
+   "fail": "Module/aluminium/copper or duty change after a fixed-price bid; delayed payments by developers; LDs for delay.",
+   "q": [
+    "Fixed-price order book and module price assumed?",
+    "ALMM/BCD exposure?",
+    "Developer credit quality?",
+    "LD exposure and delays?",
+    "BG utilisation?"
+   ],
+   "ews": [
+    "BG invocation",
+    "Unbilled revenue rising",
+    "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+    "Delayed project commissioning"
+   ]
+  }
+ }
+}
