@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-06 08:52",
+ "generated_ist": "2026-12-06 14:22",
  "sectors": [
   {
    "id": "textiles",
@@ -20157,7 +20157,7 @@
   }
  ],
  "errors": {
-  "gjepc_inbox": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "gjepc_site": "HTTPError: HTTP Error 403: Forbidden (GJEPC often blocks cloud servers; cached reports used)"
  },
  "method_version": 1
 }
