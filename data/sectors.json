@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-05 13:34",
+ "generated_ist": "2026-12-06 08:52",
  "sectors": [
   {
    "id": "textiles",
@@ -86,7 +86,7 @@
      "chg_unit": "%",
      "z": 3.11,
      "sd": 4.39,
-     "age_days": 35,
+     "age_days": 36,
      "series_note": {
       "label": "Manufacture Of Man-Made Fibres",
       "spliced": true,
@@ -637,7 +637,7 @@
      "chg_unit": "%",
      "z": 0.32,
      "sd": 12.54,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.14,
       "n": 42,
@@ -1179,7 +1179,7 @@
      "chg_unit": "%",
      "z": -0.04,
      "sd": 12.09,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.19,
       "n": 42,
@@ -1261,7 +1261,7 @@
      "chg_unit": "%",
      "z": 0.23,
      "sd": 10.0,
-     "age_days": 35,
+     "age_days": 36,
      "link": {
       "r": 0.37,
       "n": 42,
@@ -1343,7 +1343,7 @@
      "chg_unit": "%",
      "z": 0.36,
      "sd": 1.68,
-     "age_days": 35,
+     "age_days": 36,
      "series_note": {
       "label": "Weaving Of Textiles",
       "spliced": false,
@@ -1904,7 +1904,7 @@
      "chg_unit": "%",
      "z": -0.09,
      "sd": 25.14,
-     "age_days": 4,
+     "age_days": 5,
      "link": {
       "r": 0.14,
       "n": 42,
@@ -2446,7 +2446,7 @@
      "chg_unit": "%",
      "z": -0.24,
      "sd": 11.44,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.03,
       "n": 42,
@@ -3012,7 +3012,7 @@
      "chg_unit": "%",
      "z": -0.85,
      "sd": 2.31,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.47,
       "n": 42,
@@ -4261,7 +4261,7 @@
      "state": "steady",
      "chg3m": -0.4,
      "chg_unit": "% y/y (3 months)",
-     "age_days": 35
+     "age_days": 36
     },
     {
      "id": "lgd",
@@ -4334,7 +4334,7 @@
      "state": "rising",
      "chg3m": 49.4,
      "chg_unit": "% y/y (3 months)",
-     "age_days": 35
+     "age_days": 36
     },
     {
      "id": "ussent",
@@ -4409,7 +4409,7 @@
      "chg_unit": "pts",
      "z": -0.95,
      "sd": 7.58,
-     "age_days": 35
+     "age_days": 36
     },
     {
      "id": "gold",
@@ -4975,8 +4975,8 @@
      "chg3m": -16.11,
      "chg_unit": "%",
      "z": -2.1,
-     "sd": 7.65,
-     "age_days": 1
+     "sd": 7.66,
+     "age_days": 2
     },
     {
      "id": "usdinr",
@@ -5535,7 +5535,7 @@
      "chg_unit": "%",
      "z": -0.85,
      "sd": 2.31,
-     "age_days": 1
+     "age_days": 2
     }
    ],
    "ranges": [
@@ -6725,9 +6725,9 @@
       "all": {
        "h68": 73.2,
        "h90": 91.1,
-       "n": 2317,
+       "n": 2316,
        "n_indep": 110,
-       "start": "2017-11-22",
+       "start": "2017-11-23",
        "end": "2026-11-05"
       },
       "last5y": {
@@ -7320,7 +7320,7 @@
      "chg_unit": "%",
      "z": -0.09,
      "sd": 25.14,
-     "age_days": 4,
+     "age_days": 5,
      "link": {
       "r": 0.38,
       "n": 60,
@@ -7862,7 +7862,7 @@
      "chg_unit": "%",
      "z": -0.36,
      "sd": 21.6,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "strength": "insufficient",
       "n": 15
@@ -8401,7 +8401,7 @@
      "chg_unit": "%",
      "z": 0.84,
      "sd": 13.62,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.23,
       "n": 60,
@@ -8483,7 +8483,7 @@
      "chg_unit": "%",
      "z": 1.27,
      "sd": 4.27,
-     "age_days": 35,
+     "age_days": 36,
      "series_note": {
       "label": "Manufacture Of Basic Chemicals",
       "spliced": true,
@@ -8567,7 +8567,7 @@
      "chg_unit": "%",
      "z": 0.74,
      "sd": 9.26,
-     "age_days": 35,
+     "age_days": 36,
      "link": {
       "r": -0.02,
       "n": 60,
@@ -9133,7 +9133,7 @@
      "chg_unit": "%",
      "z": -0.85,
      "sd": 2.31,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.38,
       "n": 60,
@@ -10984,7 +10984,7 @@
      "chg_unit": "%",
      "z": -0.4,
      "sd": 18.72,
-     "age_days": 35,
+     "age_days": 36,
      "link": {
       "r": 0.25,
       "n": 42,
@@ -11526,7 +11526,7 @@
      "chg_unit": "%",
      "z": -0.77,
      "sd": 18.42,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": -0.05,
       "n": 42,
@@ -12068,7 +12068,7 @@
      "chg_unit": "%",
      "z": -0.6,
      "sd": 10.95,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": -0.07,
       "n": 42,
@@ -12150,7 +12150,7 @@
      "chg_unit": "%",
      "z": 1.56,
      "sd": 4.09,
-     "age_days": 35,
+     "age_days": 36,
      "series_note": {
       "label": "Manufacture Of Basic Iron And Steel",
       "spliced": false,
@@ -12690,7 +12690,7 @@
      "chg_unit": "%",
      "z": -0.47,
      "sd": 10.51,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": -0.04,
       "n": 42,
@@ -13232,7 +13232,7 @@
      "chg_unit": "%",
      "z": -0.6,
      "sd": 17.41,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": -0.12,
       "n": 42,
@@ -13798,7 +13798,7 @@
      "chg_unit": "%",
      "z": -0.85,
      "sd": 2.31,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.08,
       "n": 42,
@@ -16100,7 +16100,7 @@
      "chg_unit": "%",
      "z": -0.09,
      "sd": 25.14,
-     "age_days": 4,
+     "age_days": 5,
      "link": {
       "r": 0.43,
       "n": 60,
@@ -16642,7 +16642,7 @@
      "chg_unit": "%",
      "z": 0.89,
      "sd": 8.36,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.41,
       "n": 60,
@@ -17184,7 +17184,7 @@
      "chg_unit": "%",
      "z": 1.03,
      "sd": 9.28,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.42,
       "n": 60,
@@ -17726,7 +17726,7 @@
      "chg_unit": "%",
      "z": 0.62,
      "sd": 10.82,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.27,
       "n": 60,
@@ -17808,7 +17808,7 @@
      "chg_unit": "%",
      "z": 1.4,
      "sd": 4.81,
-     "age_days": 35,
+     "age_days": 36,
      "series_note": {
       "label": "Manufacture Of Plastics And Synthetic Rubber In Primary Forms",
       "spliced": true,
@@ -18376,7 +18376,7 @@
      "chg_unit": "%",
      "z": -0.85,
      "sd": 2.31,
-     "age_days": 1,
+     "age_days": 2,
      "link": {
       "r": 0.27,
       "n": 60,
@@ -20157,7 +20157,7 @@
   }
  ],
  "errors": {
-  "gjepc_site": "HTTPError: HTTP Error 403: Forbidden (GJEPC often blocks cloud servers; cached reports used)"
+  "gjepc_inbox": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "method_version": 1
 }
