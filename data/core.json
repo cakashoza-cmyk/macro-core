@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-06 14:22",
+ "generated_ist": "2026-12-07 08:50",
  "forces": [
   {
    "id": "dollar",
@@ -542,7 +542,7 @@
    "chg_unit": "%",
    "z": 1.73,
    "sd": 2.64,
-   "age_days": 9
+   "age_days": 10
   },
   {
    "id": "crude",
@@ -1093,7 +1093,7 @@
    "chg_unit": "%",
    "z": -0.09,
    "sd": 25.14,
-   "age_days": 5
+   "age_days": 6
   },
   {
    "id": "usrates",
@@ -1636,7 +1636,7 @@
    "chg_unit": "pts",
    "z": 0.67,
    "sd": 0.43,
-   "age_days": 3
+   "age_days": 4
   },
   {
    "id": "inrates",
@@ -1707,13 +1707,13 @@
    "chg_unit": "pts",
    "z": 1.87,
    "sd": 0.32,
-   "age_days": 36,
+   "age_days": 37,
    "extra": [
     {
      "label": "RBI repo rate",
      "value": 6.0,
      "unit": "%",
-     "as_of": "2026-12-06",
+     "as_of": "2026-12-07",
      "source": "RBI homepage, Current Rates (date = date read)",
      "url": "https://www.rbi.org.in/"
     }
@@ -1784,7 +1784,7 @@
    "chg_unit": "pts",
    "z": 0.6,
    "sd": 0.91,
-   "age_days": 36
+   "age_days": 37
   },
   {
    "id": "ininfl",
@@ -1855,7 +1855,7 @@
    "chg_unit": "pts",
    "z": 1.15,
    "sd": 1.33,
-   "age_days": 36
+   "age_days": 37
   },
   {
    "id": "china",
@@ -1926,7 +1926,7 @@
    "chg_unit": "%",
    "z": 0.74,
    "sd": 9.26,
-   "age_days": 36
+   "age_days": 37
   },
   {
    "id": "risk",
@@ -2489,7 +2489,7 @@
    "chg_unit": "pts",
    "z": 0.38,
    "sd": 8.4,
-   "age_days": 3
+   "age_days": 4
   },
   {
    "id": "inliq",
@@ -2515,7 +2515,7 @@
      "label": "Repo / SDF corridor",
      "value": "5.75% – 6.00%",
      "unit": "",
-     "as_of": "2026-12-06",
+     "as_of": "2026-12-07",
      "source": "RBI homepage, Policy Rates",
      "url": "https://www.rbi.org.in/"
     }
@@ -2527,19 +2527,11 @@
    "id": "gold",
    "name": "Gold in rupees",
    "unit": "₹ per 10 g",
-   "value": 114194.09,
-   "as_of": "2026-12-04",
+   "value": 113602.2,
+   "as_of": "2026-12-07",
    "source": "COMEX gold futures (Sina public quote feed, unofficial) × USD/INR (ECB reference rate via Frankfurter). International price only: excludes import duty and GST, so Indian retail/IBJA rates are higher.",
    "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
    "spark": [
-    [
-     "2026-05-28",
-     139287.8293
-    ],
-    [
-     "2026-05-29",
-     139564.0362
-    ],
     [
      "2026-06-01",
      137881.8628
@@ -3079,6 +3071,10 @@
     [
      "2026-12-04",
      114194.0939
+    ],
+    [
+     "2026-12-07",
+     113602.1978
     ]
    ],
    "stale": false,
@@ -3166,15 +3162,15 @@
      "url": "https://fred.stlouisfed.org/series/GVZCLS"
     },
     "sigma_pct": 8.44,
-    "from_value": 114194.09,
-    "from_date": "2026-12-04",
+    "from_value": 113602.2,
+    "from_date": "2026-12-07",
     "p68": [
-     105002.26,
-     124190.58
+     104459.61,
+     123544.96
     ],
     "p90": [
-     99394.81,
-     131196.9
+     98882.14,
+     130513.55
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
@@ -3184,20 +3180,20 @@
    },
    "calib": {
     "all": {
-     "h68": 73.2,
+     "h68": 73.1,
      "h90": 91.1,
      "n": 2316,
      "n_indep": 110,
-     "start": "2017-11-23",
-     "end": "2026-11-05"
+     "start": "2017-11-24",
+     "end": "2026-11-06"
     },
     "last5y": {
-     "h68": 70.9,
+     "h68": 70.8,
      "h90": 88.9,
-     "n": 1290,
+     "n": 1291,
      "n_indep": 61,
      "start": "2021-11-08",
-     "end": "2026-11-05"
+     "end": "2026-11-06"
     }
    }
   },
