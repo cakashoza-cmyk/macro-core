@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-07 08:50",
+ "generated_ist": "2026-12-07 15:20",
  "forces": [
   {
    "id": "dollar",
@@ -2501,25 +2501,7 @@
    "spark": [],
    "source": "RBI publishes daily money-market operations as press releases; no stable free data feed we can parse reliably yet",
    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
-   "stale": false,
-   "extra": [
-    {
-     "label": "Call money range (reference only)",
-     "value": "4.30% - 5.70%",
-     "unit": "",
-     "as_of": "2026-12-03",
-     "source": "RBI homepage, Money Market",
-     "url": "https://www.rbi.org.in/"
-    },
-    {
-     "label": "Repo / SDF corridor",
-     "value": "5.75% – 6.00%",
-     "unit": "",
-     "as_of": "2026-12-07",
-     "source": "RBI homepage, Policy Rates",
-     "url": "https://www.rbi.org.in/"
-    }
-   ]
+   "stale": false
   }
  ],
  "products": [
@@ -2527,7 +2509,7 @@
    "id": "gold",
    "name": "Gold in rupees",
    "unit": "₹ per 10 g",
-   "value": 113602.2,
+   "value": 113877.22,
    "as_of": "2026-12-07",
    "source": "COMEX gold futures (Sina public quote feed, unofficial) × USD/INR (ECB reference rate via Frankfurter). International price only: excludes import duty and GST, so Indian retail/IBJA rates are higher.",
    "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
@@ -3074,7 +3056,7 @@
     ],
     [
      "2026-12-07",
-     113602.1978
+     113877.2202
     ]
    ],
    "stale": false,
@@ -3162,15 +3144,15 @@
      "url": "https://fred.stlouisfed.org/series/GVZCLS"
     },
     "sigma_pct": 8.44,
-    "from_value": 113602.2,
+    "from_value": 113877.22,
     "from_date": "2026-12-07",
     "p68": [
-     104459.61,
-     123544.96
+     104712.54,
+     123844.02
     ],
     "p90": [
-     98882.14,
-     130513.55
+     99121.58,
+     130829.44
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
@@ -3874,19 +3856,11 @@
    "id": "pta",
    "name": "Polyester yarn cost chain: PTA",
    "unit": "CNY per tonne",
-   "value": 6072.0,
-   "as_of": "2026-12-04",
+   "value": 6086.0,
+   "as_of": "2026-12-07",
    "source": "China PTA futures, Zhengzhou main contract (Sina public quote feed). Raw-material cost driver for polyester yarn, NOT the Surat yarn selling price.",
    "url": "https://finance.sina.com.cn/futures/quotes/TA0.shtml",
    "spark": [
-    [
-     "2026-05-28",
-     6174.0
-    ],
-    [
-     "2026-05-29",
-     6100.0
-    ],
     [
      "2026-06-01",
      6204.0
@@ -4398,6 +4372,10 @@
     [
      "2026-12-04",
      6072.0
+    ],
+    [
+     "2026-12-07",
+     6086.0
     ]
    ],
    "stale": false,
@@ -4455,39 +4433,39 @@
     "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. PTA is a rolling futures contract, so roll days add some noise.",
     "implied": false,
     "vol_src": null,
-    "sigma_pct": 9.18,
-    "from_value": 6072.0,
-    "from_date": "2026-12-04",
+    "sigma_pct": 9.14,
+    "from_value": 6086.0,
+    "from_date": "2026-12-07",
     "p68": [
-     5541.96,
-     6652.73
+     5557.15,
+     6665.18
     ],
     "p90": [
-     5220.61,
-     7062.24
+     5236.39,
+     7073.45
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
     "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-    "sigma_rank_5y": 69,
+    "sigma_rank_5y": 67,
     "swing": "normal"
    },
    "calib": {
     "all": {
      "h68": 66.2,
      "h90": 83.8,
-     "n": 4766,
-     "n_indep": 226,
+     "n": 4767,
+     "n_indep": 227,
      "start": "2007-03-28",
-     "end": "2026-11-05"
+     "end": "2026-11-06"
     },
     "last5y": {
      "h68": 75.1,
-     "h90": 89.3,
-     "n": 1211,
+     "h90": 89.4,
+     "n": 1212,
      "n_indep": 57,
      "start": "2021-11-08",
-     "end": "2026-11-05"
+     "end": "2026-11-06"
     }
    }
   },
