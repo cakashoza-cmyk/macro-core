@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-11 21:55",
+ "generated_ist": "2026-12-12 21:07",
  "sectors": [
   {
    "id": "textiles",
@@ -86,7 +86,7 @@
      "chg_unit": "%",
      "z": 3.11,
      "sd": 4.39,
-     "age_days": 41,
+     "age_days": 42,
      "series_note": {
       "label": "Manufacture Of Man-Made Fibres",
       "spliced": true,
@@ -637,7 +637,7 @@
      "chg_unit": "%",
      "z": 0.04,
      "sd": 12.53,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.14,
       "n": 42,
@@ -1179,7 +1179,7 @@
      "chg_unit": "%",
      "z": -1.07,
      "sd": 12.09,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.19,
       "n": 42,
@@ -1261,7 +1261,7 @@
      "chg_unit": "%",
      "z": 0.23,
      "sd": 10.0,
-     "age_days": 41,
+     "age_days": 42,
      "link": {
       "r": 0.37,
       "n": 42,
@@ -1343,7 +1343,7 @@
      "chg_unit": "%",
      "z": 0.36,
      "sd": 1.68,
-     "age_days": 41,
+     "age_days": 42,
      "series_note": {
       "label": "Weaving Of Textiles",
       "spliced": false,
@@ -1904,7 +1904,7 @@
      "chg_unit": "%",
      "z": -0.7,
      "sd": 25.15,
-     "age_days": 3,
+     "age_days": 4,
      "link": {
       "r": 0.14,
       "n": 42,
@@ -2446,7 +2446,7 @@
      "chg_unit": "%",
      "z": -0.51,
      "sd": 11.43,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.03,
       "n": 42,
@@ -3012,7 +3012,7 @@
      "chg_unit": "%",
      "z": -1.62,
      "sd": 2.31,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.47,
       "n": 42,
@@ -4261,7 +4261,7 @@
      "state": "steady",
      "chg3m": -0.4,
      "chg_unit": "% y/y (3 months)",
-     "age_days": 41
+     "age_days": 42
     },
     {
      "id": "lgd",
@@ -4334,7 +4334,7 @@
      "state": "rising",
      "chg3m": 49.4,
      "chg_unit": "% y/y (3 months)",
-     "age_days": 41
+     "age_days": 42
     },
     {
      "id": "ussent",
@@ -4409,7 +4409,7 @@
      "chg_unit": "pts",
      "z": -0.95,
      "sd": 7.58,
-     "age_days": 41
+     "age_days": 42
     },
     {
      "id": "gold",
@@ -4422,7 +4422,7 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 110549.8127,
+     "value": 111518.4793,
      "as_of": "2026-12-11",
      "spark": [
       [
@@ -4967,16 +4967,16 @@
       ],
       [
        "2026-12-11",
-       110549.8127
+       111518.4793
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -19.01,
+     "chg3m": -18.14,
      "chg_unit": "%",
-     "z": -2.46,
+     "z": -2.35,
      "sd": 7.71,
-     "age_days": 0
+     "age_days": 1
     },
     {
      "id": "usdinr",
@@ -5535,7 +5535,7 @@
      "chg_unit": "%",
      "z": -1.62,
      "sd": 2.31,
-     "age_days": 0
+     "age_days": 1
     }
    ],
    "ranges": [
@@ -6143,7 +6143,7 @@
      "name": "Gold in rupees",
      "unit": "₹/10 g",
      "dec": 0,
-     "value": 110549.81,
+     "value": 111518.48,
      "as_of": "2026-12-11",
      "spark": [
       [
@@ -6692,7 +6692,7 @@
       ],
       [
        "2026-12-11",
-       110549.8127
+       111518.4793
       ]
      ],
      "range": {
@@ -6705,15 +6705,15 @@
        "url": "https://fred.stlouisfed.org/series/GVZCLS"
       },
       "sigma_pct": 8.92,
-      "from_value": 110549.81,
+      "from_value": 111518.48,
       "from_date": "2026-12-11",
       "p68": [
-       101164.92,
-       120805.32
+       102054.44,
+       121860.17
       ],
       "p90": [
-       95462.48,
-       128021.61
+       96303.76,
+       129136.92
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
@@ -7320,7 +7320,7 @@
      "chg_unit": "%",
      "z": -0.7,
      "sd": 25.15,
-     "age_days": 3,
+     "age_days": 4,
      "link": {
       "r": 0.38,
       "n": 60,
@@ -7862,7 +7862,7 @@
      "chg_unit": "%",
      "z": -0.64,
      "sd": 21.53,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "strength": "insufficient",
       "n": 15
@@ -8401,7 +8401,7 @@
      "chg_unit": "%",
      "z": -0.15,
      "sd": 13.58,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.23,
       "n": 60,
@@ -8483,7 +8483,7 @@
      "chg_unit": "%",
      "z": 1.27,
      "sd": 4.27,
-     "age_days": 41,
+     "age_days": 42,
      "series_note": {
       "label": "Manufacture Of Basic Chemicals",
       "spliced": true,
@@ -8567,7 +8567,7 @@
      "chg_unit": "%",
      "z": 0.74,
      "sd": 9.26,
-     "age_days": 41,
+     "age_days": 42,
      "link": {
       "r": -0.02,
       "n": 60,
@@ -9133,7 +9133,7 @@
      "chg_unit": "%",
      "z": -1.62,
      "sd": 2.31,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.38,
       "n": 60,
@@ -10988,7 +10988,7 @@
      "chg_unit": "%",
      "z": -0.4,
      "sd": 18.72,
-     "age_days": 41,
+     "age_days": 42,
      "link": {
       "r": 0.25,
       "n": 42,
@@ -11530,7 +11530,7 @@
      "chg_unit": "%",
      "z": -0.48,
      "sd": 18.42,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": -0.05,
       "n": 42,
@@ -12072,7 +12072,7 @@
      "chg_unit": "%",
      "z": -0.74,
      "sd": 10.88,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": -0.07,
       "n": 42,
@@ -12154,7 +12154,7 @@
      "chg_unit": "%",
      "z": 1.56,
      "sd": 4.09,
-     "age_days": 41,
+     "age_days": 42,
      "series_note": {
       "label": "Manufacture Of Basic Iron And Steel",
       "spliced": false,
@@ -12694,7 +12694,7 @@
      "chg_unit": "%",
      "z": -0.58,
      "sd": 10.43,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": -0.04,
       "n": 42,
@@ -13236,7 +13236,7 @@
      "chg_unit": "%",
      "z": -0.85,
      "sd": 17.35,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": -0.12,
       "n": 42,
@@ -13802,7 +13802,7 @@
      "chg_unit": "%",
      "z": -1.62,
      "sd": 2.31,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.08,
       "n": 42,
@@ -16104,7 +16104,7 @@
      "chg_unit": "%",
      "z": -0.7,
      "sd": 25.15,
-     "age_days": 3,
+     "age_days": 4,
      "link": {
       "r": 0.43,
       "n": 60,
@@ -16646,7 +16646,7 @@
      "chg_unit": "%",
      "z": 0.35,
      "sd": 8.35,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.41,
       "n": 60,
@@ -17188,7 +17188,7 @@
      "chg_unit": "%",
      "z": 0.84,
      "sd": 9.27,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.42,
       "n": 60,
@@ -17730,7 +17730,7 @@
      "chg_unit": "%",
      "z": -0.14,
      "sd": 10.82,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.27,
       "n": 60,
@@ -17812,7 +17812,7 @@
      "chg_unit": "%",
      "z": 1.4,
      "sd": 4.81,
-     "age_days": 41,
+     "age_days": 42,
      "series_note": {
       "label": "Manufacture Of Plastics And Synthetic Rubber In Primary Forms",
       "spliced": true,
@@ -18380,7 +18380,7 @@
      "chg_unit": "%",
      "z": -1.62,
      "sd": 2.31,
-     "age_days": 0,
+     "age_days": 1,
      "link": {
       "r": 0.27,
       "n": 60,
