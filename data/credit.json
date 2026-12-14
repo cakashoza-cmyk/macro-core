@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-13 19:57",
+ "generated_ist": "2026-12-14 21:09",
  "thresholds": {
   "high": 0.25,
   "building": 0.1,
@@ -573,22 +573,18 @@
    "gu": "કોલસો (ભારત નોન-કોકિંગ, WPI)",
    "group": "cost",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 97.0,
-   "chg3": 10.1,
-   "chg12": 9.73,
-   "z3": 4.28,
-   "z12": 2.71,
-   "accel": 4.47,
-   "vol_ratio": 1.72,
+   "as_of": "2026-11",
+   "level": 95.7,
+   "chg3": 6.45,
+   "chg12": 8.38,
+   "z3": 2.66,
+   "z12": 2.29,
+   "accel": 1.43,
+   "vol_ratio": 1.71,
    "months": 132,
    "short": false,
    "state": "extreme",
    "hist": [
-    [
-     "2021-11",
-     86.402
-    ],
     [
      "2021-12",
      86.402
@@ -824,6 +820,10 @@
     [
      "2026-10",
      97.0
+    ],
+    [
+     "2026-11",
+     95.7
     ]
    ],
    "source": "Office of the Economic Adviser, WPI item index via MoSPI API (base 2022-23; base 2011-12 history joined by ratio where available)",
@@ -836,22 +836,18 @@
    "gu": "વીજળીનો ભાવ (WPI)",
    "group": "cost",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 93.9,
-   "chg3": 3.3,
-   "chg12": 7.68,
-   "z3": 0.52,
-   "z12": 0.86,
-   "accel": 0.06,
-   "vol_ratio": 0.63,
+   "as_of": "2026-11",
+   "level": 95.0,
+   "chg3": 4.97,
+   "chg12": 4.86,
+   "z3": 0.78,
+   "z12": 0.55,
+   "accel": 0.61,
+   "vol_ratio": 0.34,
    "months": 132,
    "short": false,
    "state": "moving",
    "hist": [
-    [
-     "2021-11",
-     84.555
-    ],
     [
      "2021-12",
      86.998
@@ -1082,11 +1078,15 @@
     ],
     [
      "2026-09",
-     89.8
+     92.0
     ],
     [
      "2026-10",
      93.9
+    ],
+    [
+     "2026-11",
+     95.0
     ]
    ],
    "source": "Office of the Economic Adviser, WPI item index via MoSPI API (base 2022-23; base 2011-12 history joined by ratio where available)",
@@ -1362,22 +1362,18 @@
    "gu": "સ્ટીલ (HR કોઇલ, WPI)",
    "group": "cost",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 98.6,
-   "chg3": 6.83,
-   "chg12": 20.83,
-   "z3": 1.14,
-   "z12": 1.31,
-   "accel": 0.72,
-   "vol_ratio": 1.34,
+   "as_of": "2026-11",
+   "level": 98.3,
+   "chg3": 6.39,
+   "chg12": 22.26,
+   "z3": 1.07,
+   "z12": 1.39,
+   "accel": 1.22,
+   "vol_ratio": 1.29,
    "months": 132,
    "short": false,
    "state": "moving",
    "hist": [
-    [
-     "2021-11",
-     105.753
-    ],
     [
      "2021-12",
      103.427
@@ -1608,11 +1604,15 @@
     ],
     [
      "2026-09",
-     96.8
+     96.4
     ],
     [
      "2026-10",
      98.6
+    ],
+    [
+     "2026-11",
+     98.3
     ]
    ],
    "source": "Office of the Economic Adviser, WPI item index via MoSPI API (base 2022-23; base 2011-12 history joined by ratio where available)",
@@ -2151,22 +2151,18 @@
    "gu": "પોલિએસ્ટર યાર્ન (WPI)",
    "group": "cost",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 122.2,
-   "chg3": 11.6,
-   "chg12": 29.86,
-   "z3": 2.45,
-   "z12": 3.09,
-   "accel": 2.39,
-   "vol_ratio": 1.36,
+   "as_of": "2026-11",
+   "level": 118.5,
+   "chg3": 6.18,
+   "chg12": 27.83,
+   "z3": 1.3,
+   "z12": 2.8,
+   "accel": 0.96,
+   "vol_ratio": 1.71,
    "months": 132,
    "short": false,
    "state": "extreme",
    "hist": [
-    [
-     "2021-11",
-     105.599
-    ],
     [
      "2021-12",
      104.341
@@ -2397,11 +2393,15 @@
     ],
     [
      "2026-09",
-     119.5
+     120.1
     ],
     [
      "2026-10",
      122.2
+    ],
+    [
+     "2026-11",
+     118.5
     ]
    ],
    "source": "Office of the Economic Adviser, WPI item index via MoSPI API (base 2022-23; base 2011-12 history joined by ratio where available)",
@@ -2414,15 +2414,15 @@
    "gu": "પોલિમર (પોલિપ્રોપિલિન, WPI)",
    "group": "cost",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 121.7,
-   "chg3": 9.15,
-   "chg12": 40.69,
-   "z3": 1.35,
-   "z12": 3.31,
-   "accel": 1.12,
-   "vol_ratio": 1.07,
-   "months": 43,
+   "as_of": "2026-11",
+   "level": 121.4,
+   "chg3": 6.4,
+   "chg12": 42.15,
+   "z3": 0.95,
+   "z12": 3.05,
+   "accel": -0.14,
+   "vol_ratio": 0.85,
+   "months": 44,
    "short": true,
    "state": "extreme",
    "hist": [
@@ -2592,11 +2592,15 @@
     ],
     [
      "2026-09",
-     118.8
+     119.2
     ],
     [
      "2026-10",
      121.7
+    ],
+    [
+     "2026-11",
+     121.4
     ]
    ],
    "source": "Office of the Economic Adviser, WPI item index via MoSPI API (base 2022-23; base 2011-12 history joined by ratio where available)",
@@ -2609,22 +2613,18 @@
    "gu": "કપાસ (કાચો, WPI)",
    "group": "cost",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 95.2,
-   "chg3": 8.43,
-   "chg12": 27.44,
-   "z3": 0.95,
-   "z12": 1.19,
-   "accel": 0.06,
-   "vol_ratio": 0.56,
+   "as_of": "2026-11",
+   "level": 95.6,
+   "chg3": 6.1,
+   "chg12": 28.84,
+   "z3": 0.69,
+   "z12": 1.25,
+   "accel": 0.22,
+   "vol_ratio": 0.48,
    "months": 132,
    "short": false,
    "state": "moving",
    "hist": [
-    [
-     "2021-11",
-     74.911
-    ],
     [
      "2021-12",
      74.253
@@ -2855,11 +2855,15 @@
     ],
     [
      "2026-09",
-     94.3
+     94.9
     ],
     [
      "2026-10",
      95.2
+    ],
+    [
+     "2026-11",
+     95.6
     ]
    ],
    "source": "Office of the Economic Adviser, WPI item index via MoSPI API (base 2022-23; base 2011-12 history joined by ratio where available)",
@@ -3661,22 +3665,18 @@
    "gu": "સિમેન્ટ (OPC, WPI)",
    "group": "cost",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 98.1,
-   "chg3": 1.87,
+   "as_of": "2026-11",
+   "level": 98.3,
+   "chg3": 2.82,
    "chg12": 3.26,
-   "z3": 0.67,
+   "z3": 1.01,
    "z12": 0.81,
-   "accel": 0.96,
-   "vol_ratio": 0.65,
+   "accel": 1.48,
+   "vol_ratio": 0.71,
    "months": 132,
    "short": false,
    "state": "moving",
    "hist": [
-    [
-     "2021-11",
-     94.401
-    ],
     [
      "2021-12",
      92.775
@@ -3907,11 +3907,15 @@
     ],
     [
      "2026-09",
-     97.2
+     97.6
     ],
     [
      "2026-10",
      98.1
+    ],
+    [
+     "2026-11",
+     98.3
     ]
    ],
    "source": "Office of the Economic Adviser, WPI item index via MoSPI API (base 2022-23; base 2011-12 history joined by ratio where available)",
@@ -6039,14 +6043,14 @@
    "id": "real_estate",
    "en": "Real estate developers",
    "gu": "રિયલ એસ્ટેટ ડેવલપર",
-   "net": 0.51,
+   "net": 0.523,
    "reading": "high",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.2,
+    "margin": 0.213,
     "volume": 0.042,
     "debt": 0.268,
-    "wc": 0.227
+    "wc": 0.24
    },
    "comps": [
     {
@@ -6065,30 +6069,30 @@
      ]
     },
     {
-     "var": "steel",
-     "e": 0.0579,
-     "z": 1.23,
-     "c": 0.0709,
+     "var": "cement",
+     "e": 0.0816,
+     "z": 0.91,
+     "c": 0.0743,
      "legs": [
       {
        "leg": "cost",
-       "w": 0.0579,
-       "e": 0.0579,
+       "w": 0.0816,
+       "e": 0.0816,
        "tag": "[IO 2023-24]",
        "ch": "margin"
       }
      ]
     },
     {
-     "var": "cement",
-     "e": 0.0816,
-     "z": 0.74,
-     "c": 0.0604,
+     "var": "steel",
+     "e": 0.0579,
+     "z": 1.23,
+     "c": 0.0712,
      "legs": [
       {
        "leg": "cost",
-       "w": 0.0816,
-       "e": 0.0816,
+       "w": 0.0579,
+       "e": 0.0579,
        "tag": "[IO 2023-24]",
        "ch": "margin"
       }
@@ -6112,8 +6116,8 @@
     {
      "var": "power",
      "e": 0.0507,
-     "z": 0.69,
-     "c": 0.035,
+     "z": 0.67,
+     "c": 0.0337,
      "legs": [
       {
        "leg": "cost",
@@ -6306,301 +6310,17 @@
    "fsr": null
   },
   {
-   "id": "solar_epc",
-   "en": "Solar EPC",
-   "gu": "સોલર EPC",
-   "net": 0.438,
-   "reading": "high",
-   "coverage": 1.0,
-   "channels": {
-    "margin": 0.361,
-    "volume": -0.061,
-    "debt": 0.138,
-    "wc": 0.306
-   },
-   "comps": [
-    {
-     "var": "polymers",
-     "e": 0.0946,
-     "z": 2.33,
-     "c": 0.2204,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0946,
-       "e": 0.0946,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "in10",
-     "e": 0.08,
-     "z": 1.58,
-     "c": 0.1268,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "M",
-       "e": 0.08,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "exports",
-     "e": -0.08,
-     "z": 0.77,
-     "c": -0.0612,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "M",
-       "e": -0.08,
-       "tag": "[IO-derived strength]",
-       "basis": "export share 16.9%",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.0651,
-     "z": 0.69,
-     "c": 0.0449,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0651,
-       "e": 0.0651,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0554,
-     "z": 0.77,
-     "c": 0.0429,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0554,
-       "e": 0.0554,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "steel",
-     "e": 0.0324,
-     "z": 1.23,
-     "c": 0.0397,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0324,
-       "e": 0.0324,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0133,
-     "z": 0.98,
-     "c": 0.013,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0133,
-       "e": 0.0133,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "repo",
-     "e": 0.03,
-     "z": 0.38,
-     "c": 0.0114,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": -0.0223,
-     "z": 0.28,
-     "c": -0.0061,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.1462,
-       "export_share": 0.1686,
-       "e": -0.0223,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "nonferrous",
-     "e": 0.0503,
-     "z": 0.12,
-     "c": 0.006,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0503,
-       "e": 0.0503,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "cement",
-     "e": 0.0001,
-     "z": 0.74,
-     "c": 0.0001,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0001,
-       "e": 0.0001,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [],
-   "expo": {
-    "sut_cols": [
-     "Manufacture of Electrical equipments"
-    ],
-    "ic_share": 0.8049,
-    "tracked": 0.3112,
-    "untracked": 0.4937,
-    "excluded": [],
-    "import_share": 0.1462,
-    "export_share": 0.1686,
-    "cfc_share": 0.0422,
-    "no_cost": false,
-    "shared_col": [],
-    "pass_through": {
-     "level": "low",
-     "factor": 0.0,
-     "basis": "Fixed-price EPC contracts; module and metal price rises fall on the contractor.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 94,
-      "name": "Synthetic fibres, resin",
-      "var": "polymers",
-      "share": 0.0946,
-      "match": "direct"
-     },
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.0651,
-      "match": "direct"
-     },
-     {
-      "product": 101,
-      "name": "Non ferrous basic metals (including alloys)",
-      "var": "nonferrous",
-      "share": 0.0503,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.032,
-      "match": "proxy"
-     },
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0234,
-      "match": "direct"
-     },
-     {
-      "product": 98,
-      "name": "Iron and steel Ferro alloys",
-      "var": "steel",
-      "share": 0.0171,
-      "match": "direct"
-     },
-     {
-      "product": 129,
-      "name": "Gas",
-      "var": "natgas",
-      "share": 0.0133,
-      "match": "proxy"
-     },
-     {
-      "product": 100,
-      "name": "Iron and steel foundries",
-      "var": "steel",
-      "share": 0.0103,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Thin on fixed-price EPC; module price swings and duties (ALMM/BCD) matter.",
-    "fail": "Module/aluminium/copper or duty change after a fixed-price bid; delayed payments by developers; LDs for delay.",
-    "q": [
-     "Fixed-price order book and module price assumed?",
-     "ALMM/BCD exposure?",
-     "Developer credit quality?",
-     "LD exposure and delays?",
-     "BG utilisation?"
-    ],
-    "ews": [
-     "BG invocation",
-     "Unbilled revenue rising",
-     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
-     "Delayed project commissioning"
-    ],
-    "fsr": "None",
-    "val": "Unvalidated"
-   },
-   "fsr": null
-  },
-  {
    "id": "ceramics_tiles",
    "en": "Ceramics and tiles",
    "gu": "સિરામિક અને ટાઇલ્સ",
-   "net": 0.437,
+   "net": 0.416,
    "reading": "high",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.412,
+    "margin": 0.392,
     "volume": -0.023,
     "debt": 0.048,
-    "wc": 0.196
+    "wc": 0.176
    },
    "comps": [
     {
@@ -6621,8 +6341,8 @@
     {
      "var": "coal",
      "e": 0.0453,
-     "z": 3.0,
-     "c": 0.1359,
+     "z": 2.48,
+     "c": 0.1121,
      "legs": [
       {
        "leg": "cost",
@@ -6651,8 +6371,8 @@
     {
      "var": "cement",
      "e": 0.0441,
-     "z": 0.74,
-     "c": 0.0326,
+     "z": 0.91,
+     "c": 0.0401,
      "legs": [
       {
        "leg": "cost",
@@ -6713,8 +6433,8 @@
     {
      "var": "polyester",
      "e": 0.0052,
-     "z": 2.77,
-     "c": 0.0144,
+     "z": 2.05,
+     "c": 0.0107,
      "legs": [
       {
        "leg": "cost",
@@ -6743,8 +6463,8 @@
     {
      "var": "power",
      "e": 0.003,
-     "z": 0.69,
-     "c": 0.0021,
+     "z": 0.67,
+     "c": 0.002,
      "legs": [
       {
        "leg": "cost",
@@ -6773,8 +6493,8 @@
     {
      "var": "polymers",
      "e": 0.0003,
-     "z": 2.33,
-     "c": 0.0007,
+     "z": 2.0,
+     "c": 0.0006,
      "legs": [
       {
        "leg": "cost",
@@ -6921,6 +6641,290 @@
    "fsr": null
   },
   {
+   "id": "solar_epc",
+   "en": "Solar EPC",
+   "gu": "સોલર EPC",
+   "net": 0.405,
+   "reading": "high",
+   "coverage": 1.0,
+   "channels": {
+    "margin": 0.328,
+    "volume": -0.061,
+    "debt": 0.138,
+    "wc": 0.273
+   },
+   "comps": [
+    {
+     "var": "polymers",
+     "e": 0.0946,
+     "z": 2.0,
+     "c": 0.1892,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0946,
+       "e": 0.0946,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "in10",
+     "e": 0.08,
+     "z": 1.58,
+     "c": 0.1268,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "M",
+       "e": 0.08,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "exports",
+     "e": -0.08,
+     "z": 0.77,
+     "c": -0.0612,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "M",
+       "e": -0.08,
+       "tag": "[IO-derived strength]",
+       "basis": "export share 16.9%",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.0651,
+     "z": 0.67,
+     "c": 0.0433,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0651,
+       "e": 0.0651,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "brent",
+     "e": 0.0554,
+     "z": 0.77,
+     "c": 0.0429,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0554,
+       "e": 0.0554,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "steel",
+     "e": 0.0324,
+     "z": 1.23,
+     "c": 0.0399,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0324,
+       "e": 0.0324,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0133,
+     "z": 0.98,
+     "c": 0.013,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0133,
+       "e": 0.0133,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "repo",
+     "e": 0.03,
+     "z": 0.38,
+     "c": 0.0114,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": -0.0223,
+     "z": 0.28,
+     "c": -0.0061,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.1462,
+       "export_share": 0.1686,
+       "e": -0.0223,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "nonferrous",
+     "e": 0.0503,
+     "z": 0.12,
+     "c": 0.006,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0503,
+       "e": 0.0503,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "cement",
+     "e": 0.0001,
+     "z": 0.91,
+     "c": 0.0001,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0001,
+       "e": 0.0001,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [],
+   "expo": {
+    "sut_cols": [
+     "Manufacture of Electrical equipments"
+    ],
+    "ic_share": 0.8049,
+    "tracked": 0.3112,
+    "untracked": 0.4937,
+    "excluded": [],
+    "import_share": 0.1462,
+    "export_share": 0.1686,
+    "cfc_share": 0.0422,
+    "no_cost": false,
+    "shared_col": [],
+    "pass_through": {
+     "level": "low",
+     "factor": 0.0,
+     "basis": "Fixed-price EPC contracts; module and metal price rises fall on the contractor.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 94,
+      "name": "Synthetic fibres, resin",
+      "var": "polymers",
+      "share": 0.0946,
+      "match": "direct"
+     },
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.0651,
+      "match": "direct"
+     },
+     {
+      "product": 101,
+      "name": "Non ferrous basic metals (including alloys)",
+      "var": "nonferrous",
+      "share": 0.0503,
+      "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.032,
+      "match": "proxy"
+     },
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.0234,
+      "match": "direct"
+     },
+     {
+      "product": 98,
+      "name": "Iron and steel Ferro alloys",
+      "var": "steel",
+      "share": 0.0171,
+      "match": "direct"
+     },
+     {
+      "product": 129,
+      "name": "Gas",
+      "var": "natgas",
+      "share": 0.0133,
+      "match": "proxy"
+     },
+     {
+      "product": 100,
+      "name": "Iron and steel foundries",
+      "var": "steel",
+      "share": 0.0103,
+      "match": "proxy"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Thin on fixed-price EPC; module price swings and duties (ALMM/BCD) matter.",
+    "fail": "Module/aluminium/copper or duty change after a fixed-price bid; delayed payments by developers; LDs for delay.",
+    "q": [
+     "Fixed-price order book and module price assumed?",
+     "ALMM/BCD exposure?",
+     "Developer credit quality?",
+     "LD exposure and delays?",
+     "BG utilisation?"
+    ],
+    "ews": [
+     "BG invocation",
+     "Unbilled revenue rising",
+     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+     "Delayed project commissioning"
+    ],
+    "fsr": "None",
+    "val": "Unvalidated"
+   },
+   "fsr": null
+  },
+  {
    "id": "nbfc",
    "en": "NBFCs",
    "gu": "NBFC",
@@ -7042,694 +7046,17 @@
    "fsr": null
   },
   {
-   "id": "cotton_spinning",
-   "en": "Textiles: cotton spinning",
-   "gu": "ટેક્સટાઇલ: કોટન સ્પિનિંગ",
-   "net": 0.311,
-   "reading": "high",
-   "coverage": 0.95,
-   "channels": {
-    "margin": 0.385,
-    "volume": -0.085,
-    "debt": 0.011,
-    "wc": 0.267
-   },
-   "comps": [
-    {
-     "var": "cotton",
-     "e": 0.2921,
-     "z": 1.07,
-     "c": 0.3125,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.2921,
-       "e": 0.2921,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "freight",
-     "e": 0.03,
-     "z": 2.23,
-     "c": 0.0668,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "exports",
-     "e": -0.08,
-     "z": 0.77,
-     "c": -0.0612,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "M",
-       "e": -0.08,
-       "tag": "[IO-derived strength]",
-       "basis": "export share 17.4%",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": -0.1221,
-     "z": 0.28,
-     "c": -0.0336,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.0523,
-       "export_share": 0.1744,
-       "e": -0.1221,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "usdemand",
-     "e": -0.03,
-     "z": 0.78,
-     "c": -0.0235,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0249,
-     "z": 0.77,
-     "c": 0.0193,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0249,
-       "e": 0.0249,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.0212,
-     "z": 0.69,
-     "c": 0.0146,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0212,
-       "e": 0.0212,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "repo",
-     "e": 0.03,
-     "z": 0.38,
-     "c": 0.0114,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0053,
-     "z": 0.98,
-     "c": 0.0052,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0053,
-       "e": 0.0053,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [
-    {
-     "var": "monsoon",
-     "e": -0.03
-    }
-   ],
-   "expo": {
-    "sut_cols": [
-     "Manufacture of textiles + cotton ginning"
-    ],
-    "ic_share": 0.783,
-    "tracked": 0.3436,
-    "untracked": 0.3904,
-    "excluded": [
-     {
-      "product": 71,
-      "name": "Synthetic yarn and synthetic textiles",
-      "share": 0.0422
-     },
-     {
-      "product": 94,
-      "name": "Synthetic fibres, resin",
-      "share": 0.0069
-     }
-    ],
-    "import_share": 0.0523,
-    "export_share": 0.1744,
-    "cfc_share": 0.0469,
-    "no_cost": false,
-    "shared_col": [
-     "mmf_weaving"
-    ],
-    "pass_through": {
-     "level": "low",
-     "factor": 0.0,
-     "basis": "Spinners are price-takers on yarn; yarn follows cotton with a lag when export demand is soft.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 70,
-      "name": "Cotton Yarn and Cotton Textiles",
-      "var": "cotton",
-      "share": 0.1473,
-      "match": "proxy"
-     },
-     {
-      "product": 10,
-      "name": "Fibre Crop",
-      "var": "cotton",
-      "share": 0.1448,
-      "match": "direct"
-     },
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.0212,
-      "match": "direct"
-     },
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0136,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.0113,
-      "match": "proxy"
-     },
-     {
-      "product": 129,
-      "name": "Gas",
-      "var": "natgas",
-      "share": 0.0053,
-      "match": "proxy"
-     },
-     {
-      "product": 96,
-      "name": "Cement",
-      "var": "cement",
-      "share": 0.0,
-      "match": "direct"
-     },
-     {
-      "product": 99,
-      "name": "Iron and steel casting and forging",
-      "var": "steel",
-      "share": 0.0,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Thin (typical EBITDA single digit to low teens; inference). Yarn prices follow cotton with a lag; pass-through weak when China/Bangladesh demand is soft.",
-    "fail": "Cotton jumps sharply in a season while yarn lags; mill has bought cotton high for 3–4 months of stock, then yarn falls and inventory loses value. Working capital balloons as cotton is bought cash-down in Oct–Mar.",
-    "q": [
-     "How many months of cotton do you hold, and at what average cost vs today?",
-     "What share of yarn is sold to exporters vs domestic weavers, and on what credit terms?",
-     "Do you hedge on MCX cotton or fix prices with buyers? Show last season.",
-     "Power cost per kg of yarn and share of captive/solar power?",
-     "Which counts do you spin, and how did their realisation move in the last 6 months?"
-    ],
-    "ews": [
-     "Drawing-power shortfall in Oct–Mar cotton season",
-     "Stock statement shows rising cotton days with falling yarn sales",
-     "Delayed receivables from weaving clusters (Surat, Bhiwandi, Tiruppur)",
-     "Rising creditor days to ginners"
-    ],
-    "fsr": "Textiles",
-    "val": "No relationship post-2020 (r −0.06); 2015-18 no clear signal"
-   },
-   "fsr": {
-    "key": "textiles",
-    "parent": false,
-    "gnpa": [
-     [
-      "Mar-20",
-      13.1
-     ],
-     [
-      "Sep-20",
-      11.7
-     ],
-     [
-      "Mar-21",
-      12.3
-     ],
-     [
-      "Sep-21",
-      11.7
-     ],
-     [
-      "Mar-22",
-      9.0
-     ],
-     [
-      "Sep-22",
-      7.9
-     ],
-     [
-      "Mar-23",
-      7.0
-     ],
-     [
-      "Sep-23",
-      5.8
-     ],
-     [
-      "Mar-24",
-      5.2
-     ],
-     [
-      "Sep-24",
-      4.5
-     ],
-     [
-      "Mar-25",
-      3.6
-     ],
-     [
-      "Sep-25",
-      3.5
-     ],
-     [
-      "Mar-26",
-      3.1
-     ]
-    ]
-   }
-  },
-  {
-   "id": "gems_jewellery",
-   "en": "Gems and jewellery",
-   "gu": "હીરા અને ઝવેરાત",
-   "net": 0.286,
-   "reading": "high",
-   "coverage": 1.0,
-   "channels": {
-    "margin": 0.507,
-    "volume": -0.232,
-    "debt": 0.011,
-    "wc": -0.207
-   },
-   "comps": [
-    {
-     "var": "gold",
-     "e": -0.5963,
-     "z": -0.99,
-     "c": 0.5933,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0092,
-       "e": 0.0037,
-       "tag": "[IO 2023-24] remapped",
-       "ch": "margin"
-      },
-      {
-       "leg": "rev",
-       "strength": "S",
-       "e": -0.6,
-       "tag": "[MODEL]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "usdemand",
-     "e": -0.15,
-     "z": 0.78,
-     "c": -0.1177,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "S",
-       "e": -0.15,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "exports",
-     "e": -0.15,
-     "z": 0.77,
-     "c": -0.1147,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "S",
-       "e": -0.15,
-       "tag": "[IO-derived strength]",
-       "basis": "export share 52.7%",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": -0.3632,
-     "z": 0.28,
-     "c": -0.0999,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.409,
-       "export_share": 0.5268,
-       "e": -0.3632,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "repo",
-     "e": 0.03,
-     "z": 0.38,
-     "c": 0.0114,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.008,
-     "z": 0.69,
-     "c": 0.0055,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.02,
-       "e": 0.008,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0057,
-     "z": 0.77,
-     "c": 0.0044,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0142,
-       "e": 0.0057,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "steel",
-     "e": 0.0029,
-     "z": 1.23,
-     "c": 0.0036,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0071,
-       "e": 0.0029,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "polymers",
-     "e": 0.0001,
-     "z": 2.33,
-     "c": 0.0002,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0003,
-       "e": 0.0001,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "grains",
-     "e": 0.0002,
-     "z": 0.35,
-     "c": 0.0001,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0004,
-       "e": 0.0002,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0001,
-     "z": 0.98,
-     "c": 0.0001,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0003,
-       "e": 0.0001,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [],
-   "expo": {
-    "sut_cols": [
-     "Other Manufacturing"
-    ],
-    "ic_share": 0.7835,
-    "tracked": 0.0515,
-    "untracked": 0.732,
-    "excluded": [],
-    "import_share": 0.409,
-    "export_share": 0.5268,
-    "cfc_share": 0.0468,
-    "no_cost": false,
-    "shared_col": [],
-    "pass_through": {
-     "level": "high",
-     "factor": 0.6,
-     "basis": "Jewellery is priced off the day's gold rate, so gold moves pass to buyers; diamond prices do not.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.02,
-      "match": "direct"
-     },
-     {
-      "product": 101,
-      "name": "Non ferrous basic metals (including alloys)",
-      "var": "gold",
-      "share": 0.0092,
-      "match": "direct (industry-specific remap)"
-     },
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0083,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.0059,
-      "match": "proxy"
-     },
-     {
-      "product": 98,
-      "name": "Iron and steel Ferro alloys",
-      "var": "steel",
-      "share": 0.0041,
-      "match": "direct"
-     },
-     {
-      "product": 100,
-      "name": "Iron and steel foundries",
-      "var": "steel",
-      "share": 0.0016,
-      "match": "proxy"
-     },
-     {
-      "product": 99,
-      "name": "Iron and steel casting and forging",
-      "var": "steel",
-      "share": 0.0015,
-      "match": "proxy"
-     },
-     {
-      "product": 61,
-      "name": "Others (Grain Mill Products)",
-      "var": "grains",
-      "share": 0.0004,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Very thin (low single digit margin on polished diamonds; inference). High inventory and receivable intensity; depends on US/Hong Kong/China demand and lab-grown competition.",
-    "fail": "Polished price falls (LGD substitution, weak US demand) while rough stock was bought high; inventory and receivables from overseas group entities become illiquid. Sharp gold swings change collateral value and inventory losses for jewellers.",
-    "q": [
-     "What share of sales go to related or overseas group entities?",
-     "Inventory days and how much is older than 180 days?",
-     "Lab-grown vs natural share of sales, and price trend in both?",
-     "Do you hedge gold/USD? Show positions.",
-     "Who audits stock, and when was the last physical verification?"
-    ],
-    "ews": [
-     "Export realisation delays (EDPMS overdue)",
-     "Packing credit overdue or rolled",
-     "Round-tripping signs: sales and purchases with the same parties",
-     "Rising inventory in stock statements while sales fall"
-    ],
-    "fsr": "Gems and jewellery",
-    "val": "No relationship post-2020 (r −0.05)"
-   },
-   "fsr": {
-    "key": "gems_jewellery",
-    "parent": false,
-    "gnpa": [
-     [
-      "Mar-20",
-      24.8
-     ],
-     [
-      "Sep-20",
-      24.1
-     ],
-     [
-      "Mar-21",
-      24.0
-     ],
-     [
-      "Sep-21",
-      20.7
-     ],
-     [
-      "Mar-22",
-      18.4
-     ],
-     [
-      "Sep-22",
-      16.7
-     ],
-     [
-      "Mar-23",
-      16.6
-     ],
-     [
-      "Sep-23",
-      11.9
-     ],
-     [
-      "Mar-24",
-      6.7
-     ],
-     [
-      "Sep-24",
-      5.1
-     ],
-     [
-      "Mar-25",
-      4.2
-     ],
-     [
-      "Sep-25",
-      2.8
-     ],
-     [
-      "Mar-26",
-      1.8
-     ]
-    ]
-   }
-  },
-  {
    "id": "construction_infra",
    "en": "Construction and infrastructure contractors",
    "gu": "કન્સ્ટ્રક્શન અને ઇન્ફ્રા કોન્ટ્રાક્ટર",
-   "net": 0.278,
+   "net": 0.287,
    "reading": "high",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.14,
+    "margin": 0.149,
     "volume": 0.0,
     "debt": 0.138,
-    "wc": 0.185
+    "wc": 0.198
    },
    "comps": [
     {
@@ -7748,25 +7075,10 @@
      ]
     },
     {
-     "var": "steel",
-     "e": 0.0405,
-     "z": 1.23,
-     "c": 0.0496,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0579,
-       "e": 0.0405,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
      "var": "cement",
      "e": 0.0571,
-     "z": 0.74,
-     "c": 0.0423,
+     "z": 0.91,
+     "c": 0.052,
      "legs": [
       {
        "leg": "cost",
@@ -7778,10 +7090,25 @@
      ]
     },
     {
+     "var": "steel",
+     "e": 0.0405,
+     "z": 1.23,
+     "c": 0.0498,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0579,
+       "e": 0.0405,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
      "var": "power",
      "e": 0.0355,
-     "z": 0.69,
-     "c": 0.0245,
+     "z": 0.67,
+     "c": 0.0236,
      "legs": [
       {
        "leg": "cost",
@@ -8031,6 +7358,683 @@
    }
   },
   {
+   "id": "gems_jewellery",
+   "en": "Gems and jewellery",
+   "gu": "હીરા અને ઝવેરાત",
+   "net": 0.286,
+   "reading": "high",
+   "coverage": 1.0,
+   "channels": {
+    "margin": 0.507,
+    "volume": -0.232,
+    "debt": 0.011,
+    "wc": -0.208
+   },
+   "comps": [
+    {
+     "var": "gold",
+     "e": -0.5963,
+     "z": -0.99,
+     "c": 0.5933,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0092,
+       "e": 0.0037,
+       "tag": "[IO 2023-24] remapped",
+       "ch": "margin"
+      },
+      {
+       "leg": "rev",
+       "strength": "S",
+       "e": -0.6,
+       "tag": "[MODEL]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.15,
+     "z": 0.78,
+     "c": -0.1177,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "S",
+       "e": -0.15,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "exports",
+     "e": -0.15,
+     "z": 0.77,
+     "c": -0.1147,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "S",
+       "e": -0.15,
+       "tag": "[IO-derived strength]",
+       "basis": "export share 52.7%",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": -0.3632,
+     "z": 0.28,
+     "c": -0.0999,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.409,
+       "export_share": 0.5268,
+       "e": -0.3632,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "repo",
+     "e": 0.03,
+     "z": 0.38,
+     "c": 0.0114,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.008,
+     "z": 0.67,
+     "c": 0.0053,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.02,
+       "e": 0.008,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "brent",
+     "e": 0.0057,
+     "z": 0.77,
+     "c": 0.0044,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0142,
+       "e": 0.0057,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "steel",
+     "e": 0.0029,
+     "z": 1.23,
+     "c": 0.0036,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0071,
+       "e": 0.0029,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "polymers",
+     "e": 0.0001,
+     "z": 2.0,
+     "c": 0.0002,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0003,
+       "e": 0.0001,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "grains",
+     "e": 0.0002,
+     "z": 0.35,
+     "c": 0.0001,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0004,
+       "e": 0.0002,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0001,
+     "z": 0.98,
+     "c": 0.0001,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0003,
+       "e": 0.0001,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [],
+   "expo": {
+    "sut_cols": [
+     "Other Manufacturing"
+    ],
+    "ic_share": 0.7835,
+    "tracked": 0.0515,
+    "untracked": 0.732,
+    "excluded": [],
+    "import_share": 0.409,
+    "export_share": 0.5268,
+    "cfc_share": 0.0468,
+    "no_cost": false,
+    "shared_col": [],
+    "pass_through": {
+     "level": "high",
+     "factor": 0.6,
+     "basis": "Jewellery is priced off the day's gold rate, so gold moves pass to buyers; diamond prices do not.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.02,
+      "match": "direct"
+     },
+     {
+      "product": 101,
+      "name": "Non ferrous basic metals (including alloys)",
+      "var": "gold",
+      "share": 0.0092,
+      "match": "direct (industry-specific remap)"
+     },
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.0083,
+      "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.0059,
+      "match": "proxy"
+     },
+     {
+      "product": 98,
+      "name": "Iron and steel Ferro alloys",
+      "var": "steel",
+      "share": 0.0041,
+      "match": "direct"
+     },
+     {
+      "product": 100,
+      "name": "Iron and steel foundries",
+      "var": "steel",
+      "share": 0.0016,
+      "match": "proxy"
+     },
+     {
+      "product": 99,
+      "name": "Iron and steel casting and forging",
+      "var": "steel",
+      "share": 0.0015,
+      "match": "proxy"
+     },
+     {
+      "product": 61,
+      "name": "Others (Grain Mill Products)",
+      "var": "grains",
+      "share": 0.0004,
+      "match": "proxy"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Very thin (low single digit margin on polished diamonds; inference). High inventory and receivable intensity; depends on US/Hong Kong/China demand and lab-grown competition.",
+    "fail": "Polished price falls (LGD substitution, weak US demand) while rough stock was bought high; inventory and receivables from overseas group entities become illiquid. Sharp gold swings change collateral value and inventory losses for jewellers.",
+    "q": [
+     "What share of sales go to related or overseas group entities?",
+     "Inventory days and how much is older than 180 days?",
+     "Lab-grown vs natural share of sales, and price trend in both?",
+     "Do you hedge gold/USD? Show positions.",
+     "Who audits stock, and when was the last physical verification?"
+    ],
+    "ews": [
+     "Export realisation delays (EDPMS overdue)",
+     "Packing credit overdue or rolled",
+     "Round-tripping signs: sales and purchases with the same parties",
+     "Rising inventory in stock statements while sales fall"
+    ],
+    "fsr": "Gems and jewellery",
+    "val": "No relationship post-2020 (r −0.05)"
+   },
+   "fsr": {
+    "key": "gems_jewellery",
+    "parent": false,
+    "gnpa": [
+     [
+      "Mar-20",
+      24.8
+     ],
+     [
+      "Sep-20",
+      24.1
+     ],
+     [
+      "Mar-21",
+      24.0
+     ],
+     [
+      "Sep-21",
+      20.7
+     ],
+     [
+      "Mar-22",
+      18.4
+     ],
+     [
+      "Sep-22",
+      16.7
+     ],
+     [
+      "Mar-23",
+      16.6
+     ],
+     [
+      "Sep-23",
+      11.9
+     ],
+     [
+      "Mar-24",
+      6.7
+     ],
+     [
+      "Sep-24",
+      5.1
+     ],
+     [
+      "Mar-25",
+      4.2
+     ],
+     [
+      "Sep-25",
+      2.8
+     ],
+     [
+      "Mar-26",
+      1.8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cotton_spinning",
+   "en": "Textiles: cotton spinning",
+   "gu": "ટેક્સટાઇલ: કોટન સ્પિનિંગ",
+   "net": 0.282,
+   "reading": "high",
+   "coverage": 0.95,
+   "channels": {
+    "margin": 0.355,
+    "volume": -0.085,
+    "debt": 0.011,
+    "wc": 0.237
+   },
+   "comps": [
+    {
+     "var": "cotton",
+     "e": 0.2921,
+     "z": 0.97,
+     "c": 0.2833,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.2921,
+       "e": 0.2921,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "freight",
+     "e": 0.03,
+     "z": 2.23,
+     "c": 0.0668,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "exports",
+     "e": -0.08,
+     "z": 0.77,
+     "c": -0.0612,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "M",
+       "e": -0.08,
+       "tag": "[IO-derived strength]",
+       "basis": "export share 17.4%",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": -0.1221,
+     "z": 0.28,
+     "c": -0.0336,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.0523,
+       "export_share": 0.1744,
+       "e": -0.1221,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.03,
+     "z": 0.78,
+     "c": -0.0235,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "brent",
+     "e": 0.0249,
+     "z": 0.77,
+     "c": 0.0193,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0249,
+       "e": 0.0249,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.0212,
+     "z": 0.67,
+     "c": 0.0141,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0212,
+       "e": 0.0212,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "repo",
+     "e": 0.03,
+     "z": 0.38,
+     "c": 0.0114,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0053,
+     "z": 0.98,
+     "c": 0.0052,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0053,
+       "e": 0.0053,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [
+    {
+     "var": "monsoon",
+     "e": -0.03
+    }
+   ],
+   "expo": {
+    "sut_cols": [
+     "Manufacture of textiles + cotton ginning"
+    ],
+    "ic_share": 0.783,
+    "tracked": 0.3436,
+    "untracked": 0.3904,
+    "excluded": [
+     {
+      "product": 71,
+      "name": "Synthetic yarn and synthetic textiles",
+      "share": 0.0422
+     },
+     {
+      "product": 94,
+      "name": "Synthetic fibres, resin",
+      "share": 0.0069
+     }
+    ],
+    "import_share": 0.0523,
+    "export_share": 0.1744,
+    "cfc_share": 0.0469,
+    "no_cost": false,
+    "shared_col": [
+     "mmf_weaving"
+    ],
+    "pass_through": {
+     "level": "low",
+     "factor": 0.0,
+     "basis": "Spinners are price-takers on yarn; yarn follows cotton with a lag when export demand is soft.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 70,
+      "name": "Cotton Yarn and Cotton Textiles",
+      "var": "cotton",
+      "share": 0.1473,
+      "match": "proxy"
+     },
+     {
+      "product": 10,
+      "name": "Fibre Crop",
+      "var": "cotton",
+      "share": 0.1448,
+      "match": "direct"
+     },
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.0212,
+      "match": "direct"
+     },
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.0136,
+      "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.0113,
+      "match": "proxy"
+     },
+     {
+      "product": 129,
+      "name": "Gas",
+      "var": "natgas",
+      "share": 0.0053,
+      "match": "proxy"
+     },
+     {
+      "product": 96,
+      "name": "Cement",
+      "var": "cement",
+      "share": 0.0,
+      "match": "direct"
+     },
+     {
+      "product": 99,
+      "name": "Iron and steel casting and forging",
+      "var": "steel",
+      "share": 0.0,
+      "match": "proxy"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Thin (typical EBITDA single digit to low teens; inference). Yarn prices follow cotton with a lag; pass-through weak when China/Bangladesh demand is soft.",
+    "fail": "Cotton jumps sharply in a season while yarn lags; mill has bought cotton high for 3–4 months of stock, then yarn falls and inventory loses value. Working capital balloons as cotton is bought cash-down in Oct–Mar.",
+    "q": [
+     "How many months of cotton do you hold, and at what average cost vs today?",
+     "What share of yarn is sold to exporters vs domestic weavers, and on what credit terms?",
+     "Do you hedge on MCX cotton or fix prices with buyers? Show last season.",
+     "Power cost per kg of yarn and share of captive/solar power?",
+     "Which counts do you spin, and how did their realisation move in the last 6 months?"
+    ],
+    "ews": [
+     "Drawing-power shortfall in Oct–Mar cotton season",
+     "Stock statement shows rising cotton days with falling yarn sales",
+     "Delayed receivables from weaving clusters (Surat, Bhiwandi, Tiruppur)",
+     "Rising creditor days to ginners"
+    ],
+    "fsr": "Textiles",
+    "val": "No relationship post-2020 (r −0.06); 2015-18 no clear signal"
+   },
+   "fsr": {
+    "key": "textiles",
+    "parent": false,
+    "gnpa": [
+     [
+      "Mar-20",
+      13.1
+     ],
+     [
+      "Sep-20",
+      11.7
+     ],
+     [
+      "Mar-21",
+      12.3
+     ],
+     [
+      "Sep-21",
+      11.7
+     ],
+     [
+      "Mar-22",
+      9.0
+     ],
+     [
+      "Sep-22",
+      7.9
+     ],
+     [
+      "Mar-23",
+      7.0
+     ],
+     [
+      "Sep-23",
+      5.8
+     ],
+     [
+      "Mar-24",
+      5.2
+     ],
+     [
+      "Sep-24",
+      4.5
+     ],
+     [
+      "Mar-25",
+      3.6
+     ],
+     [
+      "Sep-25",
+      3.5
+     ],
+     [
+      "Mar-26",
+      3.1
+     ]
+    ]
+   }
+  },
+  {
    "id": "power_renewable",
    "en": "Power: renewable",
    "gu": "વીજળી: રિન્યુએબલ",
@@ -8179,7 +8183,7 @@
    "id": "rice_agri",
    "en": "Rice and agri processing",
    "gu": "ચોખા અને કૃષિ પ્રોસેસિંગ",
-   "net": 0.24,
+   "net": 0.239,
    "reading": "building",
    "coverage": 0.62,
    "channels": {
@@ -8259,8 +8263,8 @@
     {
      "var": "power",
      "e": 0.0132,
-     "z": 0.69,
-     "c": 0.0091,
+     "z": 0.67,
+     "c": 0.0088,
      "legs": [
       {
        "leg": "cost",
@@ -8635,8 +8639,8 @@
     {
      "var": "cement",
      "e": 0.0023,
-     "z": 0.74,
-     "c": 0.0017,
+     "z": 0.91,
+     "c": 0.0021,
      "legs": [
       {
        "leg": "cost",
@@ -8650,7 +8654,7 @@
     {
      "var": "power",
      "e": 0.0015,
-     "z": 0.69,
+     "z": 0.67,
      "c": 0.001,
      "legs": [
       {
@@ -8766,24 +8770,248 @@
    "fsr": null
   },
   {
-   "id": "steel_rerollers",
-   "en": "Steel re-rollers and secondary steel",
-   "gu": "સ્ટીલ રી-રોલર્સ અને સેકન્ડરી સ્ટીલ",
-   "net": 0.219,
+   "id": "logistics",
+   "en": "Logistics and road transport",
+   "gu": "લોજિસ્ટિક્સ અને રોડ ટ્રાન્સપોર્ટ",
+   "net": 0.179,
    "reading": "building",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.294,
+    "margin": 0.183,
+    "volume": -0.063,
+    "debt": 0.059,
+    "wc": 0.185
+   },
+   "comps": [
+    {
+     "var": "brent",
+     "e": 0.2127,
+     "z": 0.77,
+     "c": 0.1648,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.3039,
+       "e": 0.2127,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "iip",
+     "e": -0.08,
+     "z": 0.79,
+     "c": -0.0632,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "M",
+       "e": -0.08,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "in10",
+     "e": 0.03,
+     "z": 1.58,
+     "c": 0.0475,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "repo",
+     "e": 0.03,
+     "z": 0.38,
+     "c": 0.0114,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": 0.0328,
+     "z": 0.28,
+     "c": 0.009,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.0468,
+       "export_share": 0.0,
+       "e": 0.0328,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0055,
+     "z": 0.98,
+     "c": 0.0054,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0079,
+       "e": 0.0055,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.0052,
+     "z": 0.67,
+     "c": 0.0035,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0074,
+       "e": 0.0052,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "cement",
+     "e": 0.0002,
+     "z": 0.91,
+     "c": 0.0002,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0003,
+       "e": 0.0002,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [],
+   "expo": {
+    "sut_cols": [
+     "Land Transport"
+    ],
+    "ic_share": 0.5546,
+    "tracked": 0.3194,
+    "untracked": 0.2352,
+    "excluded": [],
+    "import_share": 0.0468,
+    "export_share": 0.0,
+    "cfc_share": 0.0557,
+    "no_cost": false,
+    "shared_col": [],
+    "pass_through": {
+     "level": "medium",
+     "factor": 0.3,
+     "basis": "Diesel escalation clauses are common in contracts, but spot truck rates lag.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.3035,
+      "match": "direct"
+     },
+     {
+      "product": 129,
+      "name": "Gas",
+      "var": "natgas",
+      "share": 0.0079,
+      "match": "proxy"
+     },
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.0074,
+      "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.0004,
+      "match": "proxy"
+     },
+     {
+      "product": 96,
+      "name": "Cement",
+      "var": "cement",
+      "share": 0.0003,
+      "match": "direct"
+     },
+     {
+      "product": 57,
+      "name": "Edible Oils and Fats",
+      "var": "edible_oil",
+      "share": 0.0,
+      "match": "direct"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Thin; diesel ~35-40% of fleet operating cost (inference).",
+    "fail": "Diesel rises while freight rates lag (oversupply of trucks); vehicle loan EMIs strain cash flows.",
+    "q": [
+     "Fuel cost share and pass-through clauses?",
+     "Fleet age and utilisation?",
+     "Customer concentration?",
+     "Receivable days?",
+     "EMI burden vs revenue?"
+    ],
+    "ews": [
+     "EMI bounces",
+     "Diesel spikes",
+     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+     "Fleet idle"
+    ],
+    "fsr": "None (services)",
+    "val": "Unvalidated"
+   },
+   "fsr": null
+  },
+  {
+   "id": "steel_rerollers",
+   "en": "Steel re-rollers and secondary steel",
+   "gu": "સ્ટીલ રી-રોલર્સ અને સેકન્ડરી સ્ટીલ",
+   "net": 0.161,
+   "reading": "building",
+   "coverage": 1.0,
+   "channels": {
+    "margin": 0.235,
     "volume": -0.086,
     "debt": 0.011,
-    "wc": 0.558
+    "wc": 0.501
    },
    "comps": [
     {
      "var": "coal",
      "e": 0.1101,
-     "z": 3.0,
-     "c": 0.3303,
+     "z": 2.48,
+     "c": 0.2725,
      "legs": [
       {
        "leg": "cost",
@@ -8798,7 +9026,7 @@
      "var": "steel",
      "e": -0.0798,
      "z": 1.23,
-     "c": -0.0978,
+     "c": -0.0982,
      "legs": [
       {
        "leg": "cost",
@@ -8911,8 +9139,8 @@
     {
      "var": "power",
      "e": 0.0107,
-     "z": 0.69,
-     "c": 0.0074,
+     "z": 0.67,
+     "c": 0.0071,
      "legs": [
       {
        "leg": "cost",
@@ -9107,74 +9335,29 @@
    }
   },
   {
-   "id": "logistics",
-   "en": "Logistics and road transport",
-   "gu": "લોજિસ્ટિક્સ અને રોડ ટ્રાન્સપોર્ટ",
-   "net": 0.179,
+   "id": "telecom",
+   "en": "Telecom and towers",
+   "gu": "ટેલિકોમ અને ટાવર",
+   "net": 0.149,
    "reading": "building",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.183,
-    "volume": -0.063,
-    "debt": 0.059,
-    "wc": 0.185
+    "margin": 0.022,
+    "volume": 0.0,
+    "debt": 0.127,
+    "wc": 0.015
    },
    "comps": [
     {
-     "var": "brent",
-     "e": 0.2127,
-     "z": 0.77,
-     "c": 0.1648,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.3039,
-       "e": 0.2127,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "iip",
-     "e": -0.08,
-     "z": 0.79,
-     "c": -0.0632,
+     "var": "in10",
+     "e": 0.08,
+     "z": 1.58,
+     "c": 0.1268,
      "legs": [
       {
        "leg": "model",
        "strength": "M",
-       "e": -0.08,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "in10",
-     "e": 0.03,
-     "z": 1.58,
-     "c": 0.0475,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "repo",
-     "e": 0.03,
-     "z": 0.38,
-     "c": 0.0114,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
+       "e": 0.08,
        "tag": "[MODEL]",
        "ch": "debt"
       }
@@ -9182,45 +9365,45 @@
     },
     {
      "var": "usdinr",
-     "e": 0.0328,
+     "e": 0.0256,
      "z": 0.28,
-     "c": 0.009,
+     "c": 0.007,
      "legs": [
       {
        "leg": "fx",
-       "import_share": 0.0468,
-       "export_share": 0.0,
-       "e": 0.0328,
+       "import_share": 0.0574,
+       "export_share": 0.0318,
+       "e": 0.0256,
        "tag": "[IO 2023-24 derived]",
        "ch": "margin"
       }
      ]
     },
     {
-     "var": "natgas",
-     "e": 0.0055,
-     "z": 0.98,
-     "c": 0.0054,
+     "var": "brent",
+     "e": 0.0073,
+     "z": 0.77,
+     "c": 0.0057,
      "legs": [
       {
        "leg": "cost",
-       "w": 0.0079,
-       "e": 0.0055,
+       "w": 0.0073,
+       "e": 0.0073,
        "tag": "[IO 2023-24]",
        "ch": "margin"
       }
      ]
     },
     {
-     "var": "power",
-     "e": 0.0052,
-     "z": 0.69,
-     "c": 0.0036,
+     "var": "natgas",
+     "e": 0.0045,
+     "z": 0.98,
+     "c": 0.0044,
      "legs": [
       {
        "leg": "cost",
-       "w": 0.0074,
-       "e": 0.0052,
+       "w": 0.0045,
+       "e": 0.0045,
        "tag": "[IO 2023-24]",
        "ch": "margin"
       }
@@ -9228,14 +9411,29 @@
     },
     {
      "var": "cement",
-     "e": 0.0002,
-     "z": 0.74,
-     "c": 0.0001,
+     "e": 0.0032,
+     "z": 0.91,
+     "c": 0.0029,
      "legs": [
       {
        "leg": "cost",
-       "w": 0.0003,
-       "e": 0.0002,
+       "w": 0.0032,
+       "e": 0.0032,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.0029,
+     "z": 0.67,
+     "c": 0.0019,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0029,
+       "e": 0.0029,
        "tag": "[IO 2023-24]",
        "ch": "margin"
       }
@@ -9245,21 +9443,21 @@
    "unknown": [],
    "expo": {
     "sut_cols": [
-     "Land Transport"
+     "Communication"
     ],
-    "ic_share": 0.5546,
-    "tracked": 0.3194,
-    "untracked": 0.2352,
+    "ic_share": 0.5374,
+    "tracked": 0.0179,
+    "untracked": 0.5195,
     "excluded": [],
-    "import_share": 0.0468,
-    "export_share": 0.0,
-    "cfc_share": 0.0557,
+    "import_share": 0.0574,
+    "export_share": 0.0318,
+    "cfc_share": 0.2815,
     "no_cost": false,
     "shared_col": [],
     "pass_through": {
-     "level": "medium",
-     "factor": 0.3,
-     "basis": "Diesel escalation clauses are common in contracts, but spot truck rates lag.",
+     "level": "low",
+     "factor": 0.0,
+     "basis": "Tariffs change rarely and in steps.",
      "source": "[ASSUMPTION]",
      "url": null,
      "tag": "[ASSUMPTION]"
@@ -9269,86 +9467,772 @@
       "product": 85,
       "name": "Petroleum products",
       "var": "brent",
-      "share": 0.3035,
+      "share": 0.0072,
       "match": "direct"
      },
      {
       "product": 129,
       "name": "Gas",
       "var": "natgas",
-      "share": 0.0079,
-      "match": "proxy"
-     },
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.0074,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.0004,
+      "share": 0.0045,
       "match": "proxy"
      },
      {
       "product": 96,
       "name": "Cement",
       "var": "cement",
-      "share": 0.0003,
+      "share": 0.0032,
       "match": "direct"
      },
      {
-      "product": 57,
-      "name": "Edible Oils and Fats",
-      "var": "edible_oil",
-      "share": 0.0,
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.0029,
       "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.0001,
+      "match": "proxy"
+     },
+     {
+      "product": 47,
+      "name": "Bauxite",
+      "var": "nonferrous",
+      "share": 0.0,
+      "match": "proxy"
+     },
+     {
+      "product": 60,
+      "name": "Rice (Grain Mill Products)",
+      "var": "grains",
+      "share": 0.0,
+      "match": "proxy"
      }
     ]
    },
    "card": {
-    "buffer": "Thin; diesel ~35-40% of fleet operating cost (inference).",
-    "fail": "Diesel rises while freight rates lag (oversupply of trucks); vehicle loan EMIs strain cash flows.",
+    "buffer": "Large players stable; small vendors depend on telcos' payments.",
+    "fail": "Spectrum/AGR dues and capex on borrowed money; weaker telco delays vendor payments.",
     "q": [
-     "Fuel cost share and pass-through clauses?",
-     "Fleet age and utilisation?",
-     "Customer concentration?",
-     "Receivable days?",
-     "EMI burden vs revenue?"
+     "Revenue from each telco?",
+     "Receivables from the weakest telco?",
+     "Debt maturity and FX exposure?",
+     "Tower tenancy ratio?",
+     "Capex plans?"
     ],
     "ews": [
-     "EMI bounces",
-     "Diesel spikes",
+     "Telco payment delays",
+     "Rating actions",
      "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
-     "Fleet idle"
+     "Equipment import LC delays"
     ],
-    "fsr": "None (services)",
+    "fsr": "Infrastructure (in some FSRs)",
+    "val": "Unvalidated"
+   },
+   "fsr": {
+    "key": "infrastructure",
+    "parent": true,
+    "gnpa": [
+     [
+      "Mar-20",
+      13.1
+     ],
+     [
+      "Sep-20",
+      11.9
+     ],
+     [
+      "Mar-21",
+      10.5
+     ],
+     [
+      "Sep-21",
+      9.2
+     ],
+     [
+      "Mar-22",
+      7.7
+     ],
+     [
+      "Sep-22",
+      6.0
+     ],
+     [
+      "Mar-23",
+      3.6
+     ],
+     [
+      "Sep-23",
+      3.5
+     ],
+     [
+      "Mar-24",
+      2.8
+     ],
+     [
+      "Sep-24",
+      2.8
+     ],
+     [
+      "Mar-25",
+      2.0
+     ],
+     [
+      "Sep-25",
+      1.5
+     ],
+     [
+      "Mar-26",
+      1.2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "consumer_durables",
+   "en": "Consumer durables",
+   "gu": "કન્ઝ્યુમર ડ્યુરેબલ્સ",
+   "net": 0.147,
+   "reading": "building",
+   "coverage": 0.93,
+   "channels": {
+    "margin": 0.19,
+    "volume": -0.043,
+    "debt": 0.0,
+    "wc": 0.25
+   },
+   "comps": [
+    {
+     "var": "polymers",
+     "e": 0.0579,
+     "z": 2.0,
+     "c": 0.1158,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0827,
+       "e": 0.0579,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "exports",
+     "e": -0.08,
+     "z": 0.77,
+     "c": -0.0612,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "M",
+       "e": -0.08,
+       "tag": "[IO-derived strength]",
+       "basis": "export share 16.9%",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "cpi",
+     "e": 0.03,
+     "z": 1.38,
+     "c": 0.0415,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.0413,
+     "z": 0.67,
+     "c": 0.0275,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.059,
+       "e": 0.0413,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "brent",
+     "e": 0.0344,
+     "z": 0.77,
+     "c": 0.0267,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0491,
+       "e": 0.0344,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "steel",
+     "e": 0.0195,
+     "z": 1.23,
+     "c": 0.024,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0278,
+       "e": 0.0195,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "iip",
+     "e": -0.03,
+     "z": 0.79,
+     "c": -0.0237,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": -0.054,
+     "z": 0.28,
+     "c": -0.0149,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.1639,
+       "export_share": 0.1687,
+       "e": -0.054,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0078,
+     "z": 0.98,
+     "c": 0.0076,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0112,
+       "e": 0.0078,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "nonferrous",
+     "e": 0.0306,
+     "z": 0.12,
+     "c": 0.0037,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0438,
+       "e": 0.0306,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "cement",
+     "e": 0.0001,
+     "z": 0.91,
+     "c": 0.0001,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0001,
+       "e": 0.0001,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [
+    {
+     "var": "monsoon",
+     "e": -0.03
+    }
+   ],
+   "expo": {
+    "sut_cols": [
+     "Manufacture of Electrical equipments",
+     "Manufacture of electronic component, consumer electronics, magnetic and optical media"
+    ],
+    "ic_share": 0.799,
+    "tracked": 0.2737,
+    "untracked": 0.5253,
+    "excluded": [],
+    "import_share": 0.1639,
+    "export_share": 0.1687,
+    "cfc_share": 0.0434,
+    "no_cost": false,
+    "shared_col": [],
+    "pass_through": {
+     "level": "medium",
+     "factor": 0.3,
+     "basis": "Brands raise list prices periodically after commodity rises.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 94,
+      "name": "Synthetic fibres, resin",
+      "var": "polymers",
+      "share": 0.0827,
+      "match": "direct"
+     },
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.059,
+      "match": "direct"
+     },
+     {
+      "product": 101,
+      "name": "Non ferrous basic metals (including alloys)",
+      "var": "nonferrous",
+      "share": 0.0438,
+      "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.0295,
+      "match": "proxy"
+     },
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.0196,
+      "match": "direct"
+     },
+     {
+      "product": 98,
+      "name": "Iron and steel Ferro alloys",
+      "var": "steel",
+      "share": 0.0148,
+      "match": "direct"
+     },
+     {
+      "product": 129,
+      "name": "Gas",
+      "var": "natgas",
+      "share": 0.0112,
+      "match": "proxy"
+     },
+     {
+      "product": 100,
+      "name": "Iron and steel foundries",
+      "var": "steel",
+      "share": 0.0088,
+      "match": "proxy"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Moderate for brands; EMS/assemblers thin.",
+    "fail": "Copper/aluminium/steel rise and import components cost more (weak rupee) while demand is weak; channel inventory stuffing hides it.",
+    "q": [
+     "Commodity pass-through and price hikes taken?",
+     "Import content and hedging?",
+     "Channel inventory weeks?",
+     "PLI dependence?",
+     "Warranty claims?"
+    ],
+    "ews": [
+     "Channel inventory build",
+     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+     "Import LC devolvement",
+     "Receivable stretch"
+    ],
+    "fsr": "Engineering (partly)",
     "val": "Unvalidated"
    },
    "fsr": null
   },
   {
+   "id": "food_processing",
+   "en": "Food processing",
+   "gu": "ફૂડ પ્રોસેસિંગ",
+   "net": 0.133,
+   "reading": "building",
+   "coverage": 0.93,
+   "channels": {
+    "margin": 0.115,
+    "volume": 0.019,
+    "debt": 0.0,
+    "wc": 0.197
+   },
+   "comps": [
+    {
+     "var": "grains",
+     "e": 0.2915,
+     "z": 0.35,
+     "c": 0.102,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.4165,
+       "e": 0.2915,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "cpi",
+     "e": 0.03,
+     "z": 1.38,
+     "c": 0.0415,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "exports",
+     "e": -0.03,
+     "z": 0.77,
+     "c": -0.0229,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[IO-derived strength]",
+       "basis": "export share 5.8%",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "brent",
+     "e": 0.0151,
+     "z": 0.77,
+     "c": 0.0117,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0216,
+       "e": 0.0151,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": -0.0366,
+     "z": 0.28,
+     "c": -0.0101,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.0304,
+       "export_share": 0.0579,
+       "e": -0.0366,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.0145,
+     "z": 0.67,
+     "c": 0.0096,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0208,
+       "e": 0.0145,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "edible_oil",
+     "e": 0.0087,
+     "z": 0.1,
+     "c": 0.0009,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0124,
+       "e": 0.0087,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0006,
+     "z": 0.98,
+     "c": 0.0006,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0008,
+       "e": 0.0006,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "fertiliser",
+     "e": 0.0002,
+     "z": 0.13,
+     "c": 0.0,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0003,
+       "e": 0.0002,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "nonferrous",
+     "e": 0.0001,
+     "z": 0.12,
+     "c": 0.0,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0001,
+       "e": 0.0001,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [
+    {
+     "var": "monsoon",
+     "e": -0.03
+    }
+   ],
+   "expo": {
+    "sut_cols": [
+     "Manufacture of grain mill products, etc. and animal feeds",
+     "Manufacture of other food products"
+    ],
+    "ic_share": 0.8742,
+    "tracked": 0.4726,
+    "untracked": 0.4015,
+    "excluded": [],
+    "import_share": 0.0304,
+    "export_share": 0.0579,
+    "cfc_share": 0.0272,
+    "no_cost": false,
+    "shared_col": [],
+    "pass_through": {
+     "level": "medium",
+     "factor": 0.3,
+     "basis": "Branded players reprice; unbranded processors compete on price.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 1,
+      "name": "Paddy",
+      "var": "grains",
+      "share": 0.1733,
+      "match": "proxy"
+     },
+     {
+      "product": 2,
+      "name": "Wheat",
+      "var": "grains",
+      "share": 0.1117,
+      "match": "proxy"
+     },
+     {
+      "product": 3,
+      "name": "Coarse cereals",
+      "var": "grains",
+      "share": 0.0632,
+      "match": "proxy"
+     },
+     {
+      "product": 58,
+      "name": "wheat (Grain Mill Products)",
+      "var": "grains",
+      "share": 0.0484,
+      "match": "proxy"
+     },
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.0208,
+      "match": "direct"
+     },
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.0192,
+      "match": "direct"
+     },
+     {
+      "product": 61,
+      "name": "Others (Grain Mill Products)",
+      "var": "grains",
+      "share": 0.0174,
+      "match": "proxy"
+     },
+     {
+      "product": 57,
+      "name": "Edible Oils and Fats",
+      "var": "edible_oil",
+      "share": 0.0047,
+      "match": "direct"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Moderate for brands; thin for commodity processors.",
+    "fail": "Grain/sugar/oil input prices rise while brands delay hikes or retail demand slows; trade receivables stretch.",
+    "q": [
+     "Input procurement: forward contracts or spot?",
+     "Price increases taken in the last year?",
+     "Channel inventory and distributor credit?",
+     "Export share and SPS compliance?",
+     "Seasonal working capital peaks?"
+    ],
+    "ews": [
+     "Distributor receivables rising",
+     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
+     "Stock statement delays",
+     "Discounting spikes"
+    ],
+    "fsr": "Food processing",
+    "val": "Weak/inconclusive post-2020 (r 0.36)"
+   },
+   "fsr": {
+    "key": "food",
+    "parent": false,
+    "gnpa": [
+     [
+      "Mar-20",
+      14.5
+     ],
+     [
+      "Sep-20",
+      13.0
+     ],
+     [
+      "Mar-21",
+      13.5
+     ],
+     [
+      "Sep-21",
+      14.2
+     ],
+     [
+      "Mar-22",
+      11.2
+     ],
+     [
+      "Sep-22",
+      11.7
+     ],
+     [
+      "Mar-23",
+      9.4
+     ],
+     [
+      "Sep-23",
+      7.6
+     ],
+     [
+      "Mar-24",
+      5.5
+     ],
+     [
+      "Sep-24",
+      5.5
+     ],
+     [
+      "Mar-25",
+      4.2
+     ],
+     [
+      "Sep-25",
+      4.4
+     ],
+     [
+      "Mar-26",
+      2.9
+     ]
+    ]
+   }
+  },
+  {
    "id": "power_thermal",
    "en": "Power: thermal",
    "gu": "વીજળી: થર્મલ",
-   "net": 0.17,
+   "net": 0.131,
    "reading": "building",
    "coverage": 1.0,
    "channels": {
-    "margin": -0.044,
+    "margin": -0.083,
     "volume": -0.024,
     "debt": 0.238,
-    "wc": 0.838
+    "wc": 0.703
    },
    "comps": [
     {
      "var": "power",
      "e": -0.5963,
-     "z": 0.69,
-     "c": -0.4114,
+     "z": 0.67,
+     "c": -0.3965,
      "legs": [
       {
        "leg": "cost",
@@ -9369,8 +10253,8 @@
     {
      "var": "coal",
      "e": 0.1027,
-     "z": 3.0,
-     "c": 0.3081,
+     "z": 2.48,
+     "c": 0.2542,
      "legs": [
       {
        "leg": "cost",
@@ -9609,897 +10493,17 @@
    }
   },
   {
-   "id": "consumer_durables",
-   "en": "Consumer durables",
-   "gu": "કન્ઝ્યુમર ડ્યુરેબલ્સ",
-   "net": 0.167,
-   "reading": "building",
-   "coverage": 0.93,
-   "channels": {
-    "margin": 0.21,
-    "volume": -0.043,
-    "debt": 0.0,
-    "wc": 0.278
-   },
-   "comps": [
-    {
-     "var": "polymers",
-     "e": 0.0579,
-     "z": 2.33,
-     "c": 0.1349,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0827,
-       "e": 0.0579,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "exports",
-     "e": -0.08,
-     "z": 0.77,
-     "c": -0.0612,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "M",
-       "e": -0.08,
-       "tag": "[IO-derived strength]",
-       "basis": "export share 16.9%",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "cpi",
-     "e": 0.03,
-     "z": 1.38,
-     "c": 0.0415,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.0413,
-     "z": 0.69,
-     "c": 0.0285,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.059,
-       "e": 0.0413,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0344,
-     "z": 0.77,
-     "c": 0.0267,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0491,
-       "e": 0.0344,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "steel",
-     "e": 0.0195,
-     "z": 1.23,
-     "c": 0.0239,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0278,
-       "e": 0.0195,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "iip",
-     "e": -0.03,
-     "z": 0.79,
-     "c": -0.0237,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": -0.054,
-     "z": 0.28,
-     "c": -0.0149,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.1639,
-       "export_share": 0.1687,
-       "e": -0.054,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0078,
-     "z": 0.98,
-     "c": 0.0076,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0112,
-       "e": 0.0078,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "nonferrous",
-     "e": 0.0306,
-     "z": 0.12,
-     "c": 0.0037,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0438,
-       "e": 0.0306,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "cement",
-     "e": 0.0001,
-     "z": 0.74,
-     "c": 0.0001,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0001,
-       "e": 0.0001,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [
-    {
-     "var": "monsoon",
-     "e": -0.03
-    }
-   ],
-   "expo": {
-    "sut_cols": [
-     "Manufacture of Electrical equipments",
-     "Manufacture of electronic component, consumer electronics, magnetic and optical media"
-    ],
-    "ic_share": 0.799,
-    "tracked": 0.2737,
-    "untracked": 0.5253,
-    "excluded": [],
-    "import_share": 0.1639,
-    "export_share": 0.1687,
-    "cfc_share": 0.0434,
-    "no_cost": false,
-    "shared_col": [],
-    "pass_through": {
-     "level": "medium",
-     "factor": 0.3,
-     "basis": "Brands raise list prices periodically after commodity rises.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 94,
-      "name": "Synthetic fibres, resin",
-      "var": "polymers",
-      "share": 0.0827,
-      "match": "direct"
-     },
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.059,
-      "match": "direct"
-     },
-     {
-      "product": 101,
-      "name": "Non ferrous basic metals (including alloys)",
-      "var": "nonferrous",
-      "share": 0.0438,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.0295,
-      "match": "proxy"
-     },
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0196,
-      "match": "direct"
-     },
-     {
-      "product": 98,
-      "name": "Iron and steel Ferro alloys",
-      "var": "steel",
-      "share": 0.0148,
-      "match": "direct"
-     },
-     {
-      "product": 129,
-      "name": "Gas",
-      "var": "natgas",
-      "share": 0.0112,
-      "match": "proxy"
-     },
-     {
-      "product": 100,
-      "name": "Iron and steel foundries",
-      "var": "steel",
-      "share": 0.0088,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Moderate for brands; EMS/assemblers thin.",
-    "fail": "Copper/aluminium/steel rise and import components cost more (weak rupee) while demand is weak; channel inventory stuffing hides it.",
-    "q": [
-     "Commodity pass-through and price hikes taken?",
-     "Import content and hedging?",
-     "Channel inventory weeks?",
-     "PLI dependence?",
-     "Warranty claims?"
-    ],
-    "ews": [
-     "Channel inventory build",
-     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
-     "Import LC devolvement",
-     "Receivable stretch"
-    ],
-    "fsr": "Engineering (partly)",
-    "val": "Unvalidated"
-   },
-   "fsr": null
-  },
-  {
-   "id": "telecom",
-   "en": "Telecom and towers",
-   "gu": "ટેલિકોમ અને ટાવર",
-   "net": 0.148,
-   "reading": "building",
-   "coverage": 1.0,
-   "channels": {
-    "margin": 0.021,
-    "volume": 0.0,
-    "debt": 0.127,
-    "wc": 0.014
-   },
-   "comps": [
-    {
-     "var": "in10",
-     "e": 0.08,
-     "z": 1.58,
-     "c": 0.1268,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "M",
-       "e": 0.08,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": 0.0256,
-     "z": 0.28,
-     "c": 0.007,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.0574,
-       "export_share": 0.0318,
-       "e": 0.0256,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0073,
-     "z": 0.77,
-     "c": 0.0057,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0073,
-       "e": 0.0073,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0045,
-     "z": 0.98,
-     "c": 0.0044,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0045,
-       "e": 0.0045,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "cement",
-     "e": 0.0032,
-     "z": 0.74,
-     "c": 0.0024,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0032,
-       "e": 0.0032,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.0029,
-     "z": 0.69,
-     "c": 0.002,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0029,
-       "e": 0.0029,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [],
-   "expo": {
-    "sut_cols": [
-     "Communication"
-    ],
-    "ic_share": 0.5374,
-    "tracked": 0.0179,
-    "untracked": 0.5195,
-    "excluded": [],
-    "import_share": 0.0574,
-    "export_share": 0.0318,
-    "cfc_share": 0.2815,
-    "no_cost": false,
-    "shared_col": [],
-    "pass_through": {
-     "level": "low",
-     "factor": 0.0,
-     "basis": "Tariffs change rarely and in steps.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0072,
-      "match": "direct"
-     },
-     {
-      "product": 129,
-      "name": "Gas",
-      "var": "natgas",
-      "share": 0.0045,
-      "match": "proxy"
-     },
-     {
-      "product": 96,
-      "name": "Cement",
-      "var": "cement",
-      "share": 0.0032,
-      "match": "direct"
-     },
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.0029,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.0001,
-      "match": "proxy"
-     },
-     {
-      "product": 47,
-      "name": "Bauxite",
-      "var": "nonferrous",
-      "share": 0.0,
-      "match": "proxy"
-     },
-     {
-      "product": 60,
-      "name": "Rice (Grain Mill Products)",
-      "var": "grains",
-      "share": 0.0,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Large players stable; small vendors depend on telcos' payments.",
-    "fail": "Spectrum/AGR dues and capex on borrowed money; weaker telco delays vendor payments.",
-    "q": [
-     "Revenue from each telco?",
-     "Receivables from the weakest telco?",
-     "Debt maturity and FX exposure?",
-     "Tower tenancy ratio?",
-     "Capex plans?"
-    ],
-    "ews": [
-     "Telco payment delays",
-     "Rating actions",
-     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
-     "Equipment import LC delays"
-    ],
-    "fsr": "Infrastructure (in some FSRs)",
-    "val": "Unvalidated"
-   },
-   "fsr": {
-    "key": "infrastructure",
-    "parent": true,
-    "gnpa": [
-     [
-      "Mar-20",
-      13.1
-     ],
-     [
-      "Sep-20",
-      11.9
-     ],
-     [
-      "Mar-21",
-      10.5
-     ],
-     [
-      "Sep-21",
-      9.2
-     ],
-     [
-      "Mar-22",
-      7.7
-     ],
-     [
-      "Sep-22",
-      6.0
-     ],
-     [
-      "Mar-23",
-      3.6
-     ],
-     [
-      "Sep-23",
-      3.5
-     ],
-     [
-      "Mar-24",
-      2.8
-     ],
-     [
-      "Sep-24",
-      2.8
-     ],
-     [
-      "Mar-25",
-      2.0
-     ],
-     [
-      "Sep-25",
-      1.5
-     ],
-     [
-      "Mar-26",
-      1.2
-     ]
-    ]
-   }
-  },
-  {
-   "id": "food_processing",
-   "en": "Food processing",
-   "gu": "ફૂડ પ્રોસેસિંગ",
-   "net": 0.134,
-   "reading": "building",
-   "coverage": 0.93,
-   "channels": {
-    "margin": 0.115,
-    "volume": 0.019,
-    "debt": 0.0,
-    "wc": 0.198
-   },
-   "comps": [
-    {
-     "var": "grains",
-     "e": 0.2915,
-     "z": 0.35,
-     "c": 0.102,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.4165,
-       "e": 0.2915,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "cpi",
-     "e": 0.03,
-     "z": 1.38,
-     "c": 0.0415,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "exports",
-     "e": -0.03,
-     "z": 0.77,
-     "c": -0.0229,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[IO-derived strength]",
-       "basis": "export share 5.8%",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0151,
-     "z": 0.77,
-     "c": 0.0117,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0216,
-       "e": 0.0151,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": -0.0366,
-     "z": 0.28,
-     "c": -0.0101,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.0304,
-       "export_share": 0.0579,
-       "e": -0.0366,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.0145,
-     "z": 0.69,
-     "c": 0.01,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0208,
-       "e": 0.0145,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "edible_oil",
-     "e": 0.0087,
-     "z": 0.1,
-     "c": 0.0009,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0124,
-       "e": 0.0087,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0006,
-     "z": 0.98,
-     "c": 0.0006,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0008,
-       "e": 0.0006,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "fertiliser",
-     "e": 0.0002,
-     "z": 0.13,
-     "c": 0.0,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0003,
-       "e": 0.0002,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "nonferrous",
-     "e": 0.0001,
-     "z": 0.12,
-     "c": 0.0,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0001,
-       "e": 0.0001,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [
-    {
-     "var": "monsoon",
-     "e": -0.03
-    }
-   ],
-   "expo": {
-    "sut_cols": [
-     "Manufacture of grain mill products, etc. and animal feeds",
-     "Manufacture of other food products"
-    ],
-    "ic_share": 0.8742,
-    "tracked": 0.4726,
-    "untracked": 0.4015,
-    "excluded": [],
-    "import_share": 0.0304,
-    "export_share": 0.0579,
-    "cfc_share": 0.0272,
-    "no_cost": false,
-    "shared_col": [],
-    "pass_through": {
-     "level": "medium",
-     "factor": 0.3,
-     "basis": "Branded players reprice; unbranded processors compete on price.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 1,
-      "name": "Paddy",
-      "var": "grains",
-      "share": 0.1733,
-      "match": "proxy"
-     },
-     {
-      "product": 2,
-      "name": "Wheat",
-      "var": "grains",
-      "share": 0.1117,
-      "match": "proxy"
-     },
-     {
-      "product": 3,
-      "name": "Coarse cereals",
-      "var": "grains",
-      "share": 0.0632,
-      "match": "proxy"
-     },
-     {
-      "product": 58,
-      "name": "wheat (Grain Mill Products)",
-      "var": "grains",
-      "share": 0.0484,
-      "match": "proxy"
-     },
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.0208,
-      "match": "direct"
-     },
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0192,
-      "match": "direct"
-     },
-     {
-      "product": 61,
-      "name": "Others (Grain Mill Products)",
-      "var": "grains",
-      "share": 0.0174,
-      "match": "proxy"
-     },
-     {
-      "product": 57,
-      "name": "Edible Oils and Fats",
-      "var": "edible_oil",
-      "share": 0.0047,
-      "match": "direct"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Moderate for brands; thin for commodity processors.",
-    "fail": "Grain/sugar/oil input prices rise while brands delay hikes or retail demand slows; trade receivables stretch.",
-    "q": [
-     "Input procurement: forward contracts or spot?",
-     "Price increases taken in the last year?",
-     "Channel inventory and distributor credit?",
-     "Export share and SPS compliance?",
-     "Seasonal working capital peaks?"
-    ],
-    "ews": [
-     "Distributor receivables rising",
-     "Limit utilisation above 90% for 3+ months; stock statements late; cheque/ECS returns; creditor days rising",
-     "Stock statement delays",
-     "Discounting spikes"
-    ],
-    "fsr": "Food processing",
-    "val": "Weak/inconclusive post-2020 (r 0.36)"
-   },
-   "fsr": {
-    "key": "food",
-    "parent": false,
-    "gnpa": [
-     [
-      "Mar-20",
-      14.5
-     ],
-     [
-      "Sep-20",
-      13.0
-     ],
-     [
-      "Mar-21",
-      13.5
-     ],
-     [
-      "Sep-21",
-      14.2
-     ],
-     [
-      "Mar-22",
-      11.2
-     ],
-     [
-      "Sep-22",
-      11.7
-     ],
-     [
-      "Mar-23",
-      9.4
-     ],
-     [
-      "Sep-23",
-      7.6
-     ],
-     [
-      "Mar-24",
-      5.5
-     ],
-     [
-      "Sep-24",
-      5.5
-     ],
-     [
-      "Mar-25",
-      4.2
-     ],
-     [
-      "Sep-25",
-      4.4
-     ],
-     [
-      "Mar-26",
-      2.9
-     ]
-    ]
-   }
-  },
-  {
    "id": "chemicals_dyes",
    "en": "Chemicals and dyes",
    "gu": "કેમિકલ્સ અને ડાઇ",
-   "net": 0.114,
+   "net": 0.11,
    "reading": "building",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.222,
+    "margin": 0.218,
     "volume": -0.108,
     "debt": 0.0,
-    "wc": 0.147
+    "wc": 0.141
    },
    "comps": [
     {
@@ -10597,8 +10601,8 @@
     {
      "var": "coal",
      "e": 0.0056,
-     "z": 3.0,
-     "c": 0.0168,
+     "z": 2.48,
+     "c": 0.0139,
      "legs": [
       {
        "leg": "cost",
@@ -10627,8 +10631,8 @@
     {
      "var": "power",
      "e": 0.0122,
-     "z": 0.69,
-     "c": 0.0084,
+     "z": 0.67,
+     "c": 0.0081,
      "legs": [
       {
        "leg": "cost",
@@ -10672,8 +10676,8 @@
     {
      "var": "cotton",
      "e": 0.002,
-     "z": 1.07,
-     "c": 0.0021,
+     "z": 0.97,
+     "c": 0.0019,
      "legs": [
       {
        "leg": "cost",
@@ -10687,8 +10691,8 @@
     {
      "var": "polyester",
      "e": 0.0004,
-     "z": 2.77,
-     "c": 0.0011,
+     "z": 2.05,
+     "c": 0.0008,
      "legs": [
       {
        "leg": "cost",
@@ -10702,8 +10706,8 @@
     {
      "var": "polymers",
      "e": 0.0002,
-     "z": 2.33,
-     "c": 0.0005,
+     "z": 2.0,
+     "c": 0.0004,
      "legs": [
       {
        "leg": "cost",
@@ -10910,11 +10914,11 @@
    "id": "sugar",
    "en": "Sugar",
    "gu": "ખાંડ",
-   "net": 0.069,
+   "net": 0.068,
    "reading": "low",
    "coverage": 0.8,
    "channels": {
-    "margin": 0.08,
+    "margin": 0.079,
     "volume": -0.023,
     "debt": 0.011,
     "wc": 0.069
@@ -10954,8 +10958,8 @@
     {
      "var": "power",
      "e": 0.0286,
-     "z": 0.69,
-     "c": 0.0197,
+     "z": 0.67,
+     "c": 0.019,
      "legs": [
       {
        "leg": "cost",
@@ -11045,8 +11049,8 @@
     {
      "var": "coal",
      "e": 0.0001,
-     "z": 3.0,
-     "c": 0.0003,
+     "z": 2.48,
+     "c": 0.0002,
      "legs": [
       {
        "leg": "cost",
@@ -11060,7 +11064,7 @@
     {
      "var": "cement",
      "e": 0.0001,
-     "z": 0.74,
+     "z": 0.91,
      "c": 0.0001,
      "legs": [
       {
@@ -11268,330 +11272,6 @@
    }
   },
   {
-   "id": "mmf_weaving",
-   "en": "Textiles: MMF weaving / processing",
-   "gu": "ટેક્સટાઇલ: MMF વીવિંગ / પ્રોસેસિંગ",
-   "net": 0.065,
-   "reading": "low",
-   "coverage": 1.0,
-   "channels": {
-    "margin": 0.139,
-    "volume": -0.085,
-    "debt": 0.011,
-    "wc": 0.087
-   },
-   "comps": [
-    {
-     "var": "polyester",
-     "e": 0.0422,
-     "z": 2.77,
-     "c": 0.1169,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0422,
-       "e": 0.0422,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "exports",
-     "e": -0.08,
-     "z": 0.77,
-     "c": -0.0612,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "M",
-       "e": -0.08,
-       "tag": "[IO-derived strength]",
-       "basis": "export share 17.4%",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": -0.1221,
-     "z": 0.28,
-     "c": -0.0336,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.0523,
-       "export_share": 0.1744,
-       "e": -0.1221,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "usdemand",
-     "e": -0.03,
-     "z": 0.78,
-     "c": -0.0235,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0249,
-     "z": 0.77,
-     "c": 0.0193,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0249,
-       "e": 0.0249,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "polymers",
-     "e": 0.0069,
-     "z": 2.33,
-     "c": 0.0161,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0069,
-       "e": 0.0069,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.0212,
-     "z": 0.69,
-     "c": 0.0146,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0212,
-       "e": 0.0212,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "repo",
-     "e": 0.03,
-     "z": 0.38,
-     "c": 0.0114,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0053,
-     "z": 0.98,
-     "c": 0.0052,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0053,
-       "e": 0.0053,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [],
-   "expo": {
-    "sut_cols": [
-     "Manufacture of textiles + cotton ginning"
-    ],
-    "ic_share": 0.783,
-    "tracked": 0.1006,
-    "untracked": 0.3904,
-    "excluded": [
-     {
-      "product": 10,
-      "name": "Fibre Crop",
-      "share": 0.1448
-     },
-     {
-      "product": 70,
-      "name": "Cotton Yarn and Cotton Textiles",
-      "share": 0.1473
-     }
-    ],
-    "import_share": 0.0523,
-    "export_share": 0.1744,
-    "cfc_share": 0.0469,
-    "no_cost": false,
-    "shared_col": [
-     "cotton_spinning"
-    ],
-    "pass_through": {
-     "level": "low",
-     "factor": 0.0,
-     "basis": "Weavers are price-takers on yarn (large PTA-POY producers set yarn prices) and weak on grey-fabric pricing.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 71,
-      "name": "Synthetic yarn and synthetic textiles",
-      "var": "polyester",
-      "share": 0.0422,
-      "match": "direct"
-     },
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.0212,
-      "match": "direct"
-     },
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0136,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.0113,
-      "match": "proxy"
-     },
-     {
-      "product": 94,
-      "name": "Synthetic fibres, resin",
-      "var": "polymers",
-      "share": 0.0069,
-      "match": "direct"
-     },
-     {
-      "product": 129,
-      "name": "Gas",
-      "var": "natgas",
-      "share": 0.0053,
-      "match": "proxy"
-     },
-     {
-      "product": 96,
-      "name": "Cement",
-      "var": "cement",
-      "share": 0.0,
-      "match": "direct"
-     },
-     {
-      "product": 99,
-      "name": "Iron and steel casting and forging",
-      "var": "steel",
-      "share": 0.0,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Thin conversion margin on grey fabric; weavers are price-takers on yarn (Reliance and other PTA-POY producers set prices) and weak on fabric pricing.",
-    "fail": "Polyester yarn price rises faster than grey fabric price; job-work weavers' conversion income collapses; traders stretch payment to 120–180 days and small units default.",
-    "q": [
-     "What is your conversion rate per metre today vs 6 months ago?",
-     "Who are your top 5 buyers/traders, and their average payment days?",
-     "Is yarn bought on credit from the spinner/producer, and for how many days?",
-     "Share of capacity on own account vs job-work?",
-     "How many looms are idle now, and why?"
-    ],
-    "ews": [
-     "Receivable days from Surat traders rising",
-     "Frequent cheque returns from trader buyers",
-     "Fall in credit turnover in the account",
-     "Request for ad-hoc limits or to increase PCFC/stock limits"
-    ],
-    "fsr": "Textiles",
-    "val": "No relationship post-2020 (r −0.06); 2015-18 no clear signal"
-   },
-   "fsr": {
-    "key": "textiles",
-    "parent": false,
-    "gnpa": [
-     [
-      "Mar-20",
-      13.1
-     ],
-     [
-      "Sep-20",
-      11.7
-     ],
-     [
-      "Mar-21",
-      12.3
-     ],
-     [
-      "Sep-21",
-      11.7
-     ],
-     [
-      "Mar-22",
-      9.0
-     ],
-     [
-      "Sep-22",
-      7.9
-     ],
-     [
-      "Mar-23",
-      7.0
-     ],
-     [
-      "Sep-23",
-      5.8
-     ],
-     [
-      "Mar-24",
-      5.2
-     ],
-     [
-      "Sep-24",
-      4.5
-     ],
-     [
-      "Mar-25",
-      3.6
-     ],
-     [
-      "Sep-25",
-      3.5
-     ],
-     [
-      "Mar-26",
-      3.1
-     ]
-    ]
-   }
-  },
-  {
    "id": "poultry_feed",
    "en": "Poultry and feed",
    "gu": "પોલ્ટ્રી અને ફીડ",
@@ -11735,14 +11415,14 @@
    "id": "fertilisers",
    "en": "Fertilisers",
    "gu": "ખાતર",
-   "net": 0.057,
+   "net": 0.055,
    "reading": "low",
    "coverage": 0.84,
    "channels": {
-    "margin": 0.118,
+    "margin": 0.116,
     "volume": -0.061,
     "debt": 0.0,
-    "wc": 0.194
+    "wc": 0.188
    },
    "comps": [
     {
@@ -11808,21 +11488,6 @@
      ]
     },
     {
-     "var": "coal",
-     "e": 0.0032,
-     "z": 3.0,
-     "c": 0.0096,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.008,
-       "e": 0.0032,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
      "var": "fertiliser",
      "e": -0.0693,
      "z": 0.13,
@@ -11845,6 +11510,21 @@
      ]
     },
     {
+     "var": "coal",
+     "e": 0.0032,
+     "z": 2.48,
+     "c": 0.0079,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.008,
+       "e": 0.0032,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
      "var": "natgas",
      "e": 0.0053,
      "z": 0.98,
@@ -11862,8 +11542,8 @@
     {
      "var": "power",
      "e": 0.0069,
-     "z": 0.69,
-     "c": 0.0048,
+     "z": 0.67,
+     "c": 0.0046,
      "legs": [
       {
        "leg": "cost",
@@ -11892,8 +11572,8 @@
     {
      "var": "cotton",
      "e": 0.0011,
-     "z": 1.07,
-     "c": 0.0012,
+     "z": 0.97,
+     "c": 0.0011,
      "legs": [
       {
        "leg": "cost",
@@ -11907,8 +11587,8 @@
     {
      "var": "polyester",
      "e": 0.0002,
-     "z": 2.77,
-     "c": 0.0006,
+     "z": 2.05,
+     "c": 0.0004,
      "legs": [
       {
        "leg": "cost",
@@ -11937,7 +11617,7 @@
     {
      "var": "polymers",
      "e": 0.0001,
-     "z": 2.33,
+     "z": 2.0,
      "c": 0.0002,
      "legs": [
       {
@@ -12253,17 +11933,341 @@
    "fsr": null
   },
   {
-   "id": "plastics",
-   "en": "Plastics processing",
-   "gu": "પ્લાસ્ટિક પ્રોસેસિંગ",
-   "net": 0.029,
+   "id": "mmf_weaving",
+   "en": "Textiles: MMF weaving / processing",
+   "gu": "ટેક્સટાઇલ: MMF વીવિંગ / પ્રોસેસિંગ",
+   "net": 0.032,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.102,
+    "margin": 0.105,
     "volume": -0.085,
     "debt": 0.011,
-    "wc": 0.083
+    "wc": 0.054
+   },
+   "comps": [
+    {
+     "var": "polyester",
+     "e": 0.0422,
+     "z": 2.05,
+     "c": 0.0865,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0422,
+       "e": 0.0422,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "exports",
+     "e": -0.08,
+     "z": 0.77,
+     "c": -0.0612,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "M",
+       "e": -0.08,
+       "tag": "[IO-derived strength]",
+       "basis": "export share 17.4%",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": -0.1221,
+     "z": 0.28,
+     "c": -0.0336,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.0523,
+       "export_share": 0.1744,
+       "e": -0.1221,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.03,
+     "z": 0.78,
+     "c": -0.0235,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "brent",
+     "e": 0.0249,
+     "z": 0.77,
+     "c": 0.0193,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0249,
+       "e": 0.0249,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.0212,
+     "z": 0.67,
+     "c": 0.0141,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0212,
+       "e": 0.0212,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "polymers",
+     "e": 0.0069,
+     "z": 2.0,
+     "c": 0.0138,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0069,
+       "e": 0.0069,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "repo",
+     "e": 0.03,
+     "z": 0.38,
+     "c": 0.0114,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0053,
+     "z": 0.98,
+     "c": 0.0052,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0053,
+       "e": 0.0053,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [],
+   "expo": {
+    "sut_cols": [
+     "Manufacture of textiles + cotton ginning"
+    ],
+    "ic_share": 0.783,
+    "tracked": 0.1006,
+    "untracked": 0.3904,
+    "excluded": [
+     {
+      "product": 10,
+      "name": "Fibre Crop",
+      "share": 0.1448
+     },
+     {
+      "product": 70,
+      "name": "Cotton Yarn and Cotton Textiles",
+      "share": 0.1473
+     }
+    ],
+    "import_share": 0.0523,
+    "export_share": 0.1744,
+    "cfc_share": 0.0469,
+    "no_cost": false,
+    "shared_col": [
+     "cotton_spinning"
+    ],
+    "pass_through": {
+     "level": "low",
+     "factor": 0.0,
+     "basis": "Weavers are price-takers on yarn (large PTA-POY producers set yarn prices) and weak on grey-fabric pricing.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 71,
+      "name": "Synthetic yarn and synthetic textiles",
+      "var": "polyester",
+      "share": 0.0422,
+      "match": "direct"
+     },
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.0212,
+      "match": "direct"
+     },
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.0136,
+      "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.0113,
+      "match": "proxy"
+     },
+     {
+      "product": 94,
+      "name": "Synthetic fibres, resin",
+      "var": "polymers",
+      "share": 0.0069,
+      "match": "direct"
+     },
+     {
+      "product": 129,
+      "name": "Gas",
+      "var": "natgas",
+      "share": 0.0053,
+      "match": "proxy"
+     },
+     {
+      "product": 96,
+      "name": "Cement",
+      "var": "cement",
+      "share": 0.0,
+      "match": "direct"
+     },
+     {
+      "product": 99,
+      "name": "Iron and steel casting and forging",
+      "var": "steel",
+      "share": 0.0,
+      "match": "proxy"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Thin conversion margin on grey fabric; weavers are price-takers on yarn (Reliance and other PTA-POY producers set prices) and weak on fabric pricing.",
+    "fail": "Polyester yarn price rises faster than grey fabric price; job-work weavers' conversion income collapses; traders stretch payment to 120–180 days and small units default.",
+    "q": [
+     "What is your conversion rate per metre today vs 6 months ago?",
+     "Who are your top 5 buyers/traders, and their average payment days?",
+     "Is yarn bought on credit from the spinner/producer, and for how many days?",
+     "Share of capacity on own account vs job-work?",
+     "How many looms are idle now, and why?"
+    ],
+    "ews": [
+     "Receivable days from Surat traders rising",
+     "Frequent cheque returns from trader buyers",
+     "Fall in credit turnover in the account",
+     "Request for ad-hoc limits or to increase PCFC/stock limits"
+    ],
+    "fsr": "Textiles",
+    "val": "No relationship post-2020 (r −0.06); 2015-18 no clear signal"
+   },
+   "fsr": {
+    "key": "textiles",
+    "parent": false,
+    "gnpa": [
+     [
+      "Mar-20",
+      13.1
+     ],
+     [
+      "Sep-20",
+      11.7
+     ],
+     [
+      "Mar-21",
+      12.3
+     ],
+     [
+      "Sep-21",
+      11.7
+     ],
+     [
+      "Mar-22",
+      9.0
+     ],
+     [
+      "Sep-22",
+      7.9
+     ],
+     [
+      "Mar-23",
+      7.0
+     ],
+     [
+      "Sep-23",
+      5.8
+     ],
+     [
+      "Mar-24",
+      5.2
+     ],
+     [
+      "Sep-24",
+      4.5
+     ],
+     [
+      "Mar-25",
+      3.6
+     ],
+     [
+      "Sep-25",
+      3.5
+     ],
+     [
+      "Mar-26",
+      3.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "plastics",
+   "en": "Plastics processing",
+   "gu": "પ્લાસ્ટિક પ્રોસેસિંગ",
+   "net": 0.025,
+   "reading": "low",
+   "coverage": 1.0,
+   "channels": {
+    "margin": 0.098,
+    "volume": -0.085,
+    "debt": 0.011,
+    "wc": 0.078
    },
    "comps": [
     {
@@ -12331,8 +12335,8 @@
     {
      "var": "power",
      "e": 0.0207,
-     "z": 0.69,
-     "c": 0.0143,
+     "z": 0.67,
+     "c": 0.0138,
      "legs": [
       {
        "leg": "cost",
@@ -12361,28 +12365,13 @@
     {
      "var": "polymers",
      "e": 0.0038,
-     "z": 2.33,
-     "c": 0.0089,
+     "z": 2.0,
+     "c": 0.0076,
      "legs": [
       {
        "leg": "cost",
        "w": 0.0054,
        "e": 0.0038,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "polyester",
-     "e": 0.0023,
-     "z": 2.77,
-     "c": 0.0064,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0032,
-       "e": 0.0023,
        "tag": "[IO 2023-24]",
        "ch": "margin"
       }
@@ -12398,6 +12387,21 @@
        "leg": "cost",
        "w": 0.0077,
        "e": 0.0054,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "polyester",
+     "e": 0.0023,
+     "z": 2.05,
+     "c": 0.0047,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0032,
+       "e": 0.0023,
        "tag": "[IO 2023-24]",
        "ch": "margin"
       }
@@ -12436,7 +12440,7 @@
     {
      "var": "cotton",
      "e": 0.0001,
-     "z": 1.07,
+     "z": 0.97,
      "c": 0.0001,
      "legs": [
       {
@@ -12466,7 +12470,7 @@
     {
      "var": "cement",
      "e": 0.0001,
-     "z": 0.74,
+     "z": 0.91,
      "c": 0.0001,
      "legs": [
       {
@@ -12754,7 +12758,7 @@
     {
      "var": "power",
      "e": 0.0015,
-     "z": 0.69,
+     "z": 0.67,
      "c": 0.001,
      "legs": [
       {
@@ -12769,7 +12773,7 @@
     {
      "var": "cotton",
      "e": 0.0001,
-     "z": 1.07,
+     "z": 0.97,
      "c": 0.0001,
      "legs": [
       {
@@ -12980,14 +12984,14 @@
    "id": "paper",
    "en": "Paper",
    "gu": "કાગળ",
-   "net": -0.016,
+   "net": -0.017,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.03,
+    "margin": 0.029,
     "volume": -0.047,
     "debt": 0.0,
-    "wc": 0.005
+    "wc": 0.004
    },
    "comps": [
     {
@@ -13039,8 +13043,8 @@
     {
      "var": "power",
      "e": 0.0171,
-     "z": 0.69,
-     "c": 0.0118,
+     "z": 0.67,
+     "c": 0.0114,
      "legs": [
       {
        "leg": "cost",
@@ -13068,21 +13072,6 @@
      ]
     },
     {
-     "var": "polymers",
-     "e": 0.0015,
-     "z": 2.33,
-     "c": 0.0035,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0022,
-       "e": 0.0015,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
      "var": "steel",
      "e": 0.0026,
      "z": 1.23,
@@ -13098,10 +13087,25 @@
      ]
     },
     {
+     "var": "polymers",
+     "e": 0.0015,
+     "z": 2.0,
+     "c": 0.003,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0022,
+       "e": 0.0015,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
      "var": "cement",
      "e": 0.0008,
-     "z": 0.74,
-     "c": 0.0006,
+     "z": 0.91,
+     "c": 0.0007,
      "legs": [
       {
        "leg": "cost",
@@ -13313,14 +13317,14 @@
     "margin": 0.063,
     "volume": -0.085,
     "debt": 0.0,
-    "wc": 0.314
+    "wc": 0.315
    },
    "comps": [
     {
      "var": "steel",
      "e": 0.1163,
      "z": 1.23,
-     "c": 0.1425,
+     "c": 0.143,
      "legs": [
       {
        "leg": "cost",
@@ -13418,8 +13422,8 @@
     {
      "var": "power",
      "e": 0.0045,
-     "z": 0.69,
-     "c": 0.0031,
+     "z": 0.67,
+     "c": 0.003,
      "legs": [
       {
        "leg": "cost",
@@ -13609,14 +13613,14 @@
    "id": "engineering_auto",
    "en": "Engineering and auto components",
    "gu": "એન્જિનિયરિંગ અને ઓટો કમ્પોનન્ટ",
-   "net": -0.029,
+   "net": -0.03,
    "reading": "low",
    "coverage": 0.94,
    "channels": {
-    "margin": 0.066,
+    "margin": 0.065,
     "volume": -0.106,
     "debt": 0.011,
-    "wc": 0.023
+    "wc": 0.022
    },
    "comps": [
     {
@@ -13654,7 +13658,7 @@
      "var": "steel",
      "e": 0.048,
      "z": 1.23,
-     "c": 0.0588,
+     "c": 0.059,
      "legs": [
       {
        "leg": "cost",
@@ -13714,8 +13718,8 @@
     {
      "var": "power",
      "e": 0.0313,
-     "z": 0.69,
-     "c": 0.0216,
+     "z": 0.67,
+     "c": 0.0208,
      "legs": [
       {
        "leg": "cost",
@@ -13789,7 +13793,7 @@
     {
      "var": "polymers",
      "e": 0.0001,
-     "z": 2.33,
+     "z": 2.0,
      "c": 0.0002,
      "legs": [
       {
@@ -13804,8 +13808,8 @@
     {
      "var": "cement",
      "e": 0.0002,
-     "z": 0.74,
-     "c": 0.0001,
+     "z": 0.91,
+     "c": 0.0002,
      "legs": [
       {
        "leg": "cost",
@@ -14001,14 +14005,14 @@
    "id": "pharma",
    "en": "Pharma (APIs and formulations)",
    "gu": "ફાર્મા (API અને ફોર્મ્યુલેશન)",
-   "net": -0.151,
+   "net": -0.153,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
-    "margin": 0.027,
+    "margin": 0.025,
     "volume": -0.178,
     "debt": 0.0,
-    "wc": -0.081
+    "wc": -0.083
    },
    "comps": [
     {
@@ -14076,8 +14080,8 @@
     {
      "var": "power",
      "e": 0.0546,
-     "z": 0.69,
-     "c": 0.0377,
+     "z": 0.67,
+     "c": 0.0363,
      "legs": [
       {
        "leg": "cost",
@@ -14091,8 +14095,8 @@
     {
      "var": "polyester",
      "e": 0.0006,
-     "z": 2.77,
-     "c": 0.0017,
+     "z": 2.05,
+     "c": 0.0012,
      "legs": [
       {
        "leg": "cost",
@@ -14342,21 +14346,21 @@
    "id": "steel_integrated",
    "en": "Basic iron and steel (integrated)",
    "gu": "સ્ટીલ (ઇન્ટિગ્રેટેડ)",
-   "net": -0.187,
+   "net": -0.23,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
-    "margin": -0.227,
+    "margin": -0.27,
     "volume": -0.086,
     "debt": 0.127,
-    "wc": 0.536
+    "wc": 0.479
    },
    "comps": [
     {
      "var": "steel",
      "e": -0.4458,
      "z": 1.23,
-     "c": -0.5461,
+     "c": -0.5483,
      "legs": [
       {
        "leg": "cost",
@@ -14377,8 +14381,8 @@
     {
      "var": "coal",
      "e": 0.0771,
-     "z": 3.0,
-     "c": 0.2313,
+     "z": 2.48,
+     "c": 0.1908,
      "legs": [
       {
        "leg": "cost",
@@ -14514,8 +14518,8 @@
     {
      "var": "power",
      "e": 0.0075,
-     "z": 0.69,
-     "c": 0.0052,
+     "z": 0.67,
+     "c": 0.005,
      "legs": [
       {
        "leg": "cost",
@@ -14751,8 +14755,8 @@
     {
      "var": "power",
      "e": 0.004,
-     "z": 0.69,
-     "c": 0.0028,
+     "z": 0.67,
+     "c": 0.0027,
      "legs": [
       {
        "leg": "cost",
@@ -14843,21 +14847,21 @@
    "id": "cement",
    "en": "Cement",
    "gu": "સિમેન્ટ",
-   "net": -0.325,
+   "net": -0.441,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
-    "margin": -0.287,
+    "margin": -0.403,
     "volume": -0.086,
     "debt": 0.048,
-    "wc": 0.133
+    "wc": 0.113
    },
    "comps": [
     {
      "var": "cement",
      "e": -0.5691,
-     "z": 0.74,
-     "c": -0.4211,
+     "z": 0.91,
+     "c": -0.5179,
      "legs": [
       {
        "leg": "cost",
@@ -14878,8 +14882,8 @@
     {
      "var": "coal",
      "e": 0.0317,
-     "z": 3.0,
-     "c": 0.0951,
+     "z": 2.48,
+     "c": 0.0785,
      "legs": [
       {
        "leg": "cost",
@@ -14954,8 +14958,8 @@
     {
      "var": "polyester",
      "e": 0.0036,
-     "z": 2.77,
-     "c": 0.01,
+     "z": 2.05,
+     "c": 0.0074,
      "legs": [
       {
        "leg": "cost",
@@ -15000,7 +15004,7 @@
     {
      "var": "power",
      "e": 0.0021,
-     "z": 0.69,
+     "z": 0.67,
      "c": 0.0014,
      "legs": [
       {
@@ -15030,8 +15034,8 @@
     {
      "var": "polymers",
      "e": 0.0002,
-     "z": 2.33,
-     "c": 0.0005,
+     "z": 2.0,
+     "c": 0.0004,
      "legs": [
       {
        "leg": "cost",
