@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-16 01:50",
+ "generated_ist": "2026-12-16 17:55",
  "forces": [
   {
    "id": "dollar",
@@ -1099,16 +1099,12 @@
    "id": "usrates",
    "name": "US interest rates (10-year)",
    "unit": "% yield",
-   "value": 4.88,
-   "as_of": "2026-12-11",
+   "value": 4.86,
+   "as_of": "2026-12-14",
    "source": "US Treasury 10-year yield via FRED (DGS10)",
    "url": "https://fred.stlouisfed.org/series/DGS10",
    "monthly": false,
    "spark": [
-    [
-     "2025-11-26",
-     4.0
-    ],
     [
      "2025-12-01",
      4.09
@@ -1628,30 +1624,30 @@
     [
      "2026-12-11",
      4.88
+    ],
+    [
+     "2026-12-14",
+     4.86
     ]
    ],
    "stale": false,
    "state": "steady",
-   "chg3m": -0.07,
+   "chg3m": -0.1,
    "chg_unit": "pts",
-   "z": -0.16,
+   "z": -0.23,
    "sd": 0.43,
-   "age_days": 5
+   "age_days": 2
   },
   {
    "id": "inrates",
    "name": "India interest rates (10-year G-sec)",
    "unit": "% yield",
-   "value": 7.38,
-   "as_of": "2026-10-31",
+   "value": 7.28,
+   "as_of": "2026-11-30",
    "source": "OECD long-term rate for India via FRED (INDIRLTLT01STM), monthly",
    "url": "https://fred.stlouisfed.org/series/INDIRLTLT01STM",
    "monthly": true,
    "spark": [
-    [
-     "2025-10-31",
-     6.482
-    ],
     [
      "2025-11-30",
      6.5375
@@ -1698,16 +1694,20 @@
     ],
     [
      "2026-10-31",
-     7.38
+     7.39
+    ],
+    [
+     "2026-11-30",
+     7.28
     ]
    ],
    "stale": false,
    "state": "rising",
-   "chg3m": 0.6,
+   "chg3m": 0.44,
    "chg_unit": "pts",
-   "z": 1.87,
+   "z": 1.37,
    "sd": 0.32,
-   "age_days": 46,
+   "age_days": 16,
    "extra": [
     {
      "label": "RBI repo rate",
@@ -2505,9 +2505,9 @@
    "extra": [
     {
      "label": "Call money range (reference only)",
-     "value": "4.80% - 6.00%",
+     "value": "4.80% - 6.35%",
      "unit": "",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-15",
      "source": "RBI homepage, Money Market",
      "url": "https://www.rbi.org.in/"
     },
@@ -2527,15 +2527,11 @@
    "id": "gold",
    "name": "Gold in rupees",
    "unit": "₹ per 10 g",
-   "value": 110508.85,
-   "as_of": "2026-12-15",
+   "value": 108719.34,
+   "as_of": "2026-12-16",
    "source": "COMEX gold futures (Sina public quote feed, unofficial) × USD/INR (ECB reference rate via Frankfurter). International price only: excludes import duty and GST, so Indian retail/IBJA rates are higher.",
    "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
    "spark": [
-    [
-     "2026-06-08",
-     133969.6905
-    ],
     [
      "2026-06-09",
      131350.5377
@@ -3078,7 +3074,11 @@
     ],
     [
      "2026-12-15",
-     110508.8495
+     110171.6527
+    ],
+    [
+     "2026-12-16",
+     108719.3403
     ]
    ],
    "stale": false,
@@ -3166,15 +3166,15 @@
      "url": "https://fred.stlouisfed.org/series/GVZCLS"
     },
     "sigma_pct": 8.83,
-    "from_value": 110508.85,
-    "from_date": "2026-12-15",
+    "from_value": 108719.34,
+    "from_date": "2026-12-16",
     "p68": [
-     101218.27,
-     120652.19
+     99578.25,
+     118699.57
     ],
     "p90": [
-     95568.91,
-     127784.29
+     94019.84,
+     125717.03
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
@@ -3186,18 +3186,18 @@
     "all": {
      "h68": 73.0,
      "h90": 91.1,
-     "n": 2315,
+     "n": 2316,
      "n_indep": 110,
      "start": "2017-12-05",
-     "end": "2026-11-16"
+     "end": "2026-11-17"
     },
     "last5y": {
      "h68": 70.5,
      "h90": 88.9,
      "n": 1290,
      "n_indep": 61,
-     "start": "2021-11-17",
-     "end": "2026-11-16"
+     "start": "2021-11-18",
+     "end": "2026-11-17"
     }
    }
   },
@@ -3800,11 +3800,11 @@
     {
      "force": "inrates",
      "name": "India interest rates (10-year G-sec)",
-     "r": 0.24,
-     "beta": 1.895,
+     "r": 0.27,
+     "beta": 2.281,
      "n": 60,
-     "start": "2021-11-30",
-     "end": "2026-10-31",
+     "start": "2021-12-31",
+     "end": "2026-11-30",
      "strength": "weak",
      "push": "none",
      "force_state": "rising"
@@ -3878,15 +3878,11 @@
    "id": "pta",
    "name": "Polyester yarn cost chain: PTA",
    "unit": "CNY per tonne",
-   "value": 5674.0,
-   "as_of": "2026-12-15",
+   "value": 5702.0,
+   "as_of": "2026-12-16",
    "source": "China PTA futures, Zhengzhou main contract (Sina public quote feed). Raw-material cost driver for polyester yarn, NOT the Surat yarn selling price.",
    "url": "https://finance.sina.com.cn/futures/quotes/TA0.shtml",
    "spark": [
-    [
-     "2026-06-08",
-     6466.0
-    ],
     [
      "2026-06-09",
      6242.0
@@ -4402,6 +4398,10 @@
     [
      "2026-12-15",
      5674.0
+    ],
+    [
+     "2026-12-16",
+     5702.0
     ]
    ],
    "stale": false,
@@ -4459,39 +4459,39 @@
     "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. PTA is a rolling futures contract, so roll days add some noise.",
     "implied": false,
     "vol_src": null,
-    "sigma_pct": 9.36,
-    "from_value": 5674.0,
-    "from_date": "2026-12-15",
+    "sigma_pct": 9.35,
+    "from_value": 5702.0,
+    "from_date": "2026-12-16",
     "p68": [
-     5169.88,
-     6227.28
+     5195.74,
+     6257.58
     ],
     "p90": [
-     4864.67,
-     6617.98
+     4889.22,
+     6649.89
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
     "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-    "sigma_rank_5y": 72,
+    "sigma_rank_5y": 71,
     "swing": "normal"
    },
    "calib": {
     "all": {
      "h68": 66.2,
      "h90": 83.9,
-     "n": 4773,
+     "n": 4774,
      "n_indep": 227,
      "start": "2007-03-28",
-     "end": "2026-11-16"
+     "end": "2026-11-17"
     },
     "last5y": {
      "h68": 75.4,
      "h90": 89.3,
      "n": 1211,
      "n_indep": 57,
-     "start": "2021-11-17",
-     "end": "2026-11-16"
+     "start": "2021-11-18",
+     "end": "2026-11-17"
     }
    }
   },

@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-16 01:50",
+ "generated_ist": "2026-12-16 17:55",
  "sectors": [
   {
    "id": "textiles",
@@ -115,8 +115,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 5674.0,
-     "as_of": "2026-12-15",
+     "value": 5702.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -625,15 +625,19 @@
       [
        "2026-12-15",
        5674.0
+      ],
+      [
+       "2026-12-16",
+       5702.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -8.67,
+     "chg3m": -8.92,
      "chg_unit": "%",
-     "z": -0.69,
+     "z": -0.71,
      "sd": 12.53,
-     "age_days": 1,
+     "age_days": 0,
      "link": {
       "r": 0.15,
       "n": 43,
@@ -653,8 +657,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 4741.0,
-     "as_of": "2026-12-15",
+     "value": 4780.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -1163,15 +1167,19 @@
       [
        "2026-12-15",
        4741.0
+      ],
+      [
+       "2026-12-16",
+       4780.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -21.0,
+     "chg3m": -21.34,
      "chg_unit": "%",
-     "z": -1.74,
-     "sd": 12.1,
-     "age_days": 1,
+     "z": -1.76,
+     "sd": 12.11,
+     "age_days": 0,
      "link": {
       "r": 0.2,
       "n": 43,
@@ -1916,8 +1924,8 @@
      "card": false,
      "dec": 0,
      "monthly": false,
-     "value": 4554.0,
-     "as_of": "2026-12-15",
+     "value": 4520.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -2426,15 +2434,19 @@
       [
        "2026-12-15",
        4554.0
+      ],
+      [
+       "2026-12-16",
+       4520.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -6.21,
+     "chg3m": -5.72,
      "chg_unit": "%",
-     "z": -0.54,
-     "sd": 11.43,
-     "age_days": 1,
+     "z": -0.5,
+     "sd": 11.42,
+     "age_days": 0,
      "link": {
       "r": -0.03,
       "n": 43,
@@ -3016,13 +3028,9 @@
      "name": "PTA (polyester raw material)",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 5674.0,
-     "as_of": "2026-12-15",
+     "value": 5702.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       6466.0
-      ],
       [
        "2026-06-09",
        6242.0
@@ -3538,45 +3546,49 @@
       [
        "2026-12-15",
        5674.0
+      ],
+      [
+       "2026-12-16",
+       5702.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. PTA is a rolling futures contract, so roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 9.36,
-      "from_value": 5674.0,
-      "from_date": "2026-12-15",
+      "sigma_pct": 9.35,
+      "from_value": 5702.0,
+      "from_date": "2026-12-16",
       "p68": [
-       5169.88,
-       6227.28
+       5195.74,
+       6257.58
       ],
       "p90": [
-       4864.67,
-       6617.98
+       4889.22,
+       6649.89
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
       "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-      "sigma_rank_5y": 72,
+      "sigma_rank_5y": 71,
       "swing": "normal"
      },
      "calib": {
       "all": {
        "h68": 66.2,
        "h90": 83.9,
-       "n": 4773,
+       "n": 4774,
        "n_indep": 227,
        "start": "2007-03-28",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 75.4,
        "h90": 89.3,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "from_core": true,
@@ -3587,13 +3599,9 @@
      "name": "MEG (polyester raw material)",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 4741.0,
-     "as_of": "2026-12-15",
+     "value": 4780.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       4648.0
-      ],
       [
        "2026-06-09",
        4485.0
@@ -4109,22 +4117,26 @@
       [
        "2026-12-15",
        4741.0
+      ],
+      [
+       "2026-12-16",
+       4780.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 13.59,
-      "from_value": 4741.0,
-      "from_date": "2026-12-15",
+      "sigma_pct": 13.58,
+      "from_value": 4780.0,
+      "from_date": "2026-12-16",
       "p68": [
-       4141.46,
-       5427.33
+       4175.99,
+       5471.37
       ],
       "p90": [
-       3791.0,
-       5929.07
+       3822.88,
+       5976.75
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
@@ -4135,19 +4147,19 @@
      "calib": {
       "all": {
        "h68": 70.5,
-       "h90": 89.3,
-       "n": 1859,
+       "h90": 89.4,
+       "n": 1860,
        "n_indep": 88,
        "start": "2019-03-18",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 74.0,
        "h90": 91.7,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "official": false,
@@ -4189,13 +4201,9 @@
      "card": true,
      "dec": 0,
      "monthly": true,
-     "value": 1133.67,
-     "as_of": "2026-10-31",
+     "value": 735.36,
+     "as_of": "2026-11-30",
      "spark": [
-      [
-       "2025-10-31",
-       1025.9
-      ],
       [
        "2025-11-30",
        919.74
@@ -4243,13 +4251,17 @@
       [
        "2026-10-31",
        1133.67
+      ],
+      [
+       "2026-11-30",
+       735.36
       ]
      ],
      "stale": false,
      "state": "steady",
-     "chg3m": -0.4,
+     "chg3m": -4.6,
      "chg_unit": "% y/y (3 months)",
-     "age_days": 46
+     "age_days": 16
     },
     {
      "id": "lgd",
@@ -4262,16 +4274,12 @@
      "card": true,
      "dec": 0,
      "monthly": true,
-     "value": 170.46,
-     "as_of": "2026-10-31",
+     "value": 95.12,
+     "as_of": "2026-11-30",
      "spark": [
       [
-       "2025-10-31",
-       94.17
-      ],
-      [
        "2025-11-30",
-       76.09
+       74.88
       ],
       [
        "2025-12-31",
@@ -4316,13 +4324,17 @@
       [
        "2026-10-31",
        170.46
+      ],
+      [
+       "2026-11-30",
+       95.12
       ]
      ],
      "stale": false,
      "state": "rising",
-     "chg3m": 49.4,
+     "chg3m": 44.9,
      "chg_unit": "% y/y (3 months)",
-     "age_days": 46
+     "age_days": 16
     },
     {
      "id": "ussent",
@@ -4410,8 +4422,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 110508.8495,
-     "as_of": "2026-12-15",
+     "value": 108719.3403,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -4951,16 +4963,20 @@
       ],
       [
        "2026-12-15",
-       110508.8495
+       110171.6527
+      ],
+      [
+       "2026-12-16",
+       108719.3403
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -20.11,
+     "chg3m": -22.48,
      "chg_unit": "%",
-     "z": -2.6,
-     "sd": 7.75,
-     "age_days": 1
+     "z": -2.9,
+     "sd": 7.76,
+     "age_days": 0
     },
     {
      "id": "usdinr",
@@ -6127,13 +6143,9 @@
      "name": "Gold in rupees",
      "unit": "₹/10 g",
      "dec": 0,
-     "value": 110508.85,
-     "as_of": "2026-12-15",
+     "value": 108719.34,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       133969.6905
-      ],
       [
        "2026-06-09",
        131350.5377
@@ -6676,7 +6688,11 @@
       ],
       [
        "2026-12-15",
-       110508.8495
+       110171.6527
+      ],
+      [
+       "2026-12-16",
+       108719.3403
       ]
      ],
      "range": {
@@ -6689,15 +6705,15 @@
        "url": "https://fred.stlouisfed.org/series/GVZCLS"
       },
       "sigma_pct": 8.83,
-      "from_value": 110508.85,
-      "from_date": "2026-12-15",
+      "from_value": 108719.34,
+      "from_date": "2026-12-16",
       "p68": [
-       101218.27,
-       120652.19
+       99578.25,
+       118699.57
       ],
       "p90": [
-       95568.91,
-       127784.29
+       94019.84,
+       125717.03
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
@@ -6709,18 +6725,18 @@
       "all": {
        "h68": 73.0,
        "h90": 91.1,
-       "n": 2315,
+       "n": 2316,
        "n_indep": 110,
        "start": "2017-12-05",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 70.5,
        "h90": 88.9,
        "n": 1290,
        "n_indep": 61,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "from_core": true,
@@ -7324,8 +7340,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 7304.0,
-     "as_of": "2026-12-15",
+     "value": 7399.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -7834,15 +7850,19 @@
       [
        "2026-12-15",
        7304.0
+      ],
+      [
+       "2026-12-16",
+       7399.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -18.96,
+     "chg3m": -22.08,
      "chg_unit": "%",
-     "z": -0.88,
-     "sd": 21.56,
-     "age_days": 1,
+     "z": -1.02,
+     "sd": 21.59,
+     "age_days": 0,
      "link": {
       "strength": "insufficient",
       "n": 16
@@ -7859,8 +7879,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 3003.0,
-     "as_of": "2026-12-15",
+     "value": 3056.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -8369,15 +8389,19 @@
       [
        "2026-12-15",
        3003.0
+      ],
+      [
+       "2026-12-16",
+       3056.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -12.74,
+     "chg3m": -11.55,
      "chg_unit": "%",
-     "z": -0.94,
-     "sd": 13.57,
-     "age_days": 1,
+     "z": -0.85,
+     "sd": 13.56,
+     "age_days": 0,
      "link": {
       "r": 0.29,
       "n": 60,
@@ -9725,13 +9749,9 @@
      "name": "Methanol (solvent & feedstock)",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 3003.0,
-     "as_of": "2026-12-15",
+     "value": 3056.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       3049.0
-      ],
       [
        "2026-06-09",
        2963.0
@@ -10247,22 +10267,26 @@
       [
        "2026-12-15",
        3003.0
+      ],
+      [
+       "2026-12-16",
+       3056.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 13.9,
-      "from_value": 3003.0,
-      "from_date": "2026-12-15",
+      "sigma_pct": 13.94,
+      "from_value": 3056.0,
+      "from_date": "2026-12-16",
       "p68": [
-       2615.26,
-       3448.23
+       2660.38,
+       3510.45
       ],
       "p90": [
-       2389.17,
-       3774.53
+       2429.78,
+       3843.62
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
@@ -10274,18 +10298,18 @@
       "all": {
        "h68": 71.6,
        "h90": 89.7,
-       "n": 2819,
+       "n": 2820,
        "n_indep": 134,
        "start": "2015-04-02",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 74.7,
        "h90": 91.7,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "official": false,
@@ -10296,13 +10320,9 @@
      "name": "Benzene (dye & intermediate feedstock)",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 7304.0,
-     "as_of": "2026-12-15",
+     "value": 7399.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       7726.0
-      ],
       [
        "2026-06-09",
        7494.0
@@ -10818,45 +10838,49 @@
       [
        "2026-12-15",
        7304.0
+      ],
+      [
+       "2026-12-16",
+       7399.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 12.9,
-      "from_value": 7304.0,
-      "from_date": "2026-12-15",
+      "sigma_pct": 12.64,
+      "from_value": 7399.0,
+      "from_date": "2026-12-16",
       "p68": [
-       6424.51,
-       8303.88
+       6525.09,
+       8389.95
       ],
       "p90": [
-       5907.44,
-       9030.72
+       6010.18,
+       9108.75
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
       "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-      "sigma_rank_5y": 69,
+      "sigma_rank_5y": 66,
       "swing": "normal"
      },
      "calib": {
       "all": {
-       "h68": 58.1,
-       "h90": 74.9,
-       "n": 267,
+       "h68": 58.2,
+       "h90": 75.0,
+       "n": 268,
        "n_indep": 12,
        "start": "2025-10-13",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
-       "h68": 58.1,
-       "h90": 74.9,
-       "n": 267,
+       "h68": 58.2,
+       "h90": 75.0,
+       "n": 268,
        "n_indep": 12,
        "start": "2025-10-13",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       }
      },
      "official": false,
@@ -10984,8 +11008,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 1357.5,
-     "as_of": "2026-12-15",
+     "value": 1384.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -11494,15 +11518,19 @@
       [
        "2026-12-15",
        1357.5
+      ],
+      [
+       "2026-12-16",
+       1384.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -19.82,
+     "chg3m": -17.52,
      "chg_unit": "%",
-     "z": -1.07,
+     "z": -0.95,
      "sd": 18.44,
-     "age_days": 1,
+     "age_days": 0,
      "link": {
       "r": -0.05,
       "n": 43,
@@ -11522,8 +11550,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 3095.0,
-     "as_of": "2026-12-15",
+     "value": 3129.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -12032,15 +12060,19 @@
       [
        "2026-12-15",
        3095.0
+      ],
+      [
+       "2026-12-16",
+       3129.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -8.96,
+     "chg3m": -7.27,
      "chg_unit": "%",
-     "z": -0.83,
+     "z": -0.67,
      "sd": 10.85,
-     "age_days": 1,
+     "age_days": 0,
      "link": {
       "r": -0.07,
       "n": 43,
@@ -12140,8 +12172,8 @@
      "card": false,
      "dec": 0,
      "monthly": false,
-     "value": 2949.0,
-     "as_of": "2026-12-15",
+     "value": 2961.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -12650,15 +12682,19 @@
       [
        "2026-12-15",
        2949.0
+      ],
+      [
+       "2026-12-16",
+       2961.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -7.19,
+     "chg3m": -6.06,
      "chg_unit": "%",
-     "z": -0.69,
-     "sd": 10.39,
-     "age_days": 1,
+     "z": -0.58,
+     "sd": 10.38,
+     "age_days": 0,
      "link": {
       "r": -0.04,
       "n": 43,
@@ -12678,8 +12714,8 @@
      "card": false,
      "dec": 1,
      "monthly": false,
-     "value": 622.5,
-     "as_of": "2026-12-15",
+     "value": 624.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -13188,15 +13224,19 @@
       [
        "2026-12-15",
        622.5
+      ],
+      [
+       "2026-12-16",
+       624.0
       ]
      ],
      "stale": false,
      "state": "easing",
-     "chg3m": -17.02,
+     "chg3m": -15.76,
      "chg_unit": "%",
-     "z": -0.98,
-     "sd": 17.33,
-     "age_days": 1,
+     "z": -0.91,
+     "sd": 17.32,
+     "age_days": 0,
      "link": {
       "r": -0.12,
       "n": 43,
@@ -13778,13 +13818,9 @@
      "name": "Iron ore (Dalian, daily)",
      "unit": "CNY/t",
      "dec": 1,
-     "value": 622.5,
-     "as_of": "2026-12-15",
+     "value": 624.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       759.0
-      ],
       [
        "2026-06-09",
        760.0
@@ -14300,22 +14336,26 @@
       [
        "2026-12-15",
        622.5
+      ],
+      [
+       "2026-12-16",
+       624.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 4.82,
-      "from_value": 622.5,
-      "from_date": "2026-12-15",
+      "sigma_pct": 4.81,
+      "from_value": 624.0,
+      "from_date": "2026-12-16",
       "p68": [
-       593.34,
-       653.1
+       594.84,
+       654.59
       ],
       "p90": [
-       575.01,
-       673.91
+       576.5,
+       675.41
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
@@ -14327,18 +14367,18 @@
       "all": {
        "h68": 67.7,
        "h90": 89.1,
-       "n": 3116,
+       "n": 3117,
        "n_indep": 148,
        "start": "2014-01-20",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
-       "h68": 71.4,
+       "h68": 71.5,
        "h90": 93.9,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "official": false,
@@ -14349,13 +14389,9 @@
      "name": "Coking coal (Dalian)",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 1357.5,
-     "as_of": "2026-12-15",
+     "value": 1384.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       1429.5
-      ],
       [
        "2026-06-09",
        1360.0
@@ -14871,45 +14907,49 @@
       [
        "2026-12-15",
        1357.5
+      ],
+      [
+       "2026-12-16",
+       1384.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 10.46,
-      "from_value": 1357.5,
-      "from_date": "2026-12-15",
+      "sigma_pct": 10.54,
+      "from_value": 1384.0,
+      "from_date": "2026-12-16",
       "p68": [
-       1223.37,
-       1506.34
+       1246.26,
+       1536.96
       ],
       "p90": [
-       1142.9,
-       1612.39
+       1163.68,
+       1646.03
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
       "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-      "sigma_rank_5y": 24,
-      "swing": "narrower"
+      "sigma_rank_5y": 26,
+      "swing": "normal"
      },
      "calib": {
       "all": {
        "h68": 68.2,
        "h90": 88.2,
-       "n": 3248,
+       "n": 3249,
        "n_indep": 154,
        "start": "2013-07-01",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 70.7,
        "h90": 89.9,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "official": false,
@@ -14920,13 +14960,9 @@
      "name": "Hot-rolled coil, China",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 3095.0,
-     "as_of": "2026-12-15",
+     "value": 3129.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       3373.0
-      ],
       [
        "2026-06-09",
        3361.0
@@ -15442,45 +15478,49 @@
       [
        "2026-12-15",
        3095.0
+      ],
+      [
+       "2026-12-16",
+       3129.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 2.29,
-      "from_value": 3095.0,
-      "from_date": "2026-12-15",
+      "sigma_pct": 2.39,
+      "from_value": 3129.0,
+      "from_date": "2026-12-16",
       "p68": [
-       3025.19,
-       3166.42
+       3055.61,
+       3204.15
       ],
       "p90": [
-       2980.38,
-       3214.02
+       3008.55,
+       3254.27
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
       "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-      "sigma_rank_5y": 2,
+      "sigma_rank_5y": 3,
       "swing": "narrower"
      },
      "calib": {
       "all": {
        "h68": 66.7,
        "h90": 87.4,
-       "n": 3017,
+       "n": 3018,
        "n_indep": 143,
        "start": "2014-06-23",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 71.4,
        "h90": 89.8,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "official": false,
@@ -15506,9 +15546,9 @@
    "price_name": "WPI plastics & synthetic rubber in primary form (India)",
    "cost_state": "easing",
    "cost_score": -1.0,
-   "sell_state": "rising",
-   "sell_score": 0.5,
-   "balance": "relief_strong",
+   "sell_state": "steady",
+   "sell_score": 0.25,
+   "balance": "relief",
    "tone": "good",
    "drivers": [
     {
@@ -16084,8 +16124,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 8535.0,
-     "as_of": "2026-12-15",
+     "value": 8598.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -16594,15 +16634,19 @@
       [
        "2026-12-15",
        8535.0
+      ],
+      [
+       "2026-12-16",
+       8598.0
       ]
      ],
      "stale": false,
      "state": "steady",
-     "chg3m": 0.43,
+     "chg3m": 0.17,
      "chg_unit": "%",
-     "z": 0.05,
+     "z": 0.02,
      "sd": 8.35,
-     "age_days": 1,
+     "age_days": 0,
      "link": {
       "r": 0.38,
       "n": 60,
@@ -16622,8 +16666,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 9229.0,
-     "as_of": "2026-12-15",
+     "value": 9207.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -17132,15 +17176,19 @@
       [
        "2026-12-15",
        9229.0
+      ],
+      [
+       "2026-12-16",
+       9207.0
       ]
      ],
      "stale": false,
-     "state": "rising",
-     "chg3m": 4.77,
+     "state": "steady",
+     "chg3m": 2.95,
      "chg_unit": "%",
-     "z": 0.52,
+     "z": 0.32,
      "sd": 9.26,
-     "age_days": 1,
+     "age_days": 0,
      "link": {
       "r": 0.4,
       "n": 60,
@@ -17160,8 +17208,8 @@
      "card": true,
      "dec": 0,
      "monthly": false,
-     "value": 5120.0,
-     "as_of": "2026-12-15",
+     "value": 5118.0,
+     "as_of": "2026-12-16",
      "spark": [
       [
        "2025-12-01",
@@ -17670,15 +17718,19 @@
       [
        "2026-12-15",
        5120.0
+      ],
+      [
+       "2026-12-16",
+       5118.0
       ]
      ],
      "stale": false,
      "state": "steady",
-     "chg3m": 0.33,
+     "chg3m": 0.67,
      "chg_unit": "%",
-     "z": 0.03,
+     "z": 0.06,
      "sd": 10.82,
-     "age_days": 1,
+     "age_days": 0,
      "link": {
       "r": 0.28,
       "n": 60,
@@ -18944,13 +18996,9 @@
      "name": "Polyethylene (LLDPE), China",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 8535.0,
-     "as_of": "2026-12-15",
+     "value": 8598.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       8146.0
-      ],
       [
        "2026-06-09",
        7888.0
@@ -19466,22 +19514,26 @@
       [
        "2026-12-15",
        8535.0
+      ],
+      [
+       "2026-12-16",
+       8598.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 9.16,
-      "from_value": 8535.0,
-      "from_date": "2026-12-15",
+      "sigma_pct": 9.15,
+      "from_value": 8598.0,
+      "from_date": "2026-12-16",
       "p68": [
-       7791.81,
-       9349.08
+       7849.97,
+       9417.31
       ],
       "p90": [
-       7341.12,
-       9923.03
+       7396.32,
+       9994.92
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
@@ -19493,18 +19545,18 @@
       "all": {
        "h68": 69.4,
        "h90": 89.0,
-       "n": 4630,
+       "n": 4631,
        "n_indep": 220,
        "start": "2007-11-02",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 71.9,
        "h90": 91.1,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "official": false,
@@ -19515,13 +19567,9 @@
      "name": "Polypropylene (PP), China",
      "unit": "CNY/t",
      "dec": 0,
-     "value": 9229.0,
-     "as_of": "2026-12-15",
+     "value": 9207.0,
+     "as_of": "2026-12-16",
      "spark": [
-      [
-       "2026-06-08",
-       8989.0
-      ],
       [
        "2026-06-09",
        8753.0
@@ -20037,22 +20085,26 @@
       [
        "2026-12-15",
        9229.0
+      ],
+      [
+       "2026-12-16",
+       9207.0
       ]
      ],
      "range": {
       "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. Rolling futures contract: roll days add some noise.",
       "implied": false,
       "vol_src": null,
-      "sigma_pct": 9.97,
-      "from_value": 9229.0,
-      "from_date": "2026-12-15",
+      "sigma_pct": 9.93,
+      "from_value": 9207.0,
+      "from_date": "2026-12-16",
       "p68": [
-       8358.03,
-       10190.73
+       8341.23,
+       10162.63
       ],
       "p90": [
-       7833.38,
-       10873.27
+       7819.55,
+       10840.64
       ],
       "horizon": "about 1 month (21 trading days)",
       "direction": "No reliable direction signal",
@@ -20064,18 +20116,18 @@
       "all": {
        "h68": 69.5,
        "h90": 86.9,
-       "n": 3027,
+       "n": 3028,
        "n_indep": 144,
        "start": "2014-06-05",
-       "end": "2026-11-16"
+       "end": "2026-11-17"
       },
       "last5y": {
        "h68": 72.4,
        "h90": 90.0,
        "n": 1211,
        "n_indep": 57,
-       "start": "2021-11-17",
-       "end": "2026-11-16"
+       "start": "2021-11-18",
+       "end": "2026-11-17"
       }
      },
      "official": false,

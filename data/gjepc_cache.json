@@ -458,6 +458,15 @@
 "lgd_exp_prev": 88.83,
 "month": "2025-06"
 },
+"lgd-inbox/GJEPC_Exports_November_2026.pdf": {
+"cpd_exp": 735.36,
+"cpd_exp_prev": 919.74,
+"lgd_exp": 95.12,
+"lgd_exp_prev": 74.88,
+"month": "2026-11",
+"rough_imp": 537.31,
+"rough_imp_prev": 918.66
+},
 "lgd-inbox/GJEPC_Exports_October_2026.pdf": {
 "cpd_exp": 1133.67,
 "cpd_exp_prev": 1025.9,
