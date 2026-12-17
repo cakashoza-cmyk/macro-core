@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-16 17:55",
+ "generated_ist": "2026-12-17 12:48",
  "thresholds": {
   "high": 0.25,
   "building": 0.1,
@@ -5506,22 +5506,18 @@
    "gu": "અમેરિકી રિટેલ વેચાણ (માંગ)",
    "group": "macro",
    "kind": "pct",
-   "as_of": "2026-10",
-   "level": 748220.0,
-   "chg3": 2.51,
-   "chg12": 6.82,
-   "z3": 0.58,
-   "z12": 0.99,
-   "accel": 0.39,
-   "vol_ratio": 0.24,
+   "as_of": "2026-11",
+   "level": 748738.0,
+   "chg3": 1.11,
+   "chg12": 6.25,
+   "z3": 0.26,
+   "z12": 0.91,
+   "accel": -0.03,
+   "vol_ratio": 0.23,
    "months": 132,
    "short": false,
    "state": "moving",
    "hist": [
-    [
-     "2021-11",
-     625980.0
-    ],
     [
      "2021-12",
      621734.0
@@ -5708,11 +5704,11 @@
     ],
     [
      "2025-10",
-     700427.0
+     700408.0
     ],
     [
      "2025-11",
-     705453.0
+     704706.0
     ],
     [
      "2025-12",
@@ -5752,11 +5748,15 @@
     ],
     [
      "2026-09",
-     746637.0
+     746553.0
     ],
     [
      "2026-10",
-     748220.0
+     748693.0
+    ],
+    [
+     "2026-11",
+     748738.0
     ]
    ],
    "source": "FRED RSAFS (US Census, advance retail sales)",
@@ -7683,14 +7683,14 @@
    "id": "cotton_spinning",
    "en": "Textiles: cotton spinning",
    "gu": "ટેક્સટાઇલ: કોટન સ્પિનિંગ",
-   "net": 0.237,
+   "net": 0.243,
    "reading": "building",
    "coverage": 0.95,
    "channels": {
     "margin": 0.36,
-    "volume": -0.134,
+    "volume": -0.128,
     "debt": 0.011,
-    "wc": 0.188
+    "wc": 0.194
    },
    "comps": [
     {
@@ -7756,21 +7756,6 @@
      ]
     },
     {
-     "var": "usdemand",
-     "e": -0.03,
-     "z": 0.78,
-     "c": -0.0235,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
      "var": "brent",
      "e": 0.0249,
      "z": 0.77,
@@ -7782,6 +7767,21 @@
        "e": 0.0249,
        "tag": "[IO 2023-24]",
        "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.03,
+     "z": 0.58,
+     "c": -0.0175,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
       }
      ]
     },
@@ -8004,6 +8004,354 @@
      [
       "Mar-26",
       3.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gems_jewellery",
+   "en": "Gems and jewellery",
+   "gu": "હીરા અને ઝવેરાત",
+   "net": 0.223,
+   "reading": "building",
+   "coverage": 1.0,
+   "channels": {
+    "margin": 0.507,
+    "volume": -0.295,
+    "debt": 0.011,
+    "wc": -0.271
+   },
+   "comps": [
+    {
+     "var": "gold",
+     "e": -0.5963,
+     "z": -0.99,
+     "c": 0.5933,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0092,
+       "e": 0.0037,
+       "tag": "[IO 2023-24] remapped",
+       "ch": "margin"
+      },
+      {
+       "leg": "rev",
+       "strength": "S",
+       "e": -0.6,
+       "tag": "[MODEL]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "exports",
+     "e": -0.15,
+     "z": 1.39,
+     "c": -0.2077,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "S",
+       "e": -0.15,
+       "tag": "[IO-derived strength]",
+       "basis": "export share 52.7%",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "usdinr",
+     "e": -0.3632,
+     "z": 0.28,
+     "c": -0.0999,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.409,
+       "export_share": 0.5268,
+       "e": -0.3632,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.15,
+     "z": 0.58,
+     "c": -0.0877,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "S",
+       "e": -0.15,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "repo",
+     "e": 0.03,
+     "z": 0.38,
+     "c": 0.0114,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": 0.03,
+       "tag": "[MODEL]",
+       "ch": "debt"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.008,
+     "z": 0.67,
+     "c": 0.0053,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.02,
+       "e": 0.008,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "brent",
+     "e": 0.0057,
+     "z": 0.77,
+     "c": 0.0044,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0142,
+       "e": 0.0057,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "steel",
+     "e": 0.0029,
+     "z": 1.23,
+     "c": 0.0036,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0071,
+       "e": 0.0029,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "polymers",
+     "e": 0.0001,
+     "z": 2.0,
+     "c": 0.0002,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0003,
+       "e": 0.0001,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "grains",
+     "e": 0.0002,
+     "z": 0.35,
+     "c": 0.0001,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0004,
+       "e": 0.0002,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0001,
+     "z": 0.98,
+     "c": 0.0001,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0003,
+       "e": 0.0001,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [],
+   "expo": {
+    "sut_cols": [
+     "Other Manufacturing"
+    ],
+    "ic_share": 0.7835,
+    "tracked": 0.0515,
+    "untracked": 0.732,
+    "excluded": [],
+    "import_share": 0.409,
+    "export_share": 0.5268,
+    "cfc_share": 0.0468,
+    "no_cost": false,
+    "shared_col": [],
+    "pass_through": {
+     "level": "high",
+     "factor": 0.6,
+     "basis": "Jewellery is priced off the day's gold rate, so gold moves pass to buyers; diamond prices do not.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.02,
+      "match": "direct"
+     },
+     {
+      "product": 101,
+      "name": "Non ferrous basic metals (including alloys)",
+      "var": "gold",
+      "share": 0.0092,
+      "match": "direct (industry-specific remap)"
+     },
+     {
+      "product": 85,
+      "name": "Petroleum products",
+      "var": "brent",
+      "share": 0.0083,
+      "match": "direct"
+     },
+     {
+      "product": 88,
+      "name": "Organic chemicals",
+      "var": "brent",
+      "share": 0.0059,
+      "match": "proxy"
+     },
+     {
+      "product": 98,
+      "name": "Iron and steel Ferro alloys",
+      "var": "steel",
+      "share": 0.0041,
+      "match": "direct"
+     },
+     {
+      "product": 100,
+      "name": "Iron and steel foundries",
+      "var": "steel",
+      "share": 0.0016,
+      "match": "proxy"
+     },
+     {
+      "product": 99,
+      "name": "Iron and steel casting and forging",
+      "var": "steel",
+      "share": 0.0015,
+      "match": "proxy"
+     },
+     {
+      "product": 61,
+      "name": "Others (Grain Mill Products)",
+      "var": "grains",
+      "share": 0.0004,
+      "match": "proxy"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Very thin (low single digit margin on polished diamonds; inference). High inventory and receivable intensity; depends on US/Hong Kong/China demand and lab-grown competition.",
+    "fail": "Polished price falls (LGD substitution, weak US demand) while rough stock was bought high; inventory and receivables from overseas group entities become illiquid. Sharp gold swings change collateral value and inventory losses for jewellers.",
+    "q": [
+     "What share of sales go to related or overseas group entities?",
+     "Inventory days and how much is older than 180 days?",
+     "Lab-grown vs natural share of sales, and price trend in both?",
+     "Do you hedge gold/USD? Show positions.",
+     "Who audits stock, and when was the last physical verification?"
+    ],
+    "ews": [
+     "Export realisation delays (EDPMS overdue)",
+     "Packing credit overdue or rolled",
+     "Round-tripping signs: sales and purchases with the same parties",
+     "Rising inventory in stock statements while sales fall"
+    ],
+    "fsr": "Gems and jewellery",
+    "val": "No relationship post-2020 (r −0.05)"
+   },
+   "fsr": {
+    "key": "gems_jewellery",
+    "parent": false,
+    "gnpa": [
+     [
+      "Mar-20",
+      24.8
+     ],
+     [
+      "Sep-20",
+      24.1
+     ],
+     [
+      "Mar-21",
+      24.0
+     ],
+     [
+      "Sep-21",
+      20.7
+     ],
+     [
+      "Mar-22",
+      18.4
+     ],
+     [
+      "Sep-22",
+      16.7
+     ],
+     [
+      "Mar-23",
+      16.6
+     ],
+     [
+      "Sep-23",
+      11.9
+     ],
+     [
+      "Mar-24",
+      6.7
+     ],
+     [
+      "Sep-24",
+      5.1
+     ],
+     [
+      "Mar-25",
+      4.2
+     ],
+     [
+      "Sep-25",
+      2.8
+     ],
+     [
+      "Mar-26",
+      1.8
      ]
     ]
    }
@@ -8420,354 +8768,6 @@
     "val": "Unvalidated"
    },
    "fsr": null
-  },
-  {
-   "id": "gems_jewellery",
-   "en": "Gems and jewellery",
-   "gu": "હીરા અને ઝવેરાત",
-   "net": 0.193,
-   "reading": "building",
-   "coverage": 1.0,
-   "channels": {
-    "margin": 0.507,
-    "volume": -0.325,
-    "debt": 0.011,
-    "wc": -0.301
-   },
-   "comps": [
-    {
-     "var": "gold",
-     "e": -0.5963,
-     "z": -0.99,
-     "c": 0.5933,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0092,
-       "e": 0.0037,
-       "tag": "[IO 2023-24] remapped",
-       "ch": "margin"
-      },
-      {
-       "leg": "rev",
-       "strength": "S",
-       "e": -0.6,
-       "tag": "[MODEL]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "exports",
-     "e": -0.15,
-     "z": 1.39,
-     "c": -0.2077,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "S",
-       "e": -0.15,
-       "tag": "[IO-derived strength]",
-       "basis": "export share 52.7%",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "usdemand",
-     "e": -0.15,
-     "z": 0.78,
-     "c": -0.1177,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "S",
-       "e": -0.15,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "usdinr",
-     "e": -0.3632,
-     "z": 0.28,
-     "c": -0.0999,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.409,
-       "export_share": 0.5268,
-       "e": -0.3632,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "repo",
-     "e": 0.03,
-     "z": 0.38,
-     "c": 0.0114,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": 0.03,
-       "tag": "[MODEL]",
-       "ch": "debt"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.008,
-     "z": 0.67,
-     "c": 0.0053,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.02,
-       "e": 0.008,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "brent",
-     "e": 0.0057,
-     "z": 0.77,
-     "c": 0.0044,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0142,
-       "e": 0.0057,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "steel",
-     "e": 0.0029,
-     "z": 1.23,
-     "c": 0.0036,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0071,
-       "e": 0.0029,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "polymers",
-     "e": 0.0001,
-     "z": 2.0,
-     "c": 0.0002,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0003,
-       "e": 0.0001,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "grains",
-     "e": 0.0002,
-     "z": 0.35,
-     "c": 0.0001,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0004,
-       "e": 0.0002,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0001,
-     "z": 0.98,
-     "c": 0.0001,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0003,
-       "e": 0.0001,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [],
-   "expo": {
-    "sut_cols": [
-     "Other Manufacturing"
-    ],
-    "ic_share": 0.7835,
-    "tracked": 0.0515,
-    "untracked": 0.732,
-    "excluded": [],
-    "import_share": 0.409,
-    "export_share": 0.5268,
-    "cfc_share": 0.0468,
-    "no_cost": false,
-    "shared_col": [],
-    "pass_through": {
-     "level": "high",
-     "factor": 0.6,
-     "basis": "Jewellery is priced off the day's gold rate, so gold moves pass to buyers; diamond prices do not.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.02,
-      "match": "direct"
-     },
-     {
-      "product": 101,
-      "name": "Non ferrous basic metals (including alloys)",
-      "var": "gold",
-      "share": 0.0092,
-      "match": "direct (industry-specific remap)"
-     },
-     {
-      "product": 85,
-      "name": "Petroleum products",
-      "var": "brent",
-      "share": 0.0083,
-      "match": "direct"
-     },
-     {
-      "product": 88,
-      "name": "Organic chemicals",
-      "var": "brent",
-      "share": 0.0059,
-      "match": "proxy"
-     },
-     {
-      "product": 98,
-      "name": "Iron and steel Ferro alloys",
-      "var": "steel",
-      "share": 0.0041,
-      "match": "direct"
-     },
-     {
-      "product": 100,
-      "name": "Iron and steel foundries",
-      "var": "steel",
-      "share": 0.0016,
-      "match": "proxy"
-     },
-     {
-      "product": 99,
-      "name": "Iron and steel casting and forging",
-      "var": "steel",
-      "share": 0.0015,
-      "match": "proxy"
-     },
-     {
-      "product": 61,
-      "name": "Others (Grain Mill Products)",
-      "var": "grains",
-      "share": 0.0004,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Very thin (low single digit margin on polished diamonds; inference). High inventory and receivable intensity; depends on US/Hong Kong/China demand and lab-grown competition.",
-    "fail": "Polished price falls (LGD substitution, weak US demand) while rough stock was bought high; inventory and receivables from overseas group entities become illiquid. Sharp gold swings change collateral value and inventory losses for jewellers.",
-    "q": [
-     "What share of sales go to related or overseas group entities?",
-     "Inventory days and how much is older than 180 days?",
-     "Lab-grown vs natural share of sales, and price trend in both?",
-     "Do you hedge gold/USD? Show positions.",
-     "Who audits stock, and when was the last physical verification?"
-    ],
-    "ews": [
-     "Export realisation delays (EDPMS overdue)",
-     "Packing credit overdue or rolled",
-     "Round-tripping signs: sales and purchases with the same parties",
-     "Rising inventory in stock statements while sales fall"
-    ],
-    "fsr": "Gems and jewellery",
-    "val": "No relationship post-2020 (r −0.05)"
-   },
-   "fsr": {
-    "key": "gems_jewellery",
-    "parent": false,
-    "gnpa": [
-     [
-      "Mar-20",
-      24.8
-     ],
-     [
-      "Sep-20",
-      24.1
-     ],
-     [
-      "Mar-21",
-      24.0
-     ],
-     [
-      "Sep-21",
-      20.7
-     ],
-     [
-      "Mar-22",
-      18.4
-     ],
-     [
-      "Sep-22",
-      16.7
-     ],
-     [
-      "Mar-23",
-      16.6
-     ],
-     [
-      "Sep-23",
-      11.9
-     ],
-     [
-      "Mar-24",
-      6.7
-     ],
-     [
-      "Sep-24",
-      5.1
-     ],
-     [
-      "Mar-25",
-      4.2
-     ],
-     [
-      "Sep-25",
-      2.8
-     ],
-     [
-      "Mar-26",
-      1.8
-     ]
-    ]
-   }
   },
   {
    "id": "logistics",
@@ -10496,14 +10496,14 @@
    "id": "chemicals_dyes",
    "en": "Chemicals and dyes",
    "gu": "કેમિકલ્સ અને ડાઇ",
-   "net": 0.065,
+   "net": 0.071,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
     "margin": 0.223,
-    "volume": -0.158,
+    "volume": -0.152,
     "debt": 0.0,
-    "wc": 0.092
+    "wc": 0.098
    },
    "comps": [
     {
@@ -10568,21 +10568,6 @@
      ]
     },
     {
-     "var": "usdemand",
-     "e": -0.03,
-     "z": 0.78,
-     "c": -0.0235,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
      "var": "usdinr",
      "e": -0.0842,
      "z": 0.28,
@@ -10595,6 +10580,21 @@
        "e": -0.0842,
        "tag": "[IO 2023-24 derived]",
        "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.03,
+     "z": 0.58,
+     "c": -0.0175,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
       }
      ]
     },
@@ -11936,14 +11936,14 @@
    "id": "mmf_weaving",
    "en": "Textiles: MMF weaving / processing",
    "gu": "ટેક્સટાઇલ: MMF વીવિંગ / પ્રોસેસિંગ",
-   "net": -0.018,
+   "net": -0.012,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
     "margin": 0.105,
-    "volume": -0.134,
+    "volume": -0.128,
     "debt": 0.011,
-    "wc": 0.005
+    "wc": 0.011
    },
    "comps": [
     {
@@ -11994,21 +11994,6 @@
      ]
     },
     {
-     "var": "usdemand",
-     "e": -0.03,
-     "z": 0.78,
-     "c": -0.0235,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
      "var": "brent",
      "e": 0.0249,
      "z": 0.77,
@@ -12020,6 +12005,21 @@
        "e": 0.0249,
        "tag": "[IO 2023-24]",
        "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.03,
+     "z": 0.58,
+     "c": -0.0175,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
       }
      ]
     },
@@ -13613,14 +13613,14 @@
    "id": "engineering_auto",
    "en": "Engineering and auto components",
    "gu": "એન્જિનિયરિંગ અને ઓટો કમ્પોનન્ટ",
-   "net": -0.08,
+   "net": -0.074,
    "reading": "low",
    "coverage": 0.94,
    "channels": {
     "margin": 0.065,
-    "volume": -0.156,
+    "volume": -0.15,
     "debt": 0.011,
-    "wc": -0.027
+    "wc": -0.021
    },
    "comps": [
     {
@@ -13701,21 +13701,6 @@
      ]
     },
     {
-     "var": "usdemand",
-     "e": -0.03,
-     "z": 0.78,
-     "c": -0.0235,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "W",
-       "e": -0.03,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
      "var": "power",
      "e": 0.0313,
      "z": 0.67,
@@ -13727,6 +13712,21 @@
        "e": 0.0313,
        "tag": "[IO 2023-24]",
        "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.03,
+     "z": 0.58,
+     "c": -0.0175,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "W",
+       "e": -0.03,
+       "tag": "[MODEL]",
+       "ch": "volume"
       }
      ]
     },
@@ -14002,17 +14002,153 @@
    }
   },
   {
+   "id": "it_exporters",
+   "en": "IT services exporters",
+   "gu": "IT સેવા નિકાસકાર",
+   "net": -0.221,
+   "reading": "low",
+   "coverage": 1.0,
+   "channels": {
+    "margin": -0.134,
+    "volume": -0.088,
+    "debt": 0.0,
+    "wc": -0.082
+   },
+   "comps": [
+    {
+     "var": "usdinr",
+     "e": -0.5015,
+     "z": 0.28,
+     "c": -0.1379,
+     "legs": [
+      {
+       "leg": "fx",
+       "import_share": 0.0363,
+       "export_share": 0.5269,
+       "e": -0.5015,
+       "tag": "[IO 2023-24 derived]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.15,
+     "z": 0.58,
+     "c": -0.0877,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "S",
+       "e": -0.15,
+       "tag": "[MODEL]",
+       "ch": "volume"
+      }
+     ]
+    },
+    {
+     "var": "power",
+     "e": 0.004,
+     "z": 0.67,
+     "c": 0.0027,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0057,
+       "e": 0.004,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "natgas",
+     "e": 0.0016,
+     "z": 0.98,
+     "c": 0.0016,
+     "legs": [
+      {
+       "leg": "cost",
+       "w": 0.0023,
+       "e": 0.0016,
+       "tag": "[IO 2023-24]",
+       "ch": "margin"
+      }
+     ]
+    }
+   ],
+   "unknown": [],
+   "expo": {
+    "sut_cols": [
+     "Computer and related services"
+    ],
+    "ic_share": 0.2759,
+    "tracked": 0.008,
+    "untracked": 0.2679,
+    "excluded": [],
+    "import_share": 0.0363,
+    "export_share": 0.5269,
+    "cfc_share": 0.0314,
+    "no_cost": false,
+    "shared_col": [],
+    "pass_through": {
+     "level": "medium",
+     "factor": 0.3,
+     "basis": "Costs are mainly salaries; contracts are in US$.",
+     "source": "[ASSUMPTION]",
+     "url": null,
+     "tag": "[ASSUMPTION]"
+    },
+    "cost_detail": [
+     {
+      "product": 128,
+      "name": "Electricity",
+      "var": "power",
+      "share": 0.0057,
+      "match": "direct"
+     },
+     {
+      "product": 129,
+      "name": "Gas",
+      "var": "natgas",
+      "share": 0.0023,
+      "match": "proxy"
+     }
+    ]
+   },
+   "card": {
+    "buffer": "Healthy; a weak rupee helps; US demand is key.",
+    "fail": "US client spending cut; visa/tariff changes; pricing pressure from AI-led delivery for small vendors.",
+    "q": [
+     "Top 5 clients share?",
+     "US/Europe share?",
+     "Utilisation and bench?",
+     "Hedging of USD receivables?",
+     "Fixed-price vs T&M?"
+    ],
+    "ews": [
+     "Client loss",
+     "Receivable days rising",
+     "Payroll delays",
+     "Hedge MTM losses"
+    ],
+    "fsr": "None",
+    "val": "Unvalidated"
+   },
+   "fsr": null
+  },
+  {
    "id": "pharma",
    "en": "Pharma (APIs and formulations)",
    "gu": "ફાર્મા (API અને ફોર્મ્યુલેશન)",
-   "net": -0.246,
+   "net": -0.23,
    "reading": "low",
    "coverage": 1.0,
    "channels": {
     "margin": 0.025,
-    "volume": -0.271,
+    "volume": -0.255,
     "debt": 0.0,
-    "wc": -0.176
+    "wc": -0.16
    },
    "comps": [
     {
@@ -14048,21 +14184,6 @@
      ]
     },
     {
-     "var": "usdemand",
-     "e": -0.08,
-     "z": 0.78,
-     "c": -0.0628,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "M",
-       "e": -0.08,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
      "var": "brent",
      "e": 0.073,
      "z": 0.77,
@@ -14074,6 +14195,21 @@
        "e": 0.073,
        "tag": "[IO 2023-24]",
        "ch": "margin"
+      }
+     ]
+    },
+    {
+     "var": "usdemand",
+     "e": -0.08,
+     "z": 0.58,
+     "c": -0.0468,
+     "legs": [
+      {
+       "leg": "model",
+       "strength": "M",
+       "e": -0.08,
+       "tag": "[MODEL]",
+       "ch": "volume"
       }
      ]
     },
@@ -14341,142 +14477,6 @@
      ]
     ]
    }
-  },
-  {
-   "id": "it_exporters",
-   "en": "IT services exporters",
-   "gu": "IT સેવા નિકાસકાર",
-   "net": -0.251,
-   "reading": "low",
-   "coverage": 1.0,
-   "channels": {
-    "margin": -0.134,
-    "volume": -0.118,
-    "debt": 0.0,
-    "wc": -0.112
-   },
-   "comps": [
-    {
-     "var": "usdinr",
-     "e": -0.5015,
-     "z": 0.28,
-     "c": -0.1379,
-     "legs": [
-      {
-       "leg": "fx",
-       "import_share": 0.0363,
-       "export_share": 0.5269,
-       "e": -0.5015,
-       "tag": "[IO 2023-24 derived]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "usdemand",
-     "e": -0.15,
-     "z": 0.78,
-     "c": -0.1177,
-     "legs": [
-      {
-       "leg": "model",
-       "strength": "S",
-       "e": -0.15,
-       "tag": "[MODEL]",
-       "ch": "volume"
-      }
-     ]
-    },
-    {
-     "var": "power",
-     "e": 0.004,
-     "z": 0.67,
-     "c": 0.0027,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0057,
-       "e": 0.004,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    },
-    {
-     "var": "natgas",
-     "e": 0.0016,
-     "z": 0.98,
-     "c": 0.0016,
-     "legs": [
-      {
-       "leg": "cost",
-       "w": 0.0023,
-       "e": 0.0016,
-       "tag": "[IO 2023-24]",
-       "ch": "margin"
-      }
-     ]
-    }
-   ],
-   "unknown": [],
-   "expo": {
-    "sut_cols": [
-     "Computer and related services"
-    ],
-    "ic_share": 0.2759,
-    "tracked": 0.008,
-    "untracked": 0.2679,
-    "excluded": [],
-    "import_share": 0.0363,
-    "export_share": 0.5269,
-    "cfc_share": 0.0314,
-    "no_cost": false,
-    "shared_col": [],
-    "pass_through": {
-     "level": "medium",
-     "factor": 0.3,
-     "basis": "Costs are mainly salaries; contracts are in US$.",
-     "source": "[ASSUMPTION]",
-     "url": null,
-     "tag": "[ASSUMPTION]"
-    },
-    "cost_detail": [
-     {
-      "product": 128,
-      "name": "Electricity",
-      "var": "power",
-      "share": 0.0057,
-      "match": "direct"
-     },
-     {
-      "product": 129,
-      "name": "Gas",
-      "var": "natgas",
-      "share": 0.0023,
-      "match": "proxy"
-     }
-    ]
-   },
-   "card": {
-    "buffer": "Healthy; a weak rupee helps; US demand is key.",
-    "fail": "US client spending cut; visa/tariff changes; pricing pressure from AI-led delivery for small vendors.",
-    "q": [
-     "Top 5 clients share?",
-     "US/Europe share?",
-     "Utilisation and bench?",
-     "Hedging of USD receivables?",
-     "Fixed-price vs T&M?"
-    ],
-    "ews": [
-     "Client loss",
-     "Receivable days rising",
-     "Payroll delays",
-     "Hedge MTM losses"
-    ],
-    "fsr": "None",
-    "val": "Unvalidated"
-   },
-   "fsr": null
   },
   {
    "id": "steel_integrated",
