@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-18 12:06",
+ "generated_ist": "2026-12-19 11:43",
  "thresholds": {
   "high": 0.25,
   "building": 0.1,
@@ -302,7 +302,8 @@
    ],
    "source": "World Bank Commodity Price Data (Pink Sheet), monthly; converted to ₹ with FRED EXINUS",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "natgas",
@@ -565,7 +566,8 @@
    ],
    "source": "World Bank Commodity Price Data (Pink Sheet), monthly; converted to ₹ with FRED EXINUS",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "coal",
@@ -1354,7 +1356,8 @@
    ],
    "source": "World Bank Commodity Price Data (Pink Sheet), monthly; converted to ₹ with FRED EXINUS",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "steel",
@@ -1880,7 +1883,8 @@
    ],
    "source": "World Bank Pink Sheet, equal-weight average of the members' 10-year-normalised ₹ prices",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": "equal-weight basket of Aluminum, Copper, Zinc (each rescaled to its 11-year average = 100)"
+   "note": "equal-weight basket of Aluminum, Copper, Zinc (each rescaled to its 11-year average = 100)",
+   "stale": true
   },
   {
    "id": "gold",
@@ -2143,7 +2147,8 @@
    ],
    "source": "World Bank Commodity Price Data (Pink Sheet), monthly; converted to ₹ with FRED EXINUS",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "polyester",
@@ -3131,7 +3136,8 @@
    ],
    "source": "World Bank Commodity Price Data (Pink Sheet), monthly; converted to ₹ with FRED EXINUS",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "grains",
@@ -3394,7 +3400,8 @@
    ],
    "source": "World Bank Pink Sheet, equal-weight average of the members' 10-year-normalised ₹ prices",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": "equal-weight basket of Rice, Thai 5%, Wheat, US HRW, Maize (each rescaled to its 11-year average = 100)"
+   "note": "equal-weight basket of Rice, Thai 5%, Wheat, US HRW, Maize (each rescaled to its 11-year average = 100)",
+   "stale": true
   },
   {
    "id": "fertiliser",
@@ -3657,7 +3664,8 @@
    ],
    "source": "World Bank Pink Sheet, equal-weight average of the members' 10-year-normalised ₹ prices",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
-   "note": "equal-weight basket of Urea, DAP (each rescaled to its 11-year average = 100)"
+   "note": "equal-weight basket of Urea, DAP (each rescaled to its 11-year average = 100)",
+   "stale": true
   },
   {
    "id": "cement",
@@ -4183,7 +4191,8 @@
    ],
    "source": "FRED EXINUS (Federal Reserve H.10, monthly)",
    "url": "https://fred.stlouisfed.org/series/EXINUS",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "in10",
@@ -4446,7 +4455,8 @@
    ],
    "source": "FRED INDIRLTLT01STM (OECD, India 10-year government bond yield)",
    "url": "https://fred.stlouisfed.org/series/INDIRLTLT01STM",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "repo",
@@ -5498,7 +5508,8 @@
    ],
    "source": "FRED XTEXVA01INM667S (OECD, India exports of goods, US$, seasonally adjusted)",
    "url": "https://fred.stlouisfed.org/series/XTEXVA01INM667S",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "usdemand",
@@ -5761,7 +5772,8 @@
    ],
    "source": "FRED RSAFS (US Census, advance retail sales)",
    "url": "https://fred.stlouisfed.org/series/RSAFS",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "freight",
@@ -6024,7 +6036,8 @@
    ],
    "source": "FRED PCU483111483111 (US BLS, PPI deep sea freight transportation)",
    "url": "https://fred.stlouisfed.org/series/PCU483111483111",
-   "note": null
+   "note": null,
+   "stale": true
   },
   {
    "id": "monsoon",
@@ -15239,7 +15252,26 @@
    }
   }
  ],
- "errors": {},
+ "errors": {
+  "fred_EXINUS": "HTTPError: HTTP Error 403: Forbidden",
+  "fred_INDIRLTLT01STM": "HTTPError: HTTP Error 403: Forbidden",
+  "fred_XTEXVA01INM667S": "HTTPError: HTTP Error 403: Forbidden",
+  "fred_RSAFS": "HTTPError: HTTP Error 403: Forbidden",
+  "fred_PCU483111483111": "HTTPError: HTTP Error 403: Forbidden",
+  "var_brent": "ValueError: no USD/INR",
+  "var_natgas": "ValueError: no USD/INR",
+  "var_ironore": "ValueError: no USD/INR",
+  "var_nonferrous": "ValueError: no USD/INR",
+  "var_gold": "ValueError: no USD/INR",
+  "var_edible_oil": "ValueError: no USD/INR",
+  "var_grains": "ValueError: no USD/INR",
+  "var_fertiliser": "ValueError: no USD/INR",
+  "var_usdinr": "KeyError: 'EXINUS'",
+  "var_in10": "KeyError: 'INDIRLTLT01STM'",
+  "var_exports": "KeyError: 'XTEXVA01INM667S'",
+  "var_usdemand": "KeyError: 'RSAFS'",
+  "var_freight": "KeyError: 'PCU483111483111'"
+ },
  "wb_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
  "method_version": 1,
  "fsr_source": "RBI Financial Stability Report, chart 'Stressed advances / GNPA ratios of (major) industrial sub-sectors', latest labelled bar of each edition (first release; later editions may revise). PDFs via Internet Archive copies of rbidocs.rbi.org.in.",
