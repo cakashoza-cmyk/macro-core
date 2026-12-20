@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-19 11:43",
+ "generated_ist": "2026-12-20 11:49",
  "forces": [
   {
    "id": "dollar",
@@ -542,7 +542,7 @@
    "chg_unit": "%",
    "z": 2.2,
    "sd": 2.65,
-   "age_days": 8
+   "age_days": 9
   },
   {
    "id": "crude",
@@ -1634,7 +1634,7 @@
      4.99
     ]
    ],
-   "stale": false,
+   "stale": true,
    "state": "steady",
    "chg3m": -0.02,
    "chg_unit": "pts",
@@ -1717,7 +1717,7 @@
      "label": "RBI repo rate",
      "value": 6.0,
      "unit": "%",
-     "as_of": "2026-12-19",
+     "as_of": "2026-12-20",
      "source": "RBI homepage, Current Rates (date = date read)",
      "url": "https://www.rbi.org.in/"
     }
@@ -1786,13 +1786,13 @@
      3.7325
     ]
    ],
-   "stale": true,
+   "stale": false,
    "state": "steady",
    "chg3m": 0.02,
    "chg_unit": "pts",
    "z": 0.02,
    "sd": 0.91,
-   "age_days": 18
+   "age_days": 20
   },
   {
    "id": "ininfl",
@@ -1863,7 +1863,7 @@
    "chg_unit": "pts",
    "z": 1.15,
    "sd": 1.33,
-   "age_days": 49
+   "age_days": 50
   },
   {
    "id": "china",
@@ -2523,7 +2523,7 @@
      "label": "Repo / SDF corridor",
      "value": "5.75% – 6.00%",
      "unit": "",
-     "as_of": "2026-12-19",
+     "as_of": "2026-12-20",
      "source": "RBI homepage, Policy Rates",
      "url": "https://www.rbi.org.in/"
     }
@@ -3104,14 +3104,14 @@
      "force_state": "rising"
     },
     {
-     "force": "usrates",
-     "name": "US interest rates (10-year)",
-     "r": -0.28,
-     "beta": -5.05,
+     "force": "usinfl",
+     "name": "US inflation",
+     "r": -0.03,
+     "beta": -0.334,
      "n": 60,
-     "start": "2021-12-31",
+     "start": "2021-10-31",
      "end": "2026-11-30",
-     "strength": "weak",
+     "strength": "none",
      "push": "none",
      "force_state": "steady"
     }
@@ -3141,9 +3141,9 @@
     "all": {
      "h68": 68.5,
      "h90": 89.8,
-     "n": 2506,
+     "n": 2505,
      "n_indep": 119,
-     "start": "2017-03-16",
+     "start": "2017-03-17",
      "end": "2026-11-19"
     },
     "last5y": {
@@ -3716,18 +3716,6 @@
    ],
    "stale": false,
    "drivers": [
-    {
-     "force": "usrates",
-     "name": "US interest rates (10-year)",
-     "r": 0.42,
-     "beta": 1.548,
-     "n": 60,
-     "start": "2021-12-31",
-     "end": "2026-11-30",
-     "strength": "moderate",
-     "push": "none",
-     "force_state": "steady"
-    },
     {
      "force": "dollar",
      "name": "US dollar strength",
@@ -5031,10 +5019,9 @@
  ],
  "errors": {
   "brent": "HTTPError: HTTP Error 403: Forbidden",
+  "us10y": "HTTPError: HTTP Error 403: Forbidden",
   "vix": "HTTPError: HTTP Error 403: Forbidden",
   "gvz": "HTTPError: HTTP Error 403: Forbidden",
-  "ovx": "HTTPError: HTTP Error 403: Forbidden",
-  "uscpi_idx": "HTTPError: HTTP Error 403: Forbidden",
   "copper": "HTTPError: HTTP Error 403: Forbidden",
   "in10y": "HTTPError: HTTP Error 403: Forbidden"
  },
