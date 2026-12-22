@@ -1,24 +1,16 @@
 {
- "generated_ist": "2026-12-21 12:46",
+ "generated_ist": "2026-12-22 13:03",
  "forces": [
   {
    "id": "dollar",
    "name": "US dollar strength",
    "unit": "index",
-   "value": 125.16,
-   "as_of": "2026-12-11",
+   "value": 125.88,
+   "as_of": "2026-12-18",
    "source": "US Federal Reserve broad dollar index via FRED (DTWEXBGS)",
    "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
    "monthly": false,
    "spark": [
-    [
-     "2025-11-26",
-     121.2437
-    ],
-    [
-     "2025-12-01",
-     120.9862
-    ],
     [
      "2025-12-03",
      120.7336
@@ -534,15 +526,27 @@
     [
      "2026-12-11",
      125.1602
+    ],
+    [
+     "2026-12-15",
+     125.573
+    ],
+    [
+     "2026-12-17",
+     125.7824
+    ],
+    [
+     "2026-12-18",
+     125.8799
     ]
    ],
-   "stale": true,
+   "stale": false,
    "state": "rising",
-   "chg3m": 5.82,
+   "chg3m": 5.33,
    "chg_unit": "%",
-   "z": 2.2,
-   "sd": 2.65,
-   "age_days": 9
+   "z": 2.0,
+   "sd": 2.66,
+   "age_days": 4
   },
   {
    "id": "crude",
@@ -1087,558 +1091,558 @@
      83.33
     ]
    ],
-   "stale": true,
+   "stale": false,
    "state": "easing",
    "chg3m": -37.45,
    "chg_unit": "%",
    "z": -1.49,
    "sd": 25.2,
-   "age_days": 3
+   "age_days": 7
   },
   {
    "id": "usrates",
    "name": "US interest rates (10-year)",
    "unit": "% yield",
-   "value": 4.99,
-   "as_of": "2026-12-17",
+   "value": 4.98,
+   "as_of": "2026-12-18",
    "source": "US Treasury 10-year yield via FRED (DGS10)",
    "url": "https://fred.stlouisfed.org/series/DGS10",
    "monthly": false,
    "spark": [
     [
-     "2025-12-02",
-     4.09
+     "2025-12-03",
+     4.06
     ],
     [
-     "2025-12-04",
-     4.11
+     "2025-12-05",
+     4.14
     ],
     [
-     "2025-12-08",
-     4.17
+     "2025-12-09",
+     4.18
     ],
     [
-     "2025-12-10",
-     4.13
+     "2025-12-11",
+     4.14
     ],
     [
-     "2025-12-12",
+     "2025-12-15",
+     4.18
+    ],
+    [
+     "2025-12-17",
+     4.16
+    ],
+    [
+     "2025-12-19",
+     4.16
+    ],
+    [
+     "2025-12-23",
+     4.18
+    ],
+    [
+     "2025-12-26",
+     4.14
+    ],
+    [
+     "2025-12-30",
+     4.14
+    ],
+    [
+     "2026-01-02",
      4.19
     ],
     [
-     "2025-12-16",
-     4.15
-    ],
-    [
-     "2025-12-18",
-     4.12
-    ],
-    [
-     "2025-12-22",
-     4.17
-    ],
-    [
-     "2025-12-24",
-     4.15
-    ],
-    [
-     "2025-12-29",
-     4.12
-    ],
-    [
-     "2025-12-31",
+     "2026-01-06",
      4.18
     ],
     [
-     "2026-01-05",
-     4.17
+     "2026-01-08",
+     4.19
     ],
     [
-     "2026-01-07",
+     "2026-01-12",
+     4.19
+    ],
+    [
+     "2026-01-14",
      4.15
     ],
     [
-     "2026-01-09",
-     4.18
+     "2026-01-16",
+     4.24
     ],
     [
-     "2026-01-13",
-     4.18
-    ],
-    [
-     "2026-01-15",
-     4.17
-    ],
-    [
-     "2026-01-20",
-     4.3
-    ],
-    [
-     "2026-01-22",
+     "2026-01-21",
      4.26
     ],
     [
-     "2026-01-26",
+     "2026-01-23",
+     4.24
+    ],
+    [
+     "2026-01-27",
+     4.24
+    ],
+    [
+     "2026-01-29",
+     4.24
+    ],
+    [
+     "2026-02-02",
+     4.29
+    ],
+    [
+     "2026-02-04",
+     4.29
+    ],
+    [
+     "2026-02-06",
      4.22
     ],
     [
-     "2026-01-28",
-     4.26
+     "2026-02-10",
+     4.16
     ],
     [
-     "2026-01-30",
-     4.26
-    ],
-    [
-     "2026-02-03",
-     4.28
-    ],
-    [
-     "2026-02-05",
-     4.21
-    ],
-    [
-     "2026-02-09",
-     4.22
-    ],
-    [
-     "2026-02-11",
-     4.18
-    ],
-    [
-     "2026-02-13",
-     4.04
-    ],
-    [
-     "2026-02-18",
+     "2026-02-12",
      4.09
     ],
     [
-     "2026-02-20",
-     4.08
-    ],
-    [
-     "2026-02-24",
-     4.04
-    ],
-    [
-     "2026-02-26",
-     4.02
-    ],
-    [
-     "2026-03-02",
+     "2026-02-17",
      4.05
     ],
     [
-     "2026-03-04",
-     4.09
+     "2026-02-19",
+     4.08
     ],
     [
-     "2026-03-06",
-     4.15
+     "2026-02-23",
+     4.03
     ],
     [
-     "2026-03-10",
-     4.15
+     "2026-02-25",
+     4.05
     ],
     [
-     "2026-03-12",
-     4.27
+     "2026-02-27",
+     3.97
     ],
     [
-     "2026-03-16",
-     4.23
+     "2026-03-03",
+     4.06
     ],
     [
-     "2026-03-18",
-     4.26
+     "2026-03-05",
+     4.13
     ],
     [
-     "2026-03-20",
-     4.39
+     "2026-03-09",
+     4.12
     ],
     [
-     "2026-03-24",
-     4.39
+     "2026-03-11",
+     4.21
     ],
     [
-     "2026-03-26",
-     4.42
+     "2026-03-13",
+     4.28
     ],
     [
-     "2026-03-30",
-     4.35
+     "2026-03-17",
+     4.2
     ],
     [
-     "2026-04-01",
-     4.33
+     "2026-03-19",
+     4.25
     ],
     [
-     "2026-04-03",
-     4.35
-    ],
-    [
-     "2026-04-07",
-     4.33
-    ],
-    [
-     "2026-04-09",
-     4.29
-    ],
-    [
-     "2026-04-13",
-     4.3
-    ],
-    [
-     "2026-04-15",
-     4.29
-    ],
-    [
-     "2026-04-17",
-     4.26
-    ],
-    [
-     "2026-04-21",
-     4.3
-    ],
-    [
-     "2026-04-23",
+     "2026-03-23",
      4.34
     ],
     [
-     "2026-04-27",
-     4.35
+     "2026-03-25",
+     4.33
     ],
     [
-     "2026-04-29",
-     4.42
-    ],
-    [
-     "2026-05-01",
-     4.39
-    ],
-    [
-     "2026-05-05",
-     4.43
-    ],
-    [
-     "2026-05-07",
-     4.41
-    ],
-    [
-     "2026-05-11",
-     4.42
-    ],
-    [
-     "2026-05-13",
-     4.46
-    ],
-    [
-     "2026-05-15",
-     4.59
-    ],
-    [
-     "2026-05-19",
-     4.67
-    ],
-    [
-     "2026-05-21",
-     4.57
-    ],
-    [
-     "2026-05-26",
-     4.5
-    ],
-    [
-     "2026-05-28",
-     4.45
-    ],
-    [
-     "2026-06-01",
-     4.47
-    ],
-    [
-     "2026-06-03",
-     4.49
-    ],
-    [
-     "2026-06-05",
-     4.55
-    ],
-    [
-     "2026-06-09",
-     4.53
-    ],
-    [
-     "2026-06-11",
-     4.45
-    ],
-    [
-     "2026-06-15",
-     4.47
-    ],
-    [
-     "2026-06-17",
-     4.49
-    ],
-    [
-     "2026-06-22",
-     4.51
-    ],
-    [
-     "2026-06-24",
-     4.41
-    ],
-    [
-     "2026-06-26",
-     4.38
-    ],
-    [
-     "2026-06-30",
+     "2026-03-27",
      4.44
     ],
     [
-     "2026-07-02",
-     4.49
+     "2026-03-31",
+     4.3
     ],
     [
-     "2026-07-07",
+     "2026-04-02",
+     4.31
+    ],
+    [
+     "2026-04-06",
+     4.34
+    ],
+    [
+     "2026-04-08",
+     4.29
+    ],
+    [
+     "2026-04-10",
+     4.31
+    ],
+    [
+     "2026-04-14",
+     4.26
+    ],
+    [
+     "2026-04-16",
+     4.32
+    ],
+    [
+     "2026-04-20",
+     4.26
+    ],
+    [
+     "2026-04-22",
+     4.3
+    ],
+    [
+     "2026-04-24",
+     4.31
+    ],
+    [
+     "2026-04-28",
+     4.36
+    ],
+    [
+     "2026-04-30",
+     4.4
+    ],
+    [
+     "2026-05-04",
+     4.45
+    ],
+    [
+     "2026-05-06",
+     4.36
+    ],
+    [
+     "2026-05-08",
+     4.38
+    ],
+    [
+     "2026-05-12",
+     4.46
+    ],
+    [
+     "2026-05-14",
+     4.47
+    ],
+    [
+     "2026-05-18",
+     4.61
+    ],
+    [
+     "2026-05-20",
+     4.57
+    ],
+    [
+     "2026-05-22",
+     4.56
+    ],
+    [
+     "2026-05-27",
+     4.48
+    ],
+    [
+     "2026-05-29",
+     4.45
+    ],
+    [
+     "2026-06-02",
+     4.46
+    ],
+    [
+     "2026-06-04",
+     4.47
+    ],
+    [
+     "2026-06-08",
+     4.56
+    ],
+    [
+     "2026-06-10",
      4.55
     ],
     [
-     "2026-07-09",
-     4.54
+     "2026-06-12",
+     4.48
     ],
     [
-     "2026-07-13",
-     4.62
+     "2026-06-16",
+     4.43
     ],
     [
-     "2026-07-15",
-     4.55
+     "2026-06-18",
+     4.46
     ],
     [
-     "2026-07-17",
-     4.55
+     "2026-06-23",
+     4.5
     ],
     [
-     "2026-07-21",
-     4.63
+     "2026-06-25",
+     4.4
     ],
     [
-     "2026-07-23",
-     4.71
+     "2026-06-29",
+     4.38
     ],
     [
-     "2026-07-27",
-     4.65
+     "2026-07-01",
+     4.48
     ],
     [
-     "2026-07-29",
+     "2026-07-06",
+     4.48
+    ],
+    [
+     "2026-07-08",
+     4.56
+    ],
+    [
+     "2026-07-10",
+     4.56
+    ],
+    [
+     "2026-07-14",
+     4.58
+    ],
+    [
+     "2026-07-16",
+     4.57
+    ],
+    [
+     "2026-07-20",
+     4.6
+    ],
+    [
+     "2026-07-22",
      4.67
     ],
     [
-     "2026-07-31",
-     4.75
-    ],
-    [
-     "2026-08-04",
-     4.63
-    ],
-    [
-     "2026-08-06",
+     "2026-07-24",
      4.69
     ],
     [
-     "2026-08-10",
-     4.72
+     "2026-07-28",
+     4.61
     ],
     [
-     "2026-08-12",
+     "2026-07-30",
      4.68
     ],
     [
-     "2026-08-14",
-     4.68
-    ],
-    [
-     "2026-08-18",
-     4.71
-    ],
-    [
-     "2026-08-20",
-     4.69
-    ],
-    [
-     "2026-08-24",
+     "2026-08-03",
      4.7
     ],
     [
-     "2026-08-26",
-     4.66
+     "2026-08-05",
+     4.63
     ],
     [
-     "2026-08-28",
-     4.73
+     "2026-08-07",
+     4.65
     ],
     [
-     "2026-09-01",
+     "2026-08-11",
+     4.7
+    ],
+    [
+     "2026-08-13",
+     4.63
+    ],
+    [
+     "2026-08-17",
+     4.72
+    ],
+    [
+     "2026-08-19",
+     4.65
+    ],
+    [
+     "2026-08-21",
+     4.74
+    ],
+    [
+     "2026-08-25",
+     4.64
+    ],
+    [
+     "2026-08-27",
+     4.67
+    ],
+    [
+     "2026-08-31",
+     4.75
+    ],
+    [
+     "2026-09-02",
      4.79
     ],
     [
-     "2026-09-03",
-     4.77
+     "2026-09-04",
+     4.78
     ],
     [
-     "2026-09-08",
-     4.8
+     "2026-09-09",
+     4.83
     ],
     [
-     "2026-09-10",
-     4.95
-    ],
-    [
-     "2026-09-14",
-     4.97
-    ],
-    [
-     "2026-09-16",
-     5.01
-    ],
-    [
-     "2026-09-18",
-     5.01
-    ],
-    [
-     "2026-09-22",
+     "2026-09-11",
      4.96
     ],
     [
-     "2026-09-24",
-     5.18
-    ],
-    [
-     "2026-09-28",
-     5.24
-    ],
-    [
-     "2026-09-30",
-     5.29
-    ],
-    [
-     "2026-10-02",
-     5.28
-    ],
-    [
-     "2026-10-06",
-     5.27
-    ],
-    [
-     "2026-10-08",
-     5.22
-    ],
-    [
-     "2026-10-13",
-     5.21
-    ],
-    [
-     "2026-10-15",
-     5.1
-    ],
-    [
-     "2026-10-19",
-     5.15
-    ],
-    [
-     "2026-10-21",
-     5.13
-    ],
-    [
-     "2026-10-23",
+     "2026-09-15",
      5.0
     ],
     [
-     "2026-10-27",
-     4.99
+     "2026-09-17",
+     4.94
     ],
     [
-     "2026-10-29",
-     4.98
+     "2026-09-21",
+     4.96
     ],
     [
-     "2026-11-02",
-     4.91
+     "2026-09-23",
+     5.11
     ],
     [
-     "2026-11-04",
-     4.9
+     "2026-09-25",
+     5.17
     ],
     [
-     "2026-11-06",
-     4.86
+     "2026-09-29",
+     5.26
     ],
     [
-     "2026-11-10",
-     4.98
+     "2026-10-01",
+     5.24
     ],
     [
-     "2026-11-13",
-     5.15
+     "2026-10-05",
+     5.31
     ],
     [
-     "2026-11-17",
+     "2026-10-07",
+     5.28
+    ],
+    [
+     "2026-10-09",
+     5.24
+    ],
+    [
+     "2026-10-14",
+     5.19
+    ],
+    [
+     "2026-10-16",
+     5.09
+    ],
+    [
+     "2026-10-20",
+     5.12
+    ],
+    [
+     "2026-10-22",
+     4.96
+    ],
+    [
+     "2026-10-26",
+     5.0
+    ],
+    [
+     "2026-10-28",
+     5.05
+    ],
+    [
+     "2026-10-30",
+     4.94
+    ],
+    [
+     "2026-11-03",
+     4.95
+    ],
+    [
+     "2026-11-05",
+     4.84
+    ],
+    [
+     "2026-11-09",
+     4.88
+    ],
+    [
+     "2026-11-12",
      5.1
     ],
     [
-     "2026-11-19",
-     5.04
+     "2026-11-16",
+     5.12
     ],
     [
-     "2026-11-23",
-     4.92
-    ],
-    [
-     "2026-11-25",
-     4.85
-    ],
-    [
-     "2026-11-30",
-     4.93
-    ],
-    [
-     "2026-12-02",
+     "2026-11-18",
      5.07
     ],
     [
-     "2026-12-04",
+     "2026-11-20",
+     4.92
+    ],
+    [
+     "2026-11-24",
+     4.91
+    ],
+    [
+     "2026-11-27",
+     4.94
+    ],
+    [
+     "2026-12-01",
+     5.06
+    ],
+    [
+     "2026-12-03",
+     5.08
+    ],
+    [
+     "2026-12-07",
      5.01
     ],
     [
-     "2026-12-08",
-     5.01
+     "2026-12-09",
+     4.92
     ],
     [
-     "2026-12-10",
-     4.93
+     "2026-12-11",
+     4.88
     ],
     [
-     "2026-12-14",
-     4.86
-    ],
-    [
-     "2026-12-16",
-     4.9
+     "2026-12-15",
+     4.84
     ],
     [
      "2026-12-17",
      4.99
+    ],
+    [
+     "2026-12-18",
+     4.98
     ]
    ],
    "stale": false,
    "state": "steady",
-   "chg3m": -0.02,
+   "chg3m": 0.04,
    "chg_unit": "pts",
-   "z": -0.05,
+   "z": 0.09,
    "sd": 0.43,
    "age_days": 4
   },
@@ -1705,19 +1709,19 @@
      7.28
     ]
    ],
-   "stale": true,
+   "stale": false,
    "state": "rising",
    "chg3m": 0.44,
    "chg_unit": "pts",
    "z": 1.37,
    "sd": 0.32,
-   "age_days": 18,
+   "age_days": 22,
    "extra": [
     {
      "label": "RBI repo rate",
      "value": 6.0,
      "unit": "%",
-     "as_of": "2026-12-21",
+     "as_of": "2026-12-22",
      "source": "RBI homepage, Current Rates (date = date read)",
      "url": "https://www.rbi.org.in/"
     }
@@ -1786,13 +1790,13 @@
      3.7325
     ]
    ],
-   "stale": true,
+   "stale": false,
    "state": "steady",
    "chg3m": 0.02,
    "chg_unit": "pts",
    "z": 0.02,
    "sd": 0.91,
-   "age_days": 20
+   "age_days": 22
   },
   {
    "id": "ininfl",
@@ -1863,7 +1867,7 @@
    "chg_unit": "pts",
    "z": 1.15,
    "sd": 1.33,
-   "age_days": 51
+   "age_days": 52
   },
   {
    "id": "china",
@@ -1934,22 +1938,18 @@
    "chg_unit": "%",
    "z": -0.97,
    "sd": 9.21,
-   "age_days": 21
+   "age_days": 22
   },
   {
    "id": "risk",
    "name": "Global risk mood (VIX fear gauge)",
    "unit": "index",
-   "value": 23.77,
-   "as_of": "2026-12-16",
+   "value": 17.39,
+   "as_of": "2026-12-18",
    "source": "CBOE VIX via FRED (VIXCLS)",
    "url": "https://fred.stlouisfed.org/series/VIXCLS",
    "monthly": false,
    "spark": [
-    [
-     "2025-12-01",
-     17.24
-    ],
     [
      "2025-12-03",
      16.08
@@ -2487,17 +2487,21 @@
      25.4
     ],
     [
-     "2026-12-16",
-     23.77
+     "2026-12-17",
+     20.38
+    ],
+    [
+     "2026-12-18",
+     17.39
     ]
    ],
-   "stale": true,
-   "state": "rising",
-   "chg3m": 8.96,
+   "stale": false,
+   "state": "steady",
+   "chg3m": 3.18,
    "chg_unit": "pts",
-   "z": 1.07,
-   "sd": 8.41,
-   "age_days": 2
+   "z": 0.38,
+   "sd": 8.4,
+   "age_days": 4
   },
   {
    "id": "inliq",
@@ -2509,7 +2513,25 @@
    "spark": [],
    "source": "RBI publishes daily money-market operations as press releases; no stable free data feed we can parse reliably yet",
    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
-   "stale": false
+   "stale": false,
+   "extra": [
+    {
+     "label": "Call money range (reference only)",
+     "value": "4.80% - 6.20%",
+     "unit": "",
+     "as_of": "2026-12-21",
+     "source": "RBI homepage, Money Market",
+     "url": "https://www.rbi.org.in/"
+    },
+    {
+     "label": "Repo / SDF corridor",
+     "value": "5.75% – 6.00%",
+     "unit": "",
+     "as_of": "2026-12-22",
+     "source": "RBI homepage, Policy Rates",
+     "url": "https://www.rbi.org.in/"
+    }
+   ]
   }
  ],
  "products": [
@@ -2517,8 +2539,8 @@
    "id": "gold",
    "name": "Gold in rupees",
    "unit": "₹ per 10 g",
-   "value": 108869.03,
-   "as_of": "2026-12-21",
+   "value": 107433.87,
+   "as_of": "2026-12-22",
    "source": "COMEX gold futures (Sina public quote feed, unofficial) × USD/INR (ECB reference rate via Frankfurter). International price only: excludes import duty and GST, so Indian retail/IBJA rates are higher.",
    "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
    "spark": [
@@ -3064,11 +3086,27 @@
     ],
     [
      "2026-12-21",
-     108869.0254
+     107938.7837
+    ],
+    [
+     "2026-12-22",
+     107433.8695
     ]
    ],
    "stale": false,
    "drivers": [
+    {
+     "force": "dollar",
+     "name": "US dollar strength",
+     "r": -0.5,
+     "beta": -1.573,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "strong",
+     "push": "down",
+     "force_state": "rising"
+    },
     {
      "force": "china",
      "name": "China demand (copper price proxy)",
@@ -3092,45 +3130,86 @@
      "strength": "weak",
      "push": "none",
      "force_state": "steady"
+    },
+    {
+     "force": "risk",
+     "name": "Global risk mood (VIX fear gauge)",
+     "r": -0.07,
+     "beta": -0.078,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "none",
+     "push": "none",
+     "force_state": "steady"
+    },
+    {
+     "force": "crude",
+     "name": "Crude oil (Brent)",
+     "r": -0.05,
+     "beta": -0.02,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "none",
+     "push": "none",
+     "force_state": "easing"
+    },
+    {
+     "force": "usinfl",
+     "name": "US inflation",
+     "r": -0.03,
+     "beta": -0.334,
+     "n": 60,
+     "start": "2021-10-31",
+     "end": "2026-11-30",
+     "strength": "none",
+     "push": "none",
+     "force_state": "steady"
     }
    ],
    "range": {
-    "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied.",
-    "implied": false,
-    "vol_src": null,
-    "sigma_pct": 7.95,
-    "from_value": 108869.03,
-    "from_date": "2026-12-21",
+    "method": "Options-implied: CBOE Gold Volatility Index (GVZ, FRED GVZCLS) for the dollar gold price, combined with USD/INR's last-3-month historical volatility and their 1-year correlation.",
+    "implied": true,
+    "vol_src": {
+     "label": "GVZ",
+     "value": 27.12,
+     "as_of": "2026-12-18",
+     "url": "https://fred.stlouisfed.org/series/GVZCLS"
+    },
+    "sigma_pct": 7.85,
+    "from_value": 107433.87,
+    "from_date": "2026-12-22",
     "p68": [
-     100593.45,
-     117825.42
+     99362.44,
+     116160.96
     ],
     "p90": [
-     95524.54,
-     124077.7
+     94414.64,
+     122248.37
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
     "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-    "sigma_rank_5y": 93,
+    "sigma_rank_5y": 91,
     "swing": "wider"
    },
    "calib": {
     "all": {
-     "h68": 68.5,
-     "h90": 89.8,
-     "n": 2505,
-     "n_indep": 119,
-     "start": "2017-03-20",
-     "end": "2026-11-20"
+     "h68": 73.1,
+     "h90": 91.1,
+     "n": 2316,
+     "n_indep": 110,
+     "start": "2017-12-11",
+     "end": "2026-11-23"
     },
     "last5y": {
-     "h68": 67.2,
-     "h90": 88.1,
-     "n": 1291,
+     "h68": 70.5,
+     "h90": 88.9,
+     "n": 1290,
      "n_indep": 61,
-     "start": "2021-11-22",
-     "end": "2026-11-20"
+     "start": "2021-11-24",
+     "end": "2026-11-23"
     }
    }
   },
@@ -3138,19 +3217,11 @@
    "id": "usdinr",
    "name": "US dollar in rupees (USD/INR)",
    "unit": "₹ per US$",
-   "value": 92.31,
-   "as_of": "2026-12-18",
+   "value": 92.38,
+   "as_of": "2026-12-21",
    "source": "ECB reference rate via Frankfurter (daily)",
    "url": "https://www.frankfurter.app/",
    "spark": [
-    [
-     "2026-06-11",
-     95.76
-    ],
-    [
-     "2026-06-12",
-     95.12
-    ],
     [
      "2026-06-15",
      94.72
@@ -3690,6 +3761,10 @@
     [
      "2026-12-18",
      92.31
+    ],
+    [
+     "2026-12-21",
+     92.38
     ]
    ],
    "stale": false,
@@ -3703,6 +3778,54 @@
      "start": "2021-12-31",
      "end": "2026-11-30",
      "strength": "moderate",
+     "push": "none",
+     "force_state": "steady"
+    },
+    {
+     "force": "crude",
+     "name": "Crude oil (Brent)",
+     "r": 0.41,
+     "beta": 0.033,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "moderate",
+     "push": "down",
+     "force_state": "easing"
+    },
+    {
+     "force": "dollar",
+     "name": "US dollar strength",
+     "r": 0.3,
+     "beta": 0.191,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "weak",
+     "push": "none",
+     "force_state": "rising"
+    },
+    {
+     "force": "inrates",
+     "name": "India interest rates (10-year G-sec)",
+     "r": 0.27,
+     "beta": 2.281,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "weak",
+     "push": "none",
+     "force_state": "rising"
+    },
+    {
+     "force": "risk",
+     "name": "Global risk mood (VIX fear gauge)",
+     "r": 0.13,
+     "beta": 0.031,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "none",
      "push": "none",
      "force_state": "steady"
     },
@@ -3724,38 +3847,38 @@
     "implied": false,
     "vol_src": null,
     "sigma_pct": 1.44,
-    "from_value": 92.31,
-    "from_date": "2026-12-18",
+    "from_value": 92.38,
+    "from_date": "2026-12-21",
     "p68": [
-     91.0,
-     93.64
+     91.07,
+     93.71
     ],
     "p90": [
-     90.15,
-     94.52
+     90.22,
+     94.59
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
     "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-    "sigma_rank_5y": 74,
+    "sigma_rank_5y": 73,
     "swing": "normal"
    },
    "calib": {
     "all": {
      "h68": 68.5,
      "h90": 85.6,
-     "n": 6810,
+     "n": 6811,
      "n_indep": 324,
      "start": "2000-04-11",
-     "end": "2026-11-19"
+     "end": "2026-11-20"
     },
     "last5y": {
      "h68": 71.7,
      "h90": 88.4,
-     "n": 1280,
-     "n_indep": 60,
+     "n": 1281,
+     "n_indep": 61,
      "start": "2021-11-22",
-     "end": "2026-11-19"
+     "end": "2026-11-20"
     }
    }
   },
@@ -3763,19 +3886,11 @@
    "id": "pta",
    "name": "Polyester yarn cost chain: PTA",
    "unit": "CNY per tonne",
-   "value": 6008.0,
-   "as_of": "2026-12-18",
+   "value": 5940.0,
+   "as_of": "2026-12-21",
    "source": "China PTA futures, Zhengzhou main contract (Sina public quote feed). Raw-material cost driver for polyester yarn, NOT the Surat yarn selling price.",
    "url": "https://finance.sina.com.cn/futures/quotes/TA0.shtml",
    "spark": [
-    [
-     "2026-06-11",
-     6350.0
-    ],
-    [
-     "2026-06-12",
-     6352.0
-    ],
     [
      "2026-06-15",
      5926.0
@@ -4287,10 +4402,26 @@
     [
      "2026-12-18",
      6008.0
+    ],
+    [
+     "2026-12-21",
+     5940.0
     ]
    ],
    "stale": false,
    "drivers": [
+    {
+     "force": "crude",
+     "name": "Crude oil (Brent)",
+     "r": 0.7,
+     "beta": 0.335,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "strong",
+     "push": "down",
+     "force_state": "easing"
+    },
     {
      "force": "china",
      "name": "China demand (copper price proxy)",
@@ -4302,22 +4433,46 @@
      "strength": "weak",
      "push": "none",
      "force_state": "easing"
+    },
+    {
+     "force": "dollar",
+     "name": "US dollar strength",
+     "r": -0.11,
+     "beta": -0.403,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "none",
+     "push": "none",
+     "force_state": "rising"
+    },
+    {
+     "force": "risk",
+     "name": "Global risk mood (VIX fear gauge)",
+     "r": -0.03,
+     "beta": -0.036,
+     "n": 60,
+     "start": "2021-12-31",
+     "end": "2026-11-30",
+     "strength": "none",
+     "push": "none",
+     "force_state": "steady"
     }
    ],
    "range": {
     "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. PTA is a rolling futures contract, so roll days add some noise.",
     "implied": false,
     "vol_src": null,
-    "sigma_pct": 9.82,
-    "from_value": 6008.0,
-    "from_date": "2026-12-18",
+    "sigma_pct": 9.78,
+    "from_value": 5940.0,
+    "from_date": "2026-12-21",
     "p68": [
-     5449.16,
-     6624.15
+     5389.5,
+     6546.73
     ],
     "p90": [
-     5112.11,
-     7060.89
+     5057.37,
+     6976.67
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
@@ -4327,20 +4482,20 @@
    },
    "calib": {
     "all": {
-     "h68": 66.2,
+     "h68": 66.3,
      "h90": 83.9,
-     "n": 4776,
+     "n": 4777,
      "n_indep": 227,
      "start": "2007-03-28",
-     "end": "2026-11-19"
+     "end": "2026-11-20"
     },
     "last5y": {
      "h68": 75.4,
-     "h90": 89.3,
-     "n": 1211,
+     "h90": 89.4,
+     "n": 1212,
      "n_indep": 57,
      "start": "2021-11-22",
-     "end": "2026-11-19"
+     "end": "2026-11-20"
     }
    }
   },
@@ -4898,7 +5053,7 @@
      83.33
     ]
    ],
-   "stale": true,
+   "stale": false,
    "drivers": [
     {
      "force": "usrates",
@@ -4934,7 +5089,7 @@
      "end": "2026-11-30",
      "strength": "none",
      "push": "none",
-     "force_state": "rising"
+     "force_state": "steady"
     },
     {
      "force": "china",
@@ -4954,8 +5109,8 @@
     "implied": true,
     "vol_src": {
      "label": "OVX",
-     "value": 38.91,
-     "as_of": "2026-12-16",
+     "value": 37.86,
+     "as_of": "2026-12-18",
      "url": "https://fred.stlouisfed.org/series/OVXCLS"
     },
     "sigma_pct": 11.68,
@@ -4995,14 +5150,6 @@
    }
   }
  ],
- "errors": {
-  "dxy": "HTTPError: HTTP Error 403: Forbidden",
-  "brent": "HTTPError: HTTP Error 403: Forbidden",
-  "vix": "HTTPError: HTTP Error 403: Forbidden",
-  "gvz": "HTTPError: HTTP Error 403: Forbidden",
-  "ovx": "HTTPError: HTTP Error 403: Forbidden",
-  "uscpi_idx": "HTTPError: HTTP Error 403: Forbidden",
-  "in10y": "HTTPError: HTTP Error 403: Forbidden"
- },
+ "errors": {},
  "method_version": 1
 }
