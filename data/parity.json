@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-23 12:46",
+ "generated_ist": "2026-12-24 12:56",
  "rows": [
   {
    "id": "aluminium",
@@ -5798,31 +5798,31 @@
       "name": "Polypropylene futures, Dalian",
       "source": "Sina Finance public quote feed (unofficial), rolling main futures contract",
       "url": "https://finance.sina.com.cn/futures/quotes/PP0.shtml",
-      "value": 8538.0,
-      "as_of": "2026-12-22",
+      "value": 8577.0,
+      "as_of": "2026-12-23",
       "unit": "CNY/t"
      },
      "rm": {
       "name": "Propylene futures, Zhengzhou",
       "source": "Sina Finance public quote feed (unofficial), rolling main futures contract",
       "url": "https://finance.sina.com.cn/futures/quotes/PL0.shtml",
-      "value": 8604.0,
-      "as_of": "2026-12-22",
+      "value": 8643.0,
+      "as_of": "2026-12-23",
       "unit": "CNY/t"
      },
      "unit": "× (CNY/t ÷ CNY/t)",
      "dec": 2,
-     "value": 0.9923,
-     "as_of": "2026-12-22",
-     "pctl": 12,
+     "value": 0.9924,
+     "as_of": "2026-12-23",
+     "pctl": 13,
      "n": 18,
      "hist_start": "2025-07-22",
      "months": 18,
-     "chg3m": 3.8,
-     "chg12m": -8.4,
-     "p20": 1.0211,
+     "chg3m": 3.4,
+     "chg12m": -9.2,
+     "p20": 1.0204,
      "p80": 1.0879,
-     "median": 1.0687,
+     "median": 1.0684,
      "hist": [
       [
        "2025-07-27",
@@ -6117,8 +6117,8 @@
        0.9702
       ],
       [
-       "2026-12-22",
-       0.9923
+       "2026-12-23",
+       0.9924
       ]
      ],
      "be": null,
@@ -6373,31 +6373,31 @@
       "name": "Offset printing paper futures, Shanghai",
       "source": "Sina Finance public quote feed (unofficial), rolling main futures contract",
       "url": "https://finance.sina.com.cn/futures/quotes/OP0.shtml",
-      "value": 3662.0,
-      "as_of": "2026-12-22",
+      "value": 3648.0,
+      "as_of": "2026-12-23",
       "unit": "CNY/t"
      },
      "rm": {
       "name": "Bleached softwood kraft pulp futures, Shanghai",
       "source": "Sina Finance public quote feed (unofficial), rolling main futures contract",
       "url": "https://finance.sina.com.cn/futures/quotes/SP0.shtml",
-      "value": 4578.0,
-      "as_of": "2026-12-22",
+      "value": 4588.0,
+      "as_of": "2026-12-23",
       "unit": "CNY/t"
      },
      "unit": "× (CNY/t ÷ CNY/t)",
      "dec": 2,
-     "value": 0.7999,
-     "as_of": "2026-12-22",
-     "pctl": 56,
+     "value": 0.7951,
+     "as_of": "2026-12-23",
+     "pctl": 47,
      "n": 16,
      "hist_start": "2025-09-10",
      "months": 16,
-     "chg3m": 3.3,
-     "chg12m": 11.7,
-     "p20": 0.7746,
-     "p80": 0.8201,
-     "median": 0.7966,
+     "chg3m": 1.0,
+     "chg12m": 10.9,
+     "p20": 0.7747,
+     "p80": 0.82,
+     "median": 0.7965,
      "hist": [
       [
        "2025-09-14",
@@ -6664,8 +6664,8 @@
        0.7771
       ],
       [
-       "2026-12-22",
-       0.7999
+       "2026-12-23",
+       0.7951
       ]
      ],
      "be": null,
