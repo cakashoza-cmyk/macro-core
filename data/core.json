@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-26 12:47",
+ "generated_ist": "2026-12-27 12:45",
  "forces": [
   {
    "id": "dollar",
@@ -546,7 +546,7 @@
    "chg_unit": "%",
    "z": 2.0,
    "sd": 2.66,
-   "age_days": 8
+   "age_days": 9
   },
   {
    "id": "crude",
@@ -1097,7 +1097,7 @@
    "chg_unit": "%",
    "z": -1.04,
    "sd": 25.22,
-   "age_days": 4
+   "age_days": 5
   },
   {
    "id": "usrates",
@@ -1640,7 +1640,7 @@
    "chg_unit": "pts",
    "z": 0.14,
    "sd": 0.43,
-   "age_days": 4
+   "age_days": 5
   },
   {
    "id": "inrates",
@@ -1711,13 +1711,13 @@
    "chg_unit": "pts",
    "z": 1.37,
    "sd": 0.32,
-   "age_days": 26,
+   "age_days": 27,
    "extra": [
     {
      "label": "RBI repo rate",
      "value": 6.0,
      "unit": "%",
-     "as_of": "2026-12-26",
+     "as_of": "2026-12-27",
      "source": "RBI homepage, Current Rates (date = date read)",
      "url": "https://www.rbi.org.in/"
     }
@@ -1792,7 +1792,7 @@
    "chg_unit": "pts",
    "z": 0.02,
    "sd": 0.91,
-   "age_days": 26
+   "age_days": 27
   },
   {
    "id": "ininfl",
@@ -1863,7 +1863,7 @@
    "chg_unit": "pts",
    "z": 1.15,
    "sd": 1.33,
-   "age_days": 56
+   "age_days": 57
   },
   {
    "id": "china",
@@ -1934,7 +1934,7 @@
    "chg_unit": "%",
    "z": -0.97,
    "sd": 9.21,
-   "age_days": 26
+   "age_days": 27
   },
   {
    "id": "risk",
@@ -2497,7 +2497,7 @@
    "chg_unit": "pts",
    "z": 0.1,
    "sd": 8.4,
-   "age_days": 3
+   "age_days": 4
   },
   {
    "id": "inliq",
@@ -2523,7 +2523,7 @@
      "label": "Repo / SDF corridor",
      "value": "5.75% – 6.00%",
      "unit": "",
-     "as_of": "2026-12-26",
+     "as_of": "2026-12-27",
      "source": "RBI homepage, Policy Rates",
      "url": "https://www.rbi.org.in/"
     }
@@ -3192,11 +3192,11 @@
    },
    "calib": {
     "all": {
-     "h68": 73.1,
+     "h68": 73.2,
      "h90": 91.1,
-     "n": 2316,
+     "n": 2315,
      "n_indep": 110,
-     "start": "2017-12-13",
+     "start": "2017-12-14",
      "end": "2026-11-25"
     },
     "last5y": {
