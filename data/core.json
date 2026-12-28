@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-27 12:45",
+ "generated_ist": "2026-12-28 13:36",
  "forces": [
   {
    "id": "dollar",
@@ -546,7 +546,7 @@
    "chg_unit": "%",
    "z": 2.0,
    "sd": 2.66,
-   "age_days": 9
+   "age_days": 10
   },
   {
    "id": "crude",
@@ -1097,7 +1097,7 @@
    "chg_unit": "%",
    "z": -1.04,
    "sd": 25.22,
-   "age_days": 5
+   "age_days": 6
   },
   {
    "id": "usrates",
@@ -1640,7 +1640,7 @@
    "chg_unit": "pts",
    "z": 0.14,
    "sd": 0.43,
-   "age_days": 5
+   "age_days": 6
   },
   {
    "id": "inrates",
@@ -1711,13 +1711,13 @@
    "chg_unit": "pts",
    "z": 1.37,
    "sd": 0.32,
-   "age_days": 27,
+   "age_days": 28,
    "extra": [
     {
      "label": "RBI repo rate",
      "value": 6.0,
      "unit": "%",
-     "as_of": "2026-12-27",
+     "as_of": "2026-12-28",
      "source": "RBI homepage, Current Rates (date = date read)",
      "url": "https://www.rbi.org.in/"
     }
@@ -1792,7 +1792,7 @@
    "chg_unit": "pts",
    "z": 0.02,
    "sd": 0.91,
-   "age_days": 27
+   "age_days": 28
   },
   {
    "id": "ininfl",
@@ -1863,7 +1863,7 @@
    "chg_unit": "pts",
    "z": 1.15,
    "sd": 1.33,
-   "age_days": 57
+   "age_days": 58
   },
   {
    "id": "china",
@@ -1934,7 +1934,7 @@
    "chg_unit": "%",
    "z": -0.97,
    "sd": 9.21,
-   "age_days": 27
+   "age_days": 28
   },
   {
    "id": "risk",
@@ -2497,7 +2497,7 @@
    "chg_unit": "pts",
    "z": 0.1,
    "sd": 8.4,
-   "age_days": 4
+   "age_days": 5
   },
   {
    "id": "inliq",
@@ -2509,25 +2509,7 @@
    "spark": [],
    "source": "RBI publishes daily money-market operations as press releases; no stable free data feed we can parse reliably yet",
    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
-   "stale": false,
-   "extra": [
-    {
-     "label": "Call money range (reference only)",
-     "value": "4.80% - 6.30%",
-     "unit": "",
-     "as_of": "2026-12-23",
-     "source": "RBI homepage, Money Market",
-     "url": "https://www.rbi.org.in/"
-    },
-    {
-     "label": "Repo / SDF corridor",
-     "value": "5.75% – 6.00%",
-     "unit": "",
-     "as_of": "2026-12-27",
-     "source": "RBI homepage, Policy Rates",
-     "url": "https://www.rbi.org.in/"
-    }
-   ]
+   "stale": false
   }
  ],
  "products": [
@@ -2535,23 +2517,11 @@
    "id": "gold",
    "name": "Gold in rupees",
    "unit": "₹ per 10 g",
-   "value": 109036.41,
-   "as_of": "2026-12-24",
+   "value": 107758.19,
+   "as_of": "2026-12-28",
    "source": "COMEX gold futures (Sina public quote feed, unofficial) × USD/INR (ECB reference rate via Frankfurter). International price only: excludes import duty and GST, so Indian retail/IBJA rates are higher.",
    "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
    "spark": [
-    [
-     "2026-06-17",
-     129953.4866
-    ],
-    [
-     "2026-06-18",
-     128236.3998
-    ],
-    [
-     "2026-06-19",
-     126533.5496
-    ],
     [
      "2026-06-22",
      128144.5484
@@ -3087,6 +3057,10 @@
     [
      "2026-12-24",
      109036.4075
+    ],
+    [
+     "2026-12-28",
+     107758.1938
     ]
    ],
    "stale": false,
@@ -3174,15 +3148,15 @@
      "url": "https://fred.stlouisfed.org/series/GVZCLS"
     },
     "sigma_pct": 7.81,
-    "from_value": 109036.41,
-    "from_date": "2026-12-24",
+    "from_value": 107758.19,
+    "from_date": "2026-12-28",
     "p68": [
-     100892.26,
-     117837.96
+     99707.75,
+     116458.63
     ],
     "p90": [
-     95897.93,
-     123974.92
+     94770.95,
+     122525.19
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
@@ -3196,16 +3170,16 @@
      "h90": 91.1,
      "n": 2315,
      "n_indep": 110,
-     "start": "2017-12-14",
-     "end": "2026-11-25"
+     "start": "2017-12-15",
+     "end": "2026-11-26"
     },
     "last5y": {
      "h68": 70.5,
      "h90": 88.9,
      "n": 1290,
      "n_indep": 61,
-     "start": "2021-11-26",
-     "end": "2026-11-25"
+     "start": "2021-11-29",
+     "end": "2026-11-26"
     }
    }
   },
