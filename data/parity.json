@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-28 13:36",
+ "generated_ist": "2026-12-29 13:50",
  "rows": [
   {
    "id": "aluminium",
@@ -5798,31 +5798,31 @@
       "name": "Polypropylene futures, Dalian",
       "source": "Sina Finance public quote feed (unofficial), rolling main futures contract",
       "url": "https://finance.sina.com.cn/futures/quotes/PP0.shtml",
-      "value": 8623.0,
-      "as_of": "2026-12-25",
+      "value": 8736.0,
+      "as_of": "2026-12-28",
       "unit": "CNY/t"
      },
      "rm": {
       "name": "Propylene futures, Zhengzhou",
       "source": "Sina Finance public quote feed (unofficial), rolling main futures contract",
       "url": "https://finance.sina.com.cn/futures/quotes/PL0.shtml",
-      "value": 9075.0,
-      "as_of": "2026-12-28",
+      "value": 8892.0,
+      "as_of": "2026-12-29",
       "unit": "CNY/t"
      },
      "unit": "× (CNY/t ÷ CNY/t)",
      "dec": 2,
-     "value": 0.9859,
-     "as_of": "2026-12-25",
-     "pctl": 12,
+     "value": 0.9626,
+     "as_of": "2026-12-28",
+     "pctl": 4,
      "n": 18,
      "hist_start": "2025-07-22",
      "months": 18,
-     "chg3m": 2.8,
-     "chg12m": -9.2,
-     "p20": 1.0185,
+     "chg3m": 1.3,
+     "chg12m": -11.4,
+     "p20": 1.0184,
      "p80": 1.0879,
-     "median": 1.0682,
+     "median": 1.0681,
      "hist": [
       [
        "2025-07-27",
@@ -6117,8 +6117,12 @@
        0.9702
       ],
       [
-       "2026-12-25",
+       "2026-12-27",
        0.9859
+      ],
+      [
+       "2026-12-28",
+       0.9626
       ]
      ],
      "be": null,
@@ -6381,8 +6385,8 @@
       "name": "Bleached softwood kraft pulp futures, Shanghai",
       "source": "Sina Finance public quote feed (unofficial), rolling main futures contract",
       "url": "https://finance.sina.com.cn/futures/quotes/SP0.shtml",
-      "value": 4516.0,
-      "as_of": "2026-12-28",
+      "value": 4490.0,
+      "as_of": "2026-12-29",
       "unit": "CNY/t"
      },
      "unit": "× (CNY/t ÷ CNY/t)",
