@@ -1,5 +1,5 @@
 {
- "generated_ist": "2026-12-29 13:50",
+ "generated_ist": "2026-12-30 13:25",
  "forces": [
   {
    "id": "dollar",
@@ -546,7 +546,7 @@
    "chg_unit": "%",
    "z": 1.61,
    "sd": 2.67,
-   "age_days": 5
+   "age_days": 6
   },
   {
    "id": "crude",
@@ -1097,26 +1097,18 @@
    "chg_unit": "%",
    "z": -1.04,
    "sd": 25.22,
-   "age_days": 7
+   "age_days": 8
   },
   {
    "id": "usrates",
    "name": "US interest rates (10-year)",
    "unit": "% yield",
    "value": 5.04,
-   "as_of": "2026-12-24",
+   "as_of": "2026-12-28",
    "source": "US Treasury 10-year yield via FRED (DGS10)",
    "url": "https://fred.stlouisfed.org/series/DGS10",
    "monthly": false,
    "spark": [
-    [
-     "2025-12-09",
-     4.18
-    ],
-    [
-     "2025-12-11",
-     4.14
-    ],
     [
      "2025-12-15",
      4.18
@@ -1634,17 +1626,17 @@
      5.03
     ],
     [
-     "2026-12-24",
+     "2026-12-28",
      5.04
     ]
    ],
    "stale": false,
    "state": "steady",
-   "chg3m": -0.07,
+   "chg3m": -0.14,
    "chg_unit": "pts",
-   "z": -0.16,
+   "z": -0.33,
    "sd": 0.43,
-   "age_days": 5
+   "age_days": 2
   },
   {
    "id": "inrates",
@@ -1715,13 +1707,13 @@
    "chg_unit": "pts",
    "z": 1.37,
    "sd": 0.32,
-   "age_days": 29,
+   "age_days": 30,
    "extra": [
     {
      "label": "RBI repo rate",
      "value": 6.0,
      "unit": "%",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "source": "RBI homepage, Current Rates (date = date read)",
      "url": "https://www.rbi.org.in/"
     }
@@ -1796,7 +1788,7 @@
    "chg_unit": "pts",
    "z": 0.02,
    "sd": 0.91,
-   "age_days": 29
+   "age_days": 30
   },
   {
    "id": "ininfl",
@@ -1867,7 +1859,7 @@
    "chg_unit": "pts",
    "z": 1.15,
    "sd": 1.33,
-   "age_days": 59
+   "age_days": 60
   },
   {
    "id": "china",
@@ -1938,26 +1930,18 @@
    "chg_unit": "%",
    "z": -0.97,
    "sd": 9.21,
-   "age_days": 29
+   "age_days": 30
   },
   {
    "id": "risk",
    "name": "Global risk mood (VIX fear gauge)",
    "unit": "index",
-   "value": 14.82,
-   "as_of": "2026-12-24",
+   "value": 15.43,
+   "as_of": "2026-12-28",
    "source": "CBOE VIX via FRED (VIXCLS)",
    "url": "https://fred.stlouisfed.org/series/VIXCLS",
    "monthly": false,
    "spark": [
-    [
-     "2025-12-09",
-     16.93
-    ],
-    [
-     "2025-12-11",
-     14.85
-    ],
     [
      "2025-12-15",
      16.5
@@ -2491,17 +2475,17 @@
      15.68
     ],
     [
-     "2026-12-24",
-     14.82
+     "2026-12-28",
+     15.43
     ]
    ],
    "stale": false,
    "state": "steady",
-   "chg3m": -1.25,
+   "chg3m": -0.61,
    "chg_unit": "pts",
-   "z": -0.15,
+   "z": -0.07,
    "sd": 8.4,
-   "age_days": 5
+   "age_days": 2
   },
   {
    "id": "inliq",
@@ -2517,9 +2501,9 @@
    "extra": [
     {
      "label": "Call money range (reference only)",
-     "value": "4.80% - 6.15%",
+     "value": "4.80% - 6.10%",
      "unit": "",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "source": "RBI homepage, Money Market",
      "url": "https://www.rbi.org.in/"
     },
@@ -2527,7 +2511,7 @@
      "label": "Repo / SDF corridor",
      "value": "5.75% – 6.00%",
      "unit": "",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "source": "RBI homepage, Policy Rates",
      "url": "https://www.rbi.org.in/"
     }
@@ -2539,15 +2523,11 @@
    "id": "gold",
    "name": "Gold in rupees",
    "unit": "₹ per 10 g",
-   "value": 109067.05,
-   "as_of": "2026-12-29",
+   "value": 107397.29,
+   "as_of": "2026-12-30",
    "source": "COMEX gold futures (Sina public quote feed, unofficial) × USD/INR (ECB reference rate via Frankfurter). International price only: excludes import duty and GST, so Indian retail/IBJA rates are higher.",
    "url": "https://finance.sina.com.cn/futures/quotes/GC.shtml",
    "spark": [
-    [
-     "2026-06-22",
-     128144.5484
-    ],
     [
      "2026-06-23",
      125752.4362
@@ -3086,7 +3066,11 @@
     ],
     [
      "2026-12-29",
-     109067.0503
+     106985.1052
+    ],
+    [
+     "2026-12-30",
+     107397.2923
     ]
    ],
    "stale": false,
@@ -3169,25 +3153,25 @@
     "implied": true,
     "vol_src": {
      "label": "GVZ",
-     "value": 25.59,
-     "as_of": "2026-12-24",
+     "value": 26.65,
+     "as_of": "2026-12-28",
      "url": "https://fred.stlouisfed.org/series/GVZCLS"
     },
-    "sigma_pct": 7.42,
-    "from_value": 109067.05,
-    "from_date": "2026-12-29",
+    "sigma_pct": 7.71,
+    "from_value": 107397.29,
+    "from_date": "2026-12-30",
     "p68": [
-     101311.68,
-     117416.09
+     99468.44,
+     115958.17
     ],
     "p90": [
-     96540.46,
-     123219.03
+     94602.36,
+     121922.73
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
     "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-    "sigma_rank_5y": 86,
+    "sigma_rank_5y": 89,
     "swing": "wider"
    },
    "calib": {
@@ -3196,16 +3180,16 @@
      "h90": 91.2,
      "n": 2315,
      "n_indep": 110,
-     "start": "2017-12-18",
-     "end": "2026-11-27"
+     "start": "2017-12-19",
+     "end": "2026-11-30"
     },
     "last5y": {
-     "h68": 70.6,
+     "h68": 70.5,
      "h90": 88.9,
-     "n": 1291,
+     "n": 1290,
      "n_indep": 61,
-     "start": "2021-11-29",
-     "end": "2026-11-27"
+     "start": "2021-12-01",
+     "end": "2026-11-30"
     }
    }
   },
@@ -3213,8 +3197,8 @@
    "id": "usdinr",
    "name": "US dollar in rupees (USD/INR)",
    "unit": "₹ per US$",
-   "value": 93.5,
-   "as_of": "2026-12-28",
+   "value": 93.58,
+   "as_of": "2026-12-29",
    "source": "ECB reference rate via Frankfurter (daily)",
    "url": "https://www.frankfurter.app/",
    "spark": [
@@ -3757,6 +3741,10 @@
     [
      "2026-12-28",
      93.5
+    ],
+    [
+     "2026-12-29",
+     93.58
     ]
    ],
    "stale": false,
@@ -3839,15 +3827,15 @@
     "implied": false,
     "vol_src": null,
     "sigma_pct": 1.51,
-    "from_value": 93.5,
-    "from_date": "2026-12-28",
+    "from_value": 93.58,
+    "from_date": "2026-12-29",
     "p68": [
-     92.11,
-     94.91
+     92.19,
+     95.0
     ],
     "p90": [
-     91.21,
-     95.85
+     91.28,
+     95.93
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
@@ -3859,18 +3847,18 @@
     "all": {
      "h68": 68.5,
      "h90": 85.6,
-     "n": 6815,
+     "n": 6816,
      "n_indep": 324,
      "start": "2000-04-11",
-     "end": "2026-11-26"
+     "end": "2026-11-27"
     },
     "last5y": {
      "h68": 71.9,
      "h90": 88.4,
-     "n": 1280,
-     "n_indep": 60,
+     "n": 1281,
+     "n_indep": 61,
      "start": "2021-11-29",
-     "end": "2026-11-26"
+     "end": "2026-11-27"
     }
    }
   },
@@ -3878,8 +3866,8 @@
    "id": "pta",
    "name": "Polyester yarn cost chain: PTA",
    "unit": "CNY per tonne",
-   "value": 5914.0,
-   "as_of": "2026-12-28",
+   "value": 5930.0,
+   "as_of": "2026-12-29",
    "source": "China PTA futures, Zhengzhou main contract (Sina public quote feed). Raw-material cost driver for polyester yarn, NOT the Surat yarn selling price.",
    "url": "https://finance.sina.com.cn/futures/quotes/TA0.shtml",
    "spark": [
@@ -4402,6 +4390,10 @@
     [
      "2026-12-28",
      5914.0
+    ],
+    [
+     "2026-12-29",
+     5930.0
     ]
    ],
    "stale": false,
@@ -4459,39 +4451,39 @@
     "method": "Historical: how much the price moved day to day over the last 3 months (63 trading days), scaled to one month. Not market-implied. PTA is a rolling futures contract, so roll days add some noise.",
     "implied": false,
     "vol_src": null,
-    "sigma_pct": 9.54,
-    "from_value": 5914.0,
-    "from_date": "2026-12-28",
+    "sigma_pct": 9.44,
+    "from_value": 5930.0,
+    "from_date": "2026-12-29",
     "p68": [
-     5378.85,
-     6502.39
+     5398.87,
+     6513.38
     ],
     "p90": [
-     5055.34,
-     6918.5
+     5077.52,
+     6925.6
     ],
     "horizon": "about 1 month (21 trading days)",
     "direction": "No reliable direction signal",
     "direction_note": "The range is centred on today's price. We have not found a back-tested up/down signal, so none is shown.",
-    "sigma_rank_5y": 74,
+    "sigma_rank_5y": 73,
     "swing": "normal"
    },
    "calib": {
     "all": {
      "h68": 66.3,
      "h90": 83.9,
-     "n": 4782,
+     "n": 4783,
      "n_indep": 227,
      "start": "2007-03-28",
-     "end": "2026-11-27"
+     "end": "2026-11-30"
     },
     "last5y": {
-     "h68": 75.4,
-     "h90": 89.4,
-     "n": 1212,
+     "h68": 75.5,
+     "h90": 89.3,
+     "n": 1211,
      "n_indep": 57,
-     "start": "2021-11-29",
-     "end": "2026-11-27"
+     "start": "2021-12-01",
+     "end": "2026-11-30"
     }
    }
   },
@@ -5105,8 +5097,8 @@
     "implied": true,
     "vol_src": {
      "label": "OVX",
-     "value": 36.79,
-     "as_of": "2026-12-24",
+     "value": 37.47,
+     "as_of": "2026-12-28",
      "url": "https://fred.stlouisfed.org/series/OVXCLS"
     },
     "sigma_pct": 11.47,
