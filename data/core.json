@@ -1,5 +1,5 @@
 {
- "generated_ist": "2027-01-01 13:49",
+ "generated_ist": "2027-01-02 13:15",
  "forces": [
   {
    "id": "dollar",
@@ -546,7 +546,7 @@
    "chg_unit": "%",
    "z": 1.61,
    "sd": 2.67,
-   "age_days": 8
+   "age_days": 9
   },
   {
    "id": "crude",
@@ -1093,7 +1093,7 @@
    "chg_unit": "%",
    "z": -1.02,
    "sd": 25.23,
-   "age_days": 3
+   "age_days": 4
   },
   {
    "id": "usrates",
@@ -1636,7 +1636,7 @@
    "chg_unit": "pts",
    "z": -0.42,
    "sd": 0.43,
-   "age_days": 2
+   "age_days": 3
   },
   {
    "id": "inrates",
@@ -1707,7 +1707,7 @@
    "chg_unit": "pts",
    "z": 1.37,
    "sd": 0.32,
-   "age_days": 32
+   "age_days": 33
   },
   {
    "id": "usinfl",
@@ -1778,7 +1778,7 @@
    "chg_unit": "pts",
    "z": 0.02,
    "sd": 0.91,
-   "age_days": 32
+   "age_days": 33
   },
   {
    "id": "ininfl",
@@ -1849,7 +1849,7 @@
    "chg_unit": "pts",
    "z": 1.15,
    "sd": 1.33,
-   "age_days": 62
+   "age_days": 63
   },
   {
    "id": "china",
@@ -1920,7 +1920,7 @@
    "chg_unit": "%",
    "z": -0.97,
    "sd": 9.21,
-   "age_days": 32
+   "age_days": 33
   },
   {
    "id": "risk",
@@ -2479,7 +2479,7 @@
    "chg_unit": "pts",
    "z": 0.05,
    "sd": 8.4,
-   "age_days": 2
+   "age_days": 3
   },
   {
    "id": "inliq",
